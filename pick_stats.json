@@ -1,9 +1,9 @@
 {
   "pnl": {
-    "total_units": -46.21,
-    "roi_per_bet": -0.1699,
-    "settled": 281,
-    "with_odds": 272,
+    "total_units": -48.21,
+    "roi_per_bet": -0.1759,
+    "settled": 283,
+    "with_odds": 274,
     "odds_coverage": 96.8,
     "avg_odds": 1.71,
     "curve": [
@@ -438,25 +438,25 @@
         "pnl": 0.42,
         "cum_pnl": -46.21,
         "n": 3
+      },
+      {
+        "date": "20261203",
+        "pnl": -2.0,
+        "cum_pnl": -48.21,
+        "n": 2
       }
     ]
   },
-  "total": 281,
+  "total": 283,
   "wins": 141,
-  "wr": 50.2,
-  "spread_total": 152,
+  "wr": 49.8,
+  "spread_total": 154,
   "spread_wins": 81,
-  "spread_wr": 53.3,
+  "spread_wr": 52.6,
   "ou_total": 129,
   "ou_wins": 60,
   "ou_wr": 46.5,
   "daily": [
-    {
-      "date": "20261120",
-      "wins": 4,
-      "total": 12,
-      "wr": 33.3
-    },
     {
       "date": "20261121",
       "wins": 0,
@@ -522,6 +522,12 @@
       "wins": 2,
       "total": 3,
       "wr": 66.7
+    },
+    {
+      "date": "20261203",
+      "wins": 0,
+      "total": 2,
+      "wr": 0.0
     }
   ],
   "edge_buckets": [
@@ -534,14 +540,14 @@
     {
       "bucket": "3-5",
       "wins": 25,
-      "total": 44,
-      "wr": 56.8
+      "total": 45,
+      "wr": 55.6
     },
     {
       "bucket": "5-8",
       "wins": 50,
-      "total": 95,
-      "wr": 52.6
+      "total": 96,
+      "wr": 52.1
     },
     {
       "bucket": "8+",
@@ -566,8 +572,8 @@
     {
       "bucket": "70-80",
       "wins": 16,
-      "total": 36,
-      "wr": 44.4
+      "total": 38,
+      "wr": 42.1
     },
     {
       "bucket": "80+",
@@ -587,14 +593,14 @@
       {
         "bucket": "3-5",
         "wins": 25,
-        "total": 44,
-        "wr": 56.8
+        "total": 45,
+        "wr": 55.6
       },
       {
         "bucket": "5-8",
         "wins": 26,
-        "total": 45,
-        "wr": 57.8
+        "total": 46,
+        "wr": 56.5
       },
       {
         "bucket": "8+",
@@ -631,6 +637,42 @@
     ]
   },
   "recent": [
+    {
+      "pick_date": "20261203",
+      "game_date": "20261203",
+      "away": "Minnesota Timberwolves",
+      "home": "LA Clippers",
+      "pick_type": "spread",
+      "pick_target": "away",
+      "pick_line": 6.5,
+      "pick_detail": "買 Timberwolves 讓分 -6.5",
+      "edge": 4.4,
+      "confidence": 79.2,
+      "result": "loss",
+      "correct": 0,
+      "tw_spread": 6.5,
+      "tw_ou": 216.5,
+      "model_spread": -10.9,
+      "model_total": 218.8
+    },
+    {
+      "pick_date": "20261203",
+      "game_date": "20261203",
+      "away": "Sacramento Kings",
+      "home": "Phoenix Suns",
+      "pick_type": "spread",
+      "pick_target": "away",
+      "pick_line": -9.5,
+      "pick_detail": "買 Kings 受讓 +9.5",
+      "edge": 7.7,
+      "confidence": 70.7,
+      "result": "loss",
+      "correct": 0,
+      "tw_spread": -9.5,
+      "tw_ou": 221.5,
+      "model_spread": 1.8,
+      "model_total": 222.4
+    },
     {
       "pick_date": "20261202",
       "game_date": "20261202",
@@ -954,63 +996,9 @@
       "tw_ou": 222.5,
       "model_spread": 5.3,
       "model_total": 225.6
-    },
-    {
-      "pick_date": "20261127",
-      "game_date": "20261128",
-      "away": "Miami Heat",
-      "home": "New York Knicks",
-      "pick_type": "ou",
-      "pick_target": "over",
-      "pick_line": 223.5,
-      "pick_detail": "看大 Over 223.5",
-      "edge": 8.699999999999989,
-      "confidence": 56.4,
-      "result": "loss",
-      "correct": 0,
-      "tw_spread": -4.5,
-      "tw_ou": 223.5,
-      "model_spread": -0.1,
-      "model_total": 232.2
-    },
-    {
-      "pick_date": "20261127",
-      "game_date": "20261128",
-      "away": "Miami Heat",
-      "home": "New York Knicks",
-      "pick_type": "spread",
-      "pick_target": "away",
-      "pick_line": -4.5,
-      "pick_detail": "買 Heat 受讓 +4.5",
-      "edge": 4.6,
-      "confidence": 56.4,
-      "result": "win",
-      "correct": 1,
-      "tw_spread": -4.5,
-      "tw_ou": 223.5,
-      "model_spread": -0.1,
-      "model_total": 232.2
     }
   ],
   "current_picks": [
-    {
-      "pick_date": "20261124",
-      "game_date": "20261201",
-      "away": "AwayQ",
-      "home": "HomeQ",
-      "pick_type": "spread",
-      "pick_target": "home",
-      "pick_line": -1.5,
-      "pick_detail": "probe detail",
-      "edge": null,
-      "confidence": null,
-      "result": "pending",
-      "correct": null,
-      "tw_spread": null,
-      "tw_ou": null,
-      "model_spread": null,
-      "model_total": null
-    },
     {
       "pick_date": "20261124",
       "game_date": "20261202",
@@ -1028,42 +1016,6 @@
       "tw_ou": null,
       "model_spread": null,
       "model_total": null
-    },
-    {
-      "pick_date": "20261203",
-      "game_date": "20261203",
-      "away": "Sacramento Kings",
-      "home": "Phoenix Suns",
-      "pick_type": "spread",
-      "pick_target": "away",
-      "pick_line": -9.5,
-      "pick_detail": "買 Kings 受讓 +9.5",
-      "edge": 7.7,
-      "confidence": 70.7,
-      "result": "pending",
-      "correct": null,
-      "tw_spread": -9.5,
-      "tw_ou": 221.5,
-      "model_spread": 1.8,
-      "model_total": 222.4
-    },
-    {
-      "pick_date": "20261203",
-      "game_date": "20261203",
-      "away": "Minnesota Timberwolves",
-      "home": "LA Clippers",
-      "pick_type": "spread",
-      "pick_target": "away",
-      "pick_line": 6.5,
-      "pick_detail": "買 Timberwolves 讓分 -6.5",
-      "edge": 4.4,
-      "confidence": 79.2,
-      "result": "pending",
-      "correct": null,
-      "tw_spread": 6.5,
-      "tw_ou": 216.5,
-      "model_spread": -10.9,
-      "model_total": 218.8
     },
     {
       "pick_date": "20991231",
@@ -1084,20 +1036,9 @@
       "model_total": null
     }
   ],
-  "pending": 5,
-  "stale_pending": 2,
+  "pending": 2,
+  "stale_pending": 1,
   "resolution_gaps": [
-    {
-      "pick_date": "20261124",
-      "game_date": "20261201",
-      "away": "AwayQ",
-      "home": "HomeQ",
-      "pick_type": "spread",
-      "pick_detail": "probe detail",
-      "edge": null,
-      "reason": "prediction exists, but scores missing",
-      "status": "stale_pending"
-    },
     {
       "pick_date": "20261124",
       "game_date": "20261202",
@@ -1108,28 +1049,6 @@
       "edge": null,
       "reason": "prediction exists, but scores missing",
       "status": "stale_pending"
-    },
-    {
-      "pick_date": "20261203",
-      "game_date": "20261203",
-      "away": "Sacramento Kings",
-      "home": "Phoenix Suns",
-      "pick_type": "spread",
-      "pick_detail": "買 Kings 受讓 +9.5",
-      "edge": 7.7,
-      "reason": "scheduled for future",
-      "status": "future_pending"
-    },
-    {
-      "pick_date": "20261203",
-      "game_date": "20261203",
-      "away": "Minnesota Timberwolves",
-      "home": "LA Clippers",
-      "pick_type": "spread",
-      "pick_detail": "買 Timberwolves 讓分 -6.5",
-      "edge": 4.4,
-      "reason": "scheduled for future",
-      "status": "future_pending"
     },
     {
       "pick_date": "20991231",
@@ -1151,59 +1070,14 @@
     },
     "manual_results": 0,
     "resolved": {
-      "candidates": 4,
+      "candidates": 1,
       "verified": 0,
       "wins": 0,
       "losses": 0,
       "pushes": 0,
-      "missing_results": 4,
+      "missing_results": 1,
       "ungraded": 0,
       "missing_details": [
-        {
-          "pick_date": "20261124",
-          "game_date": "20261201",
-          "away": "AwayQ",
-          "home": "HomeQ",
-          "pick_type": "spread",
-          "pick_target": "home",
-          "pick_detail": "probe detail",
-          "candidate_keys": [
-            {
-              "game_date": "20261201",
-              "home": "homeq",
-              "away": "awayq"
-            },
-            {
-              "game_date": "20261130",
-              "home": "homeq",
-              "away": "awayq"
-            },
-            {
-              "game_date": "20261130",
-              "home": "awayq",
-              "away": "homeq"
-            },
-            {
-              "game_date": "20261202",
-              "home": "homeq",
-              "away": "awayq"
-            },
-            {
-              "game_date": "20261202",
-              "home": "awayq",
-              "away": "homeq"
-            },
-            {
-              "game_date": "20261201",
-              "home": "awayq",
-              "away": "homeq"
-            }
-          ],
-          "candidate_hits": [],
-          "nearby_espn_games": [],
-          "reason": "ESPN result not found",
-          "status": "missing_result"
-        },
         {
           "pick_date": "20261124",
           "game_date": "20261202",
@@ -1248,100 +1122,10 @@
           "nearby_espn_games": [],
           "reason": "ESPN result not found",
           "status": "missing_result"
-        },
-        {
-          "pick_date": "20261203",
-          "game_date": "20261203",
-          "away": "Sacramento Kings",
-          "home": "Phoenix Suns",
-          "pick_type": "spread",
-          "pick_target": "away",
-          "pick_detail": "買 Kings 受讓 +9.5",
-          "candidate_keys": [
-            {
-              "game_date": "20261203",
-              "home": "phoenix suns",
-              "away": "sacramento kings"
-            },
-            {
-              "game_date": "20261202",
-              "home": "phoenix suns",
-              "away": "sacramento kings"
-            },
-            {
-              "game_date": "20261202",
-              "home": "sacramento kings",
-              "away": "phoenix suns"
-            },
-            {
-              "game_date": "20261204",
-              "home": "phoenix suns",
-              "away": "sacramento kings"
-            },
-            {
-              "game_date": "20261204",
-              "home": "sacramento kings",
-              "away": "phoenix suns"
-            },
-            {
-              "game_date": "20261203",
-              "home": "sacramento kings",
-              "away": "phoenix suns"
-            }
-          ],
-          "candidate_hits": [],
-          "nearby_espn_games": [],
-          "reason": "ESPN result not found",
-          "status": "missing_result"
-        },
-        {
-          "pick_date": "20261203",
-          "game_date": "20261203",
-          "away": "Minnesota Timberwolves",
-          "home": "LA Clippers",
-          "pick_type": "spread",
-          "pick_target": "away",
-          "pick_detail": "買 Timberwolves 讓分 -6.5",
-          "candidate_keys": [
-            {
-              "game_date": "20261203",
-              "home": "la clippers",
-              "away": "minnesota timberwolves"
-            },
-            {
-              "game_date": "20261202",
-              "home": "la clippers",
-              "away": "minnesota timberwolves"
-            },
-            {
-              "game_date": "20261202",
-              "home": "minnesota timberwolves",
-              "away": "la clippers"
-            },
-            {
-              "game_date": "20261204",
-              "home": "la clippers",
-              "away": "minnesota timberwolves"
-            },
-            {
-              "game_date": "20261204",
-              "home": "minnesota timberwolves",
-              "away": "la clippers"
-            },
-            {
-              "game_date": "20261203",
-              "home": "minnesota timberwolves",
-              "away": "la clippers"
-            }
-          ],
-          "candidate_hits": [],
-          "nearby_espn_games": [],
-          "reason": "ESPN result not found",
-          "status": "missing_result"
         }
       ]
     }
   },
-  "generated_at": "2026-12-03T09:21:48",
-  "synced_at": "2026-12-03T09:21:48"
+  "generated_at": "2026-12-04T09:21:49",
+  "synced_at": "2026-12-04T09:21:49"
 }
