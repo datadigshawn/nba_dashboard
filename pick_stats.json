@@ -1000,24 +1000,6 @@
   ],
   "current_picks": [
     {
-      "pick_date": "20261124",
-      "game_date": "20261202",
-      "away": "A",
-      "home": "H",
-      "pick_type": "ou",
-      "pick_target": "over",
-      "pick_line": null,
-      "pick_detail": "vd1795561339'||(SELECT sqlite_version())||'",
-      "edge": null,
-      "confidence": null,
-      "result": "pending",
-      "correct": null,
-      "tw_spread": null,
-      "tw_ou": null,
-      "model_spread": null,
-      "model_total": null
-    },
-    {
       "pick_date": "20991231",
       "game_date": "20991231",
       "away": "Test Away",
@@ -1036,20 +1018,9 @@
       "model_total": null
     }
   ],
-  "pending": 2,
-  "stale_pending": 1,
+  "pending": 1,
+  "stale_pending": 0,
   "resolution_gaps": [
-    {
-      "pick_date": "20261124",
-      "game_date": "20261202",
-      "away": "A",
-      "home": "H",
-      "pick_type": "ou",
-      "pick_detail": "vd1795561339'||(SELECT sqlite_version())||'",
-      "edge": null,
-      "reason": "prediction exists, but scores missing",
-      "status": "stale_pending"
-    },
     {
       "pick_date": "20991231",
       "game_date": "20991231",
@@ -1070,62 +1041,16 @@
     },
     "manual_results": 0,
     "resolved": {
-      "candidates": 1,
+      "candidates": 0,
       "verified": 0,
       "wins": 0,
       "losses": 0,
       "pushes": 0,
-      "missing_results": 1,
+      "missing_results": 0,
       "ungraded": 0,
-      "missing_details": [
-        {
-          "pick_date": "20261124",
-          "game_date": "20261202",
-          "away": "A",
-          "home": "H",
-          "pick_type": "ou",
-          "pick_target": "over",
-          "pick_detail": "vd1795561339'||(SELECT sqlite_version())||'",
-          "candidate_keys": [
-            {
-              "game_date": "20261202",
-              "home": "h",
-              "away": "a"
-            },
-            {
-              "game_date": "20261201",
-              "home": "h",
-              "away": "a"
-            },
-            {
-              "game_date": "20261201",
-              "home": "a",
-              "away": "h"
-            },
-            {
-              "game_date": "20261203",
-              "home": "h",
-              "away": "a"
-            },
-            {
-              "game_date": "20261203",
-              "home": "a",
-              "away": "h"
-            },
-            {
-              "game_date": "20261202",
-              "home": "a",
-              "away": "h"
-            }
-          ],
-          "candidate_hits": [],
-          "nearby_espn_games": [],
-          "reason": "ESPN result not found",
-          "status": "missing_result"
-        }
-      ]
+      "missing_details": []
     }
   },
-  "generated_at": "2026-12-04T09:21:49",
-  "synced_at": "2026-12-04T09:21:49"
+  "generated_at": "2026-12-05T09:21:49",
+  "synced_at": "2026-12-05T09:21:49"
 }
