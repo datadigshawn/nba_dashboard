@@ -1000,6 +1000,24 @@
   ],
   "current_picks": [
     {
+      "pick_date": "20261206",
+      "game_date": "20261206",
+      "away": "Memphis Grizzlies",
+      "home": "Portland Trail Blazers",
+      "pick_type": "spread",
+      "pick_target": "away",
+      "pick_line": -4.5,
+      "pick_detail": "買 Grizzlies 受讓 +4.5",
+      "edge": 5.6,
+      "confidence": 64.2,
+      "result": "pending",
+      "correct": null,
+      "tw_spread": -4.5,
+      "tw_ou": 223.5,
+      "model_spread": -1.1,
+      "model_total": 221.1
+    },
+    {
       "pick_date": "20991231",
       "game_date": "20991231",
       "away": "Test Away",
@@ -1018,9 +1036,20 @@
       "model_total": null
     }
   ],
-  "pending": 1,
+  "pending": 2,
   "stale_pending": 0,
   "resolution_gaps": [
+    {
+      "pick_date": "20261206",
+      "game_date": "20261206",
+      "away": "Memphis Grizzlies",
+      "home": "Portland Trail Blazers",
+      "pick_type": "spread",
+      "pick_detail": "買 Grizzlies 受讓 +4.5",
+      "edge": 5.6,
+      "reason": "scheduled for future",
+      "status": "future_pending"
+    },
     {
       "pick_date": "20991231",
       "game_date": "20991231",
@@ -1041,16 +1070,62 @@
     },
     "manual_results": 0,
     "resolved": {
-      "candidates": 0,
+      "candidates": 1,
       "verified": 0,
       "wins": 0,
       "losses": 0,
       "pushes": 0,
-      "missing_results": 0,
+      "missing_results": 1,
       "ungraded": 0,
-      "missing_details": []
+      "missing_details": [
+        {
+          "pick_date": "20261206",
+          "game_date": "20261206",
+          "away": "Memphis Grizzlies",
+          "home": "Portland Trail Blazers",
+          "pick_type": "spread",
+          "pick_target": "away",
+          "pick_detail": "買 Grizzlies 受讓 +4.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261206",
+              "home": "portland trail blazers",
+              "away": "memphis grizzlies"
+            },
+            {
+              "game_date": "20261205",
+              "home": "portland trail blazers",
+              "away": "memphis grizzlies"
+            },
+            {
+              "game_date": "20261205",
+              "home": "memphis grizzlies",
+              "away": "portland trail blazers"
+            },
+            {
+              "game_date": "20261207",
+              "home": "portland trail blazers",
+              "away": "memphis grizzlies"
+            },
+            {
+              "game_date": "20261207",
+              "home": "memphis grizzlies",
+              "away": "portland trail blazers"
+            },
+            {
+              "game_date": "20261206",
+              "home": "memphis grizzlies",
+              "away": "portland trail blazers"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        }
+      ]
     }
   },
-  "generated_at": "2026-12-05T09:21:49",
-  "synced_at": "2026-12-05T09:21:49"
+  "generated_at": "2026-12-06T09:21:53",
+  "synced_at": "2026-12-06T09:21:53"
 }
