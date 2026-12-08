@@ -1,10 +1,10 @@
 {
   "pnl": {
-    "total_units": -47.48,
-    "roi_per_bet": -0.1727,
-    "settled": 284,
-    "with_odds": 275,
-    "odds_coverage": 96.8,
+    "total_units": -46.02,
+    "roi_per_bet": -0.1661,
+    "settled": 286,
+    "with_odds": 277,
+    "odds_coverage": 96.9,
     "avg_odds": 1.71,
     "curve": [
       {
@@ -450,25 +450,25 @@
         "pnl": 0.73,
         "cum_pnl": -47.48,
         "n": 1
+      },
+      {
+        "date": "20261207",
+        "pnl": 1.46,
+        "cum_pnl": -46.02,
+        "n": 2
       }
     ]
   },
-  "total": 284,
-  "wins": 142,
-  "wr": 50.0,
-  "spread_total": 155,
-  "spread_wins": 82,
-  "spread_wr": 52.9,
-  "ou_total": 129,
-  "ou_wins": 60,
-  "ou_wr": 46.5,
+  "total": 286,
+  "wins": 144,
+  "wr": 50.3,
+  "spread_total": 156,
+  "spread_wins": 83,
+  "spread_wr": 53.2,
+  "ou_total": 130,
+  "ou_wins": 61,
+  "ou_wr": 46.9,
   "daily": [
-    {
-      "date": "20261122",
-      "wins": 0,
-      "total": 2,
-      "wr": 0.0
-    },
     {
       "date": "20261123",
       "wins": 1,
@@ -534,6 +534,12 @@
       "wins": 1,
       "total": 1,
       "wr": 100.0
+    },
+    {
+      "date": "20261207",
+      "wins": 2,
+      "total": 2,
+      "wr": 100.0
     }
   ],
   "edge_buckets": [
@@ -545,15 +551,15 @@
     },
     {
       "bucket": "3-5",
-      "wins": 25,
-      "total": 45,
-      "wr": 55.6
+      "wins": 26,
+      "total": 46,
+      "wr": 56.5
     },
     {
       "bucket": "5-8",
-      "wins": 51,
-      "total": 97,
-      "wr": 52.6
+      "wins": 52,
+      "total": 98,
+      "wr": 53.1
     },
     {
       "bucket": "8+",
@@ -583,9 +589,9 @@
     },
     {
       "bucket": "80+",
-      "wins": 53,
-      "total": 101,
-      "wr": 52.5
+      "wins": 55,
+      "total": 103,
+      "wr": 53.4
     }
   ],
   "by_type_edge": {
@@ -598,9 +604,9 @@
       },
       {
         "bucket": "3-5",
-        "wins": 25,
-        "total": 45,
-        "wr": 55.6
+        "wins": 26,
+        "total": 46,
+        "wr": 56.5
       },
       {
         "bucket": "5-8",
@@ -630,9 +636,9 @@
       },
       {
         "bucket": "5-8",
-        "wins": 24,
-        "total": 50,
-        "wr": 48.0
+        "wins": 25,
+        "total": 51,
+        "wr": 49.0
       },
       {
         "bucket": "8+",
@@ -643,6 +649,42 @@
     ]
   },
   "recent": [
+    {
+      "pick_date": "20261207",
+      "game_date": "20261207",
+      "away": "Sacramento Kings",
+      "home": "Denver Nuggets",
+      "pick_type": "ou",
+      "pick_target": "under",
+      "pick_line": 230.5,
+      "pick_detail": "看小 Under 230.5",
+      "edge": 7.199999999999989,
+      "confidence": 89.8,
+      "result": "win",
+      "correct": 1,
+      "tw_spread": -14.5,
+      "tw_ou": 230.5,
+      "model_spread": 9.7,
+      "model_total": 223.3
+    },
+    {
+      "pick_date": "20261207",
+      "game_date": "20261207",
+      "away": "Sacramento Kings",
+      "home": "Denver Nuggets",
+      "pick_type": "spread",
+      "pick_target": "away",
+      "pick_line": -14.5,
+      "pick_detail": "買 Kings 受讓 +14.5",
+      "edge": 4.800000000000001,
+      "confidence": 89.8,
+      "result": "win",
+      "correct": 1,
+      "tw_spread": -14.5,
+      "tw_ou": 230.5,
+      "model_spread": 9.7,
+      "model_total": 223.3
+    },
     {
       "pick_date": "20261206",
       "game_date": "20261206",
@@ -966,81 +1008,9 @@
       "tw_ou": 216.5,
       "model_spread": 4.5,
       "model_total": 226.8
-    },
-    {
-      "pick_date": "20261128",
-      "game_date": "20261128",
-      "away": "Dallas Mavericks",
-      "home": "Phoenix Suns",
-      "pick_type": "ou",
-      "pick_target": "over",
-      "pick_line": 225.5,
-      "pick_detail": "看大 Over 225.5",
-      "edge": 7.300000000000011,
-      "confidence": 68.8,
-      "result": "loss",
-      "correct": 0,
-      "tw_spread": -3.5,
-      "tw_ou": 225.5,
-      "model_spread": -8.4,
-      "model_total": 232.8
-    },
-    {
-      "pick_date": "20261128",
-      "game_date": "20261128",
-      "away": "Dallas Mavericks",
-      "home": "Phoenix Suns",
-      "pick_type": "spread",
-      "pick_target": "away",
-      "pick_line": -3.5,
-      "pick_detail": "買 Mavericks 受讓 +3.5",
-      "edge": 11.9,
-      "confidence": 68.8,
-      "result": "win",
-      "correct": 1,
-      "tw_spread": -3.5,
-      "tw_ou": 225.5,
-      "model_spread": -8.4,
-      "model_total": 232.8
     }
   ],
   "current_picks": [
-    {
-      "pick_date": "20261207",
-      "game_date": "20261207",
-      "away": "Sacramento Kings",
-      "home": "Denver Nuggets",
-      "pick_type": "ou",
-      "pick_target": "under",
-      "pick_line": 230.5,
-      "pick_detail": "看小 Under 230.5",
-      "edge": 7.199999999999989,
-      "confidence": 89.8,
-      "result": "pending",
-      "correct": null,
-      "tw_spread": -14.5,
-      "tw_ou": 230.5,
-      "model_spread": 9.7,
-      "model_total": 223.3
-    },
-    {
-      "pick_date": "20261207",
-      "game_date": "20261207",
-      "away": "Sacramento Kings",
-      "home": "Denver Nuggets",
-      "pick_type": "spread",
-      "pick_target": "away",
-      "pick_line": -14.5,
-      "pick_detail": "買 Kings 受讓 +14.5",
-      "edge": 4.800000000000001,
-      "confidence": 89.8,
-      "result": "pending",
-      "correct": null,
-      "tw_spread": -14.5,
-      "tw_ou": 230.5,
-      "model_spread": 9.7,
-      "model_total": 223.3
-    },
     {
       "pick_date": "20991231",
       "game_date": "20991231",
@@ -1060,31 +1030,9 @@
       "model_total": null
     }
   ],
-  "pending": 3,
+  "pending": 1,
   "stale_pending": 0,
   "resolution_gaps": [
-    {
-      "pick_date": "20261207",
-      "game_date": "20261207",
-      "away": "Sacramento Kings",
-      "home": "Denver Nuggets",
-      "pick_type": "spread",
-      "pick_detail": "買 Kings 受讓 +14.5",
-      "edge": 4.800000000000001,
-      "reason": "scheduled for future",
-      "status": "future_pending"
-    },
-    {
-      "pick_date": "20261207",
-      "game_date": "20261207",
-      "away": "Sacramento Kings",
-      "home": "Denver Nuggets",
-      "pick_type": "ou",
-      "pick_detail": "看小 Under 230.5",
-      "edge": 7.199999999999989,
-      "reason": "scheduled for future",
-      "status": "future_pending"
-    },
     {
       "pick_date": "20991231",
       "game_date": "20991231",
@@ -1105,129 +1053,16 @@
     },
     "manual_results": 0,
     "resolved": {
-      "candidates": 2,
+      "candidates": 0,
       "verified": 0,
       "wins": 0,
       "losses": 0,
       "pushes": 0,
-      "missing_results": 2,
+      "missing_results": 0,
       "ungraded": 0,
-      "missing_details": [
-        {
-          "pick_date": "20261207",
-          "game_date": "20261207",
-          "away": "Sacramento Kings",
-          "home": "Denver Nuggets",
-          "pick_type": "spread",
-          "pick_target": "away",
-          "pick_detail": "買 Kings 受讓 +14.5",
-          "candidate_keys": [
-            {
-              "game_date": "20261207",
-              "home": "denver nuggets",
-              "away": "sacramento kings"
-            },
-            {
-              "game_date": "20261206",
-              "home": "denver nuggets",
-              "away": "sacramento kings"
-            },
-            {
-              "game_date": "20261206",
-              "home": "sacramento kings",
-              "away": "denver nuggets"
-            },
-            {
-              "game_date": "20261208",
-              "home": "denver nuggets",
-              "away": "sacramento kings"
-            },
-            {
-              "game_date": "20261208",
-              "home": "sacramento kings",
-              "away": "denver nuggets"
-            },
-            {
-              "game_date": "20261207",
-              "home": "sacramento kings",
-              "away": "denver nuggets"
-            }
-          ],
-          "candidate_hits": [],
-          "nearby_espn_games": [
-            {
-              "game_date": "20261206",
-              "home": "houston rockets",
-              "away": "phoenix suns"
-            },
-            {
-              "game_date": "20261206",
-              "home": "utah jazz",
-              "away": "milwaukee bucks"
-            }
-          ],
-          "reason": "ESPN has games on nearby dates, but team/date key mismatched",
-          "status": "missing_result"
-        },
-        {
-          "pick_date": "20261207",
-          "game_date": "20261207",
-          "away": "Sacramento Kings",
-          "home": "Denver Nuggets",
-          "pick_type": "ou",
-          "pick_target": "under",
-          "pick_detail": "看小 Under 230.5",
-          "candidate_keys": [
-            {
-              "game_date": "20261207",
-              "home": "denver nuggets",
-              "away": "sacramento kings"
-            },
-            {
-              "game_date": "20261206",
-              "home": "denver nuggets",
-              "away": "sacramento kings"
-            },
-            {
-              "game_date": "20261206",
-              "home": "sacramento kings",
-              "away": "denver nuggets"
-            },
-            {
-              "game_date": "20261208",
-              "home": "denver nuggets",
-              "away": "sacramento kings"
-            },
-            {
-              "game_date": "20261208",
-              "home": "sacramento kings",
-              "away": "denver nuggets"
-            },
-            {
-              "game_date": "20261207",
-              "home": "sacramento kings",
-              "away": "denver nuggets"
-            }
-          ],
-          "candidate_hits": [],
-          "nearby_espn_games": [
-            {
-              "game_date": "20261206",
-              "home": "houston rockets",
-              "away": "phoenix suns"
-            },
-            {
-              "game_date": "20261206",
-              "home": "utah jazz",
-              "away": "milwaukee bucks"
-            }
-          ],
-          "reason": "ESPN has games on nearby dates, but team/date key mismatched",
-          "status": "missing_result"
-        }
-      ]
+      "missing_details": []
     }
   },
-  "generated_at": "2026-12-07T09:22:02",
-  "synced_at": "2026-12-07T09:22:02"
+  "generated_at": "2026-12-08T09:22:02",
+  "synced_at": "2026-12-08T09:22:02"
 }
