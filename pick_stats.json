@@ -1012,6 +1012,24 @@
   ],
   "current_picks": [
     {
+      "pick_date": "20261209",
+      "game_date": "20261209",
+      "away": "San Antonio Spurs",
+      "home": "Memphis Grizzlies",
+      "pick_type": "spread",
+      "pick_target": "home",
+      "pick_line": 9.5,
+      "pick_detail": "買 Grizzlies 受讓 +9.5",
+      "edge": 7.5,
+      "confidence": 62.7,
+      "result": "pending",
+      "correct": null,
+      "tw_spread": 9.5,
+      "tw_ou": 217.5,
+      "model_spread": -2.0,
+      "model_total": 218.1
+    },
+    {
       "pick_date": "20991231",
       "game_date": "20991231",
       "away": "Test Away",
@@ -1030,9 +1048,20 @@
       "model_total": null
     }
   ],
-  "pending": 1,
+  "pending": 2,
   "stale_pending": 0,
   "resolution_gaps": [
+    {
+      "pick_date": "20261209",
+      "game_date": "20261209",
+      "away": "San Antonio Spurs",
+      "home": "Memphis Grizzlies",
+      "pick_type": "spread",
+      "pick_detail": "買 Grizzlies 受讓 +9.5",
+      "edge": 7.5,
+      "reason": "scheduled for future",
+      "status": "future_pending"
+    },
     {
       "pick_date": "20991231",
       "game_date": "20991231",
@@ -1047,22 +1076,68 @@
   ],
   "history_sync": {
     "imported_from_bets": {
-      "candidates": 124,
+      "candidates": 125,
       "imported": 0,
-      "skipped_existing": 124
+      "skipped_existing": 125
     },
     "manual_results": 0,
     "resolved": {
-      "candidates": 0,
+      "candidates": 1,
       "verified": 0,
       "wins": 0,
       "losses": 0,
       "pushes": 0,
-      "missing_results": 0,
+      "missing_results": 1,
       "ungraded": 0,
-      "missing_details": []
+      "missing_details": [
+        {
+          "pick_date": "20261209",
+          "game_date": "20261209",
+          "away": "San Antonio Spurs",
+          "home": "Memphis Grizzlies",
+          "pick_type": "spread",
+          "pick_target": "home",
+          "pick_detail": "買 Grizzlies 受讓 +9.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261209",
+              "home": "memphis grizzlies",
+              "away": "san antonio spurs"
+            },
+            {
+              "game_date": "20261208",
+              "home": "memphis grizzlies",
+              "away": "san antonio spurs"
+            },
+            {
+              "game_date": "20261208",
+              "home": "san antonio spurs",
+              "away": "memphis grizzlies"
+            },
+            {
+              "game_date": "20261210",
+              "home": "memphis grizzlies",
+              "away": "san antonio spurs"
+            },
+            {
+              "game_date": "20261210",
+              "home": "san antonio spurs",
+              "away": "memphis grizzlies"
+            },
+            {
+              "game_date": "20261209",
+              "home": "san antonio spurs",
+              "away": "memphis grizzlies"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        }
+      ]
     }
   },
-  "generated_at": "2026-12-08T09:22:02",
-  "synced_at": "2026-12-08T09:22:02"
+  "generated_at": "2026-12-09T09:22:01",
+  "synced_at": "2026-12-09T09:22:01"
 }
