@@ -1018,6 +1018,60 @@
   ],
   "current_picks": [
     {
+      "pick_date": "20261211",
+      "game_date": "20261211",
+      "away": "Denver Nuggets",
+      "home": "Golden State Warriors",
+      "pick_type": "ou",
+      "pick_target": "under",
+      "pick_line": 233.5,
+      "pick_detail": "看小 Under 233.5",
+      "edge": 13.800000000000011,
+      "confidence": 56.6,
+      "result": "pending",
+      "correct": null,
+      "tw_spread": 1.5,
+      "tw_ou": 233.5,
+      "model_spread": -1.5,
+      "model_total": 219.7
+    },
+    {
+      "pick_date": "20261211",
+      "game_date": "20261211",
+      "away": "Oklahoma City Thunder",
+      "home": "Phoenix Suns",
+      "pick_type": "spread",
+      "pick_target": "away",
+      "pick_line": 3.5,
+      "pick_detail": "買 Thunder 讓分 -3.5",
+      "edge": 8.4,
+      "confidence": 85.7,
+      "result": "pending",
+      "correct": null,
+      "tw_spread": 3.5,
+      "tw_ou": 222.5,
+      "model_spread": -11.9,
+      "model_total": 220.7
+    },
+    {
+      "pick_date": "20261211",
+      "game_date": "20261211",
+      "away": "Minnesota Timberwolves",
+      "home": "Sacramento Kings",
+      "pick_type": "spread",
+      "pick_target": "away",
+      "pick_line": 10.5,
+      "pick_detail": "買 Timberwolves 讓分 -10.5",
+      "edge": 8.3,
+      "confidence": 91.7,
+      "result": "pending",
+      "correct": null,
+      "tw_spread": 10.5,
+      "tw_ou": 216.5,
+      "model_spread": -18.8,
+      "model_total": 219.3
+    },
+    {
       "pick_date": "20261210",
       "game_date": "20261211",
       "away": "Indiana Pacers",
@@ -1144,6 +1198,24 @@
       "model_total": 213.4
     },
     {
+      "pick_date": "20261211",
+      "game_date": "20261211",
+      "away": "Houston Rockets",
+      "home": "LA Clippers",
+      "pick_type": "spread",
+      "pick_target": "away",
+      "pick_line": 9.5,
+      "pick_detail": "買 Rockets 讓分 -9.5",
+      "edge": 5.199999999999999,
+      "confidence": 82.6,
+      "result": "pending",
+      "correct": null,
+      "tw_spread": 9.5,
+      "tw_ou": 219.5,
+      "model_spread": -14.7,
+      "model_total": 219.9
+    },
+    {
       "pick_date": "20261210",
       "game_date": "20261211",
       "away": "New Orleans Pelicans",
@@ -1198,6 +1270,24 @@
       "model_total": 224.2
     },
     {
+      "pick_date": "20261211",
+      "game_date": "20261211",
+      "away": "Utah Jazz",
+      "home": "Los Angeles Lakers",
+      "pick_type": "spread",
+      "pick_target": "home",
+      "pick_line": -6.5,
+      "pick_detail": "買 Lakers 讓分 -6.5",
+      "edge": 3.0999999999999996,
+      "confidence": 89.7,
+      "result": "pending",
+      "correct": null,
+      "tw_spread": -6.5,
+      "tw_ou": 223.5,
+      "model_spread": 9.6,
+      "model_total": 220.8
+    },
+    {
       "pick_date": "20991231",
       "game_date": "20991231",
       "away": "Test Away",
@@ -1216,7 +1306,7 @@
       "model_total": null
     }
   ],
-  "pending": 11,
+  "pending": 16,
   "stale_pending": 0,
   "resolution_gaps": [
     {
@@ -1330,6 +1420,61 @@
       "status": "future_pending"
     },
     {
+      "pick_date": "20261211",
+      "game_date": "20261211",
+      "away": "Denver Nuggets",
+      "home": "Golden State Warriors",
+      "pick_type": "ou",
+      "pick_detail": "看小 Under 233.5",
+      "edge": 13.800000000000011,
+      "reason": "scheduled for future",
+      "status": "future_pending"
+    },
+    {
+      "pick_date": "20261211",
+      "game_date": "20261211",
+      "away": "Oklahoma City Thunder",
+      "home": "Phoenix Suns",
+      "pick_type": "spread",
+      "pick_detail": "買 Thunder 讓分 -3.5",
+      "edge": 8.4,
+      "reason": "scheduled for future",
+      "status": "future_pending"
+    },
+    {
+      "pick_date": "20261211",
+      "game_date": "20261211",
+      "away": "Minnesota Timberwolves",
+      "home": "Sacramento Kings",
+      "pick_type": "spread",
+      "pick_detail": "買 Timberwolves 讓分 -10.5",
+      "edge": 8.3,
+      "reason": "scheduled for future",
+      "status": "future_pending"
+    },
+    {
+      "pick_date": "20261211",
+      "game_date": "20261211",
+      "away": "Houston Rockets",
+      "home": "LA Clippers",
+      "pick_type": "spread",
+      "pick_detail": "買 Rockets 讓分 -9.5",
+      "edge": 5.199999999999999,
+      "reason": "scheduled for future",
+      "status": "future_pending"
+    },
+    {
+      "pick_date": "20261211",
+      "game_date": "20261211",
+      "away": "Utah Jazz",
+      "home": "Los Angeles Lakers",
+      "pick_type": "spread",
+      "pick_detail": "買 Lakers 讓分 -6.5",
+      "edge": 3.0999999999999996,
+      "reason": "scheduled for future",
+      "status": "future_pending"
+    },
+    {
       "pick_date": "20991231",
       "game_date": "20991231",
       "away": "Test Away",
@@ -1343,22 +1488,698 @@
   ],
   "history_sync": {
     "imported_from_bets": {
-      "candidates": 132,
+      "candidates": 134,
       "imported": 0,
-      "skipped_existing": 132
+      "skipped_existing": 134
     },
     "manual_results": 0,
     "resolved": {
-      "candidates": 0,
+      "candidates": 15,
       "verified": 0,
       "wins": 0,
       "losses": 0,
       "pushes": 0,
-      "missing_results": 0,
+      "missing_results": 15,
       "ungraded": 0,
-      "missing_details": []
+      "missing_details": [
+        {
+          "pick_date": "20261210",
+          "game_date": "20261211",
+          "away": "Indiana Pacers",
+          "home": "Washington Wizards",
+          "pick_type": "spread",
+          "pick_target": "home",
+          "pick_detail": "買 Wizards 受讓 +5.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261211",
+              "home": "washington wizards",
+              "away": "indiana pacers"
+            },
+            {
+              "game_date": "20261210",
+              "home": "washington wizards",
+              "away": "indiana pacers"
+            },
+            {
+              "game_date": "20261210",
+              "home": "indiana pacers",
+              "away": "washington wizards"
+            },
+            {
+              "game_date": "20261212",
+              "home": "washington wizards",
+              "away": "indiana pacers"
+            },
+            {
+              "game_date": "20261212",
+              "home": "indiana pacers",
+              "away": "washington wizards"
+            },
+            {
+              "game_date": "20261211",
+              "home": "indiana pacers",
+              "away": "washington wizards"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261210",
+          "game_date": "20261211",
+          "away": "Indiana Pacers",
+          "home": "Washington Wizards",
+          "pick_type": "ou",
+          "pick_target": "under",
+          "pick_detail": "看小 Under 232.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261211",
+              "home": "washington wizards",
+              "away": "indiana pacers"
+            },
+            {
+              "game_date": "20261210",
+              "home": "washington wizards",
+              "away": "indiana pacers"
+            },
+            {
+              "game_date": "20261210",
+              "home": "indiana pacers",
+              "away": "washington wizards"
+            },
+            {
+              "game_date": "20261212",
+              "home": "washington wizards",
+              "away": "indiana pacers"
+            },
+            {
+              "game_date": "20261212",
+              "home": "indiana pacers",
+              "away": "washington wizards"
+            },
+            {
+              "game_date": "20261211",
+              "home": "indiana pacers",
+              "away": "washington wizards"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261210",
+          "game_date": "20261211",
+          "away": "Portland Trail Blazers",
+          "home": "Dallas Mavericks",
+          "pick_type": "spread",
+          "pick_target": "away",
+          "pick_detail": "買 Blazers 受讓 +1.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261211",
+              "home": "dallas mavericks",
+              "away": "portland trail blazers"
+            },
+            {
+              "game_date": "20261210",
+              "home": "dallas mavericks",
+              "away": "portland trail blazers"
+            },
+            {
+              "game_date": "20261210",
+              "home": "portland trail blazers",
+              "away": "dallas mavericks"
+            },
+            {
+              "game_date": "20261212",
+              "home": "dallas mavericks",
+              "away": "portland trail blazers"
+            },
+            {
+              "game_date": "20261212",
+              "home": "portland trail blazers",
+              "away": "dallas mavericks"
+            },
+            {
+              "game_date": "20261211",
+              "home": "portland trail blazers",
+              "away": "dallas mavericks"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261210",
+          "game_date": "20261211",
+          "away": "Portland Trail Blazers",
+          "home": "Dallas Mavericks",
+          "pick_type": "ou",
+          "pick_target": "under",
+          "pick_detail": "看小 Under 225.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261211",
+              "home": "dallas mavericks",
+              "away": "portland trail blazers"
+            },
+            {
+              "game_date": "20261210",
+              "home": "dallas mavericks",
+              "away": "portland trail blazers"
+            },
+            {
+              "game_date": "20261210",
+              "home": "portland trail blazers",
+              "away": "dallas mavericks"
+            },
+            {
+              "game_date": "20261212",
+              "home": "dallas mavericks",
+              "away": "portland trail blazers"
+            },
+            {
+              "game_date": "20261212",
+              "home": "portland trail blazers",
+              "away": "dallas mavericks"
+            },
+            {
+              "game_date": "20261211",
+              "home": "portland trail blazers",
+              "away": "dallas mavericks"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261210",
+          "game_date": "20261211",
+          "away": "Cleveland Cavaliers",
+          "home": "Miami Heat",
+          "pick_type": "spread",
+          "pick_target": "home",
+          "pick_detail": "買 Heat 讓分 -1.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261211",
+              "home": "miami heat",
+              "away": "cleveland cavaliers"
+            },
+            {
+              "game_date": "20261210",
+              "home": "miami heat",
+              "away": "cleveland cavaliers"
+            },
+            {
+              "game_date": "20261210",
+              "home": "cleveland cavaliers",
+              "away": "miami heat"
+            },
+            {
+              "game_date": "20261212",
+              "home": "miami heat",
+              "away": "cleveland cavaliers"
+            },
+            {
+              "game_date": "20261212",
+              "home": "cleveland cavaliers",
+              "away": "miami heat"
+            },
+            {
+              "game_date": "20261211",
+              "home": "cleveland cavaliers",
+              "away": "miami heat"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261210",
+          "game_date": "20261211",
+          "away": "Cleveland Cavaliers",
+          "home": "Miami Heat",
+          "pick_type": "ou",
+          "pick_target": "under",
+          "pick_detail": "看小 Under 237.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261211",
+              "home": "miami heat",
+              "away": "cleveland cavaliers"
+            },
+            {
+              "game_date": "20261210",
+              "home": "miami heat",
+              "away": "cleveland cavaliers"
+            },
+            {
+              "game_date": "20261210",
+              "home": "cleveland cavaliers",
+              "away": "miami heat"
+            },
+            {
+              "game_date": "20261212",
+              "home": "miami heat",
+              "away": "cleveland cavaliers"
+            },
+            {
+              "game_date": "20261212",
+              "home": "cleveland cavaliers",
+              "away": "miami heat"
+            },
+            {
+              "game_date": "20261211",
+              "home": "cleveland cavaliers",
+              "away": "miami heat"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261210",
+          "game_date": "20261211",
+          "away": "New York Knicks",
+          "home": "Charlotte Hornets",
+          "pick_type": "spread",
+          "pick_target": "away",
+          "pick_detail": "買 Knicks 讓分 -4.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261211",
+              "home": "charlotte hornets",
+              "away": "new york knicks"
+            },
+            {
+              "game_date": "20261210",
+              "home": "charlotte hornets",
+              "away": "new york knicks"
+            },
+            {
+              "game_date": "20261210",
+              "home": "new york knicks",
+              "away": "charlotte hornets"
+            },
+            {
+              "game_date": "20261212",
+              "home": "charlotte hornets",
+              "away": "new york knicks"
+            },
+            {
+              "game_date": "20261212",
+              "home": "new york knicks",
+              "away": "charlotte hornets"
+            },
+            {
+              "game_date": "20261211",
+              "home": "new york knicks",
+              "away": "charlotte hornets"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261210",
+          "game_date": "20261211",
+          "away": "New York Knicks",
+          "home": "Charlotte Hornets",
+          "pick_type": "ou",
+          "pick_target": "over",
+          "pick_detail": "看大 Over 207.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261211",
+              "home": "charlotte hornets",
+              "away": "new york knicks"
+            },
+            {
+              "game_date": "20261210",
+              "home": "charlotte hornets",
+              "away": "new york knicks"
+            },
+            {
+              "game_date": "20261210",
+              "home": "new york knicks",
+              "away": "charlotte hornets"
+            },
+            {
+              "game_date": "20261212",
+              "home": "charlotte hornets",
+              "away": "new york knicks"
+            },
+            {
+              "game_date": "20261212",
+              "home": "new york knicks",
+              "away": "charlotte hornets"
+            },
+            {
+              "game_date": "20261211",
+              "home": "new york knicks",
+              "away": "charlotte hornets"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261210",
+          "game_date": "20261211",
+          "away": "New Orleans Pelicans",
+          "home": "Brooklyn Nets",
+          "pick_type": "ou",
+          "pick_target": "under",
+          "pick_detail": "看小 Under 231.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261211",
+              "home": "brooklyn nets",
+              "away": "new orleans pelicans"
+            },
+            {
+              "game_date": "20261210",
+              "home": "brooklyn nets",
+              "away": "new orleans pelicans"
+            },
+            {
+              "game_date": "20261210",
+              "home": "new orleans pelicans",
+              "away": "brooklyn nets"
+            },
+            {
+              "game_date": "20261212",
+              "home": "brooklyn nets",
+              "away": "new orleans pelicans"
+            },
+            {
+              "game_date": "20261212",
+              "home": "new orleans pelicans",
+              "away": "brooklyn nets"
+            },
+            {
+              "game_date": "20261211",
+              "home": "new orleans pelicans",
+              "away": "brooklyn nets"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261210",
+          "game_date": "20261211",
+          "away": "Toronto Raptors",
+          "home": "Milwaukee Bucks",
+          "pick_type": "spread",
+          "pick_target": "away",
+          "pick_detail": "買 Raptors 讓分 -6.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261211",
+              "home": "milwaukee bucks",
+              "away": "toronto raptors"
+            },
+            {
+              "game_date": "20261210",
+              "home": "milwaukee bucks",
+              "away": "toronto raptors"
+            },
+            {
+              "game_date": "20261210",
+              "home": "toronto raptors",
+              "away": "milwaukee bucks"
+            },
+            {
+              "game_date": "20261212",
+              "home": "milwaukee bucks",
+              "away": "toronto raptors"
+            },
+            {
+              "game_date": "20261212",
+              "home": "toronto raptors",
+              "away": "milwaukee bucks"
+            },
+            {
+              "game_date": "20261211",
+              "home": "toronto raptors",
+              "away": "milwaukee bucks"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261211",
+          "game_date": "20261211",
+          "away": "Denver Nuggets",
+          "home": "Golden State Warriors",
+          "pick_type": "ou",
+          "pick_target": "under",
+          "pick_detail": "看小 Under 233.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261211",
+              "home": "golden state warriors",
+              "away": "denver nuggets"
+            },
+            {
+              "game_date": "20261210",
+              "home": "golden state warriors",
+              "away": "denver nuggets"
+            },
+            {
+              "game_date": "20261210",
+              "home": "denver nuggets",
+              "away": "golden state warriors"
+            },
+            {
+              "game_date": "20261212",
+              "home": "golden state warriors",
+              "away": "denver nuggets"
+            },
+            {
+              "game_date": "20261212",
+              "home": "denver nuggets",
+              "away": "golden state warriors"
+            },
+            {
+              "game_date": "20261211",
+              "home": "denver nuggets",
+              "away": "golden state warriors"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261211",
+          "game_date": "20261211",
+          "away": "Oklahoma City Thunder",
+          "home": "Phoenix Suns",
+          "pick_type": "spread",
+          "pick_target": "away",
+          "pick_detail": "買 Thunder 讓分 -3.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261211",
+              "home": "phoenix suns",
+              "away": "oklahoma city thunder"
+            },
+            {
+              "game_date": "20261210",
+              "home": "phoenix suns",
+              "away": "oklahoma city thunder"
+            },
+            {
+              "game_date": "20261210",
+              "home": "oklahoma city thunder",
+              "away": "phoenix suns"
+            },
+            {
+              "game_date": "20261212",
+              "home": "phoenix suns",
+              "away": "oklahoma city thunder"
+            },
+            {
+              "game_date": "20261212",
+              "home": "oklahoma city thunder",
+              "away": "phoenix suns"
+            },
+            {
+              "game_date": "20261211",
+              "home": "oklahoma city thunder",
+              "away": "phoenix suns"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261211",
+          "game_date": "20261211",
+          "away": "Minnesota Timberwolves",
+          "home": "Sacramento Kings",
+          "pick_type": "spread",
+          "pick_target": "away",
+          "pick_detail": "買 Timberwolves 讓分 -10.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261211",
+              "home": "sacramento kings",
+              "away": "minnesota timberwolves"
+            },
+            {
+              "game_date": "20261210",
+              "home": "sacramento kings",
+              "away": "minnesota timberwolves"
+            },
+            {
+              "game_date": "20261210",
+              "home": "minnesota timberwolves",
+              "away": "sacramento kings"
+            },
+            {
+              "game_date": "20261212",
+              "home": "sacramento kings",
+              "away": "minnesota timberwolves"
+            },
+            {
+              "game_date": "20261212",
+              "home": "minnesota timberwolves",
+              "away": "sacramento kings"
+            },
+            {
+              "game_date": "20261211",
+              "home": "minnesota timberwolves",
+              "away": "sacramento kings"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261211",
+          "game_date": "20261211",
+          "away": "Houston Rockets",
+          "home": "LA Clippers",
+          "pick_type": "spread",
+          "pick_target": "away",
+          "pick_detail": "買 Rockets 讓分 -9.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261211",
+              "home": "la clippers",
+              "away": "houston rockets"
+            },
+            {
+              "game_date": "20261210",
+              "home": "la clippers",
+              "away": "houston rockets"
+            },
+            {
+              "game_date": "20261210",
+              "home": "houston rockets",
+              "away": "la clippers"
+            },
+            {
+              "game_date": "20261212",
+              "home": "la clippers",
+              "away": "houston rockets"
+            },
+            {
+              "game_date": "20261212",
+              "home": "houston rockets",
+              "away": "la clippers"
+            },
+            {
+              "game_date": "20261211",
+              "home": "houston rockets",
+              "away": "la clippers"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261211",
+          "game_date": "20261211",
+          "away": "Utah Jazz",
+          "home": "Los Angeles Lakers",
+          "pick_type": "spread",
+          "pick_target": "home",
+          "pick_detail": "買 Lakers 讓分 -6.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261211",
+              "home": "los angeles lakers",
+              "away": "utah jazz"
+            },
+            {
+              "game_date": "20261210",
+              "home": "los angeles lakers",
+              "away": "utah jazz"
+            },
+            {
+              "game_date": "20261210",
+              "home": "utah jazz",
+              "away": "los angeles lakers"
+            },
+            {
+              "game_date": "20261212",
+              "home": "los angeles lakers",
+              "away": "utah jazz"
+            },
+            {
+              "game_date": "20261212",
+              "home": "utah jazz",
+              "away": "los angeles lakers"
+            },
+            {
+              "game_date": "20261211",
+              "home": "utah jazz",
+              "away": "los angeles lakers"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        }
+      ]
     }
   },
-  "generated_at": "2026-12-10T09:22:06",
-  "synced_at": "2026-12-10T09:22:06"
+  "generated_at": "2026-12-11T09:22:08",
+  "synced_at": "2026-12-11T09:22:08"
 }
