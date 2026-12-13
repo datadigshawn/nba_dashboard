@@ -1030,6 +1030,78 @@
   ],
   "current_picks": [
     {
+      "pick_date": "20261213",
+      "game_date": "20261213",
+      "away": "Denver Nuggets",
+      "home": "Utah Jazz",
+      "pick_type": "ou",
+      "pick_target": "under",
+      "pick_line": 236.5,
+      "pick_detail": "看小 Under 236.5",
+      "edge": 12.199999999999989,
+      "confidence": 68.0,
+      "result": "pending",
+      "correct": null,
+      "tw_spread": 5.5,
+      "tw_ou": 236.5,
+      "model_spread": 1.1,
+      "model_total": 224.3
+    },
+    {
+      "pick_date": "20261213",
+      "game_date": "20261213",
+      "away": "Atlanta Hawks",
+      "home": "Portland Trail Blazers",
+      "pick_type": "ou",
+      "pick_target": "under",
+      "pick_line": 226.5,
+      "pick_detail": "看小 Under 226.5",
+      "edge": 10.0,
+      "confidence": 62.1,
+      "result": "pending",
+      "correct": null,
+      "tw_spread": -1.5,
+      "tw_ou": 226.5,
+      "model_spread": 0.3,
+      "model_total": 216.5
+    },
+    {
+      "pick_date": "20261213",
+      "game_date": "20261213",
+      "away": "Denver Nuggets",
+      "home": "Utah Jazz",
+      "pick_type": "spread",
+      "pick_target": "home",
+      "pick_line": 5.5,
+      "pick_detail": "買 Jazz 受讓 +5.5",
+      "edge": 6.6,
+      "confidence": 68.0,
+      "result": "pending",
+      "correct": null,
+      "tw_spread": 5.5,
+      "tw_ou": 236.5,
+      "model_spread": 1.1,
+      "model_total": 224.3
+    },
+    {
+      "pick_date": "20261213",
+      "game_date": "20261213",
+      "away": "Minnesota Timberwolves",
+      "home": "Phoenix Suns",
+      "pick_type": "spread",
+      "pick_target": "away",
+      "pick_line": 2.5,
+      "pick_detail": "買 Timberwolves 讓分 -2.5",
+      "edge": 5.6,
+      "confidence": 66.8,
+      "result": "pending",
+      "correct": null,
+      "tw_spread": 2.5,
+      "tw_ou": 215.5,
+      "model_spread": -8.1,
+      "model_total": 218.1
+    },
+    {
       "pick_date": "20991231",
       "game_date": "20991231",
       "away": "Test Away",
@@ -1048,9 +1120,53 @@
       "model_total": null
     }
   ],
-  "pending": 1,
+  "pending": 5,
   "stale_pending": 0,
   "resolution_gaps": [
+    {
+      "pick_date": "20261213",
+      "game_date": "20261213",
+      "away": "Denver Nuggets",
+      "home": "Utah Jazz",
+      "pick_type": "spread",
+      "pick_detail": "買 Jazz 受讓 +5.5",
+      "edge": 6.6,
+      "reason": "scheduled for future",
+      "status": "future_pending"
+    },
+    {
+      "pick_date": "20261213",
+      "game_date": "20261213",
+      "away": "Denver Nuggets",
+      "home": "Utah Jazz",
+      "pick_type": "ou",
+      "pick_detail": "看小 Under 236.5",
+      "edge": 12.199999999999989,
+      "reason": "scheduled for future",
+      "status": "future_pending"
+    },
+    {
+      "pick_date": "20261213",
+      "game_date": "20261213",
+      "away": "Atlanta Hawks",
+      "home": "Portland Trail Blazers",
+      "pick_type": "ou",
+      "pick_detail": "看小 Under 226.5",
+      "edge": 10.0,
+      "reason": "scheduled for future",
+      "status": "future_pending"
+    },
+    {
+      "pick_date": "20261213",
+      "game_date": "20261213",
+      "away": "Minnesota Timberwolves",
+      "home": "Phoenix Suns",
+      "pick_type": "spread",
+      "pick_detail": "買 Timberwolves 讓分 -2.5",
+      "edge": 5.6,
+      "reason": "scheduled for future",
+      "status": "future_pending"
+    },
     {
       "pick_date": "20991231",
       "game_date": "20991231",
@@ -1065,22 +1181,227 @@
   ],
   "history_sync": {
     "imported_from_bets": {
-      "candidates": 134,
+      "candidates": 137,
       "imported": 0,
-      "skipped_existing": 134
+      "skipped_existing": 137
     },
     "manual_results": 0,
     "resolved": {
-      "candidates": 0,
+      "candidates": 4,
       "verified": 0,
       "wins": 0,
       "losses": 0,
       "pushes": 0,
-      "missing_results": 0,
+      "missing_results": 4,
       "ungraded": 0,
-      "missing_details": []
+      "missing_details": [
+        {
+          "pick_date": "20261213",
+          "game_date": "20261213",
+          "away": "Denver Nuggets",
+          "home": "Utah Jazz",
+          "pick_type": "spread",
+          "pick_target": "home",
+          "pick_detail": "買 Jazz 受讓 +5.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261213",
+              "home": "utah jazz",
+              "away": "denver nuggets"
+            },
+            {
+              "game_date": "20261212",
+              "home": "utah jazz",
+              "away": "denver nuggets"
+            },
+            {
+              "game_date": "20261212",
+              "home": "denver nuggets",
+              "away": "utah jazz"
+            },
+            {
+              "game_date": "20261214",
+              "home": "utah jazz",
+              "away": "denver nuggets"
+            },
+            {
+              "game_date": "20261214",
+              "home": "denver nuggets",
+              "away": "utah jazz"
+            },
+            {
+              "game_date": "20261213",
+              "home": "denver nuggets",
+              "away": "utah jazz"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [
+            {
+              "game_date": "20261212",
+              "home": "memphis grizzlies",
+              "away": "milwaukee bucks"
+            }
+          ],
+          "reason": "ESPN has games on nearby dates, but team/date key mismatched",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261213",
+          "game_date": "20261213",
+          "away": "Denver Nuggets",
+          "home": "Utah Jazz",
+          "pick_type": "ou",
+          "pick_target": "under",
+          "pick_detail": "看小 Under 236.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261213",
+              "home": "utah jazz",
+              "away": "denver nuggets"
+            },
+            {
+              "game_date": "20261212",
+              "home": "utah jazz",
+              "away": "denver nuggets"
+            },
+            {
+              "game_date": "20261212",
+              "home": "denver nuggets",
+              "away": "utah jazz"
+            },
+            {
+              "game_date": "20261214",
+              "home": "utah jazz",
+              "away": "denver nuggets"
+            },
+            {
+              "game_date": "20261214",
+              "home": "denver nuggets",
+              "away": "utah jazz"
+            },
+            {
+              "game_date": "20261213",
+              "home": "denver nuggets",
+              "away": "utah jazz"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [
+            {
+              "game_date": "20261212",
+              "home": "memphis grizzlies",
+              "away": "milwaukee bucks"
+            }
+          ],
+          "reason": "ESPN has games on nearby dates, but team/date key mismatched",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261213",
+          "game_date": "20261213",
+          "away": "Atlanta Hawks",
+          "home": "Portland Trail Blazers",
+          "pick_type": "ou",
+          "pick_target": "under",
+          "pick_detail": "看小 Under 226.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261213",
+              "home": "portland trail blazers",
+              "away": "atlanta hawks"
+            },
+            {
+              "game_date": "20261212",
+              "home": "portland trail blazers",
+              "away": "atlanta hawks"
+            },
+            {
+              "game_date": "20261212",
+              "home": "atlanta hawks",
+              "away": "portland trail blazers"
+            },
+            {
+              "game_date": "20261214",
+              "home": "portland trail blazers",
+              "away": "atlanta hawks"
+            },
+            {
+              "game_date": "20261214",
+              "home": "atlanta hawks",
+              "away": "portland trail blazers"
+            },
+            {
+              "game_date": "20261213",
+              "home": "atlanta hawks",
+              "away": "portland trail blazers"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [
+            {
+              "game_date": "20261212",
+              "home": "memphis grizzlies",
+              "away": "milwaukee bucks"
+            }
+          ],
+          "reason": "ESPN has games on nearby dates, but team/date key mismatched",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261213",
+          "game_date": "20261213",
+          "away": "Minnesota Timberwolves",
+          "home": "Phoenix Suns",
+          "pick_type": "spread",
+          "pick_target": "away",
+          "pick_detail": "買 Timberwolves 讓分 -2.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261213",
+              "home": "phoenix suns",
+              "away": "minnesota timberwolves"
+            },
+            {
+              "game_date": "20261212",
+              "home": "phoenix suns",
+              "away": "minnesota timberwolves"
+            },
+            {
+              "game_date": "20261212",
+              "home": "minnesota timberwolves",
+              "away": "phoenix suns"
+            },
+            {
+              "game_date": "20261214",
+              "home": "phoenix suns",
+              "away": "minnesota timberwolves"
+            },
+            {
+              "game_date": "20261214",
+              "home": "minnesota timberwolves",
+              "away": "phoenix suns"
+            },
+            {
+              "game_date": "20261213",
+              "home": "minnesota timberwolves",
+              "away": "phoenix suns"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [
+            {
+              "game_date": "20261212",
+              "home": "memphis grizzlies",
+              "away": "milwaukee bucks"
+            }
+          ],
+          "reason": "ESPN has games on nearby dates, but team/date key mismatched",
+          "status": "missing_result"
+        }
+      ]
     }
   },
-  "generated_at": "2026-12-12T09:22:02",
-  "synced_at": "2026-12-12T09:22:02"
+  "generated_at": "2026-12-13T09:22:00",
+  "synced_at": "2026-12-13T09:22:00"
 }
