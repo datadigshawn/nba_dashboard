@@ -1,334 +1,21 @@
 {
   "games": [
     {
-      "game_date": "20261214",
-      "home": "San Antonio Spurs",
-      "away": "LA Clippers",
-      "home_record": "20-5",
-      "away_record": "5-18",
-      "home_prob": 94.0,
-      "away_prob": 6.0,
-      "model_margin": 16.8,
-      "home_elo": 1709,
-      "away_elo": 1248,
+      "game_date": "20261215",
+      "home": "Charlotte Hornets",
+      "away": "Toronto Raptors",
+      "home_record": "6-17",
+      "away_record": "10-14",
+      "home_prob": 24.6,
+      "away_prob": 75.4,
+      "model_margin": -7.4,
+      "home_elo": 1228,
+      "away_elo": 1389,
       "status": "Halftime",
       "b2b_home": false,
       "b2b_away": false,
       "rest_home": 3,
-      "rest_away": 4,
-      "injuries": {
-        "home_out": [
-          {
-            "name": "Dylan Harper",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "De'Aaron Fox",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Keldon Johnson",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Jayden Quaintance",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "home_gtd": [],
-        "away_out": [
-          {
-            "name": "Yanic Konan Niederhauser",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Bradley Beal",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Jordan Miller",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "away_gtd": []
-      },
-      "pred_spread": 15.8,
-      "spread_model_raw": 12.1,
-      "spread_bias_adj": 0.7,
-      "pred_total": 221.2,
-      "raw_total": 223.0,
-      "total_bias_adj": -1.8,
-      "away_expected": 107.5,
-      "home_expected": 114.2
-    },
-    {
-      "game_date": "20261214",
-      "home": "Sacramento Kings",
-      "away": "New Orleans Pelicans",
-      "home_record": "3-20",
-      "away_record": "7-18",
-      "home_prob": 39.1,
-      "away_prob": 60.9,
-      "model_margin": -3.0,
-      "home_elo": 1079,
-      "away_elo": 1327,
-      "status": "Scheduled",
-      "b2b_home": false,
-      "b2b_away": false,
-      "rest_home": 4,
-      "rest_away": 4,
-      "injuries": {
-        "home_out": [
-          {
-            "name": "Keegan Murray",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Ben Simmons",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "home_gtd": [],
-        "away_out": [
-          {
-            "name": "Bennedict Mathurin",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Karlo Matkovic",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "away_gtd": []
-      },
-      "pred_spread": -6.4,
-      "spread_model_raw": -14.7,
-      "spread_bias_adj": 0.7,
-      "pred_total": 226.6,
-      "raw_total": 228.4,
-      "total_bias_adj": -1.8,
-      "away_expected": 115.0,
-      "home_expected": 111.3
-    }
-  ],
-  "next_games": [
-    {
-      "game_date": "20261216",
-      "home": "Cleveland Cavaliers",
-      "away": "San Antonio Spurs",
-      "home_record": "10-15",
-      "away_record": "20-5",
-      "home_prob": 27.7,
-      "away_prob": 72.3,
-      "model_margin": -6.4,
-      "home_elo": 1374,
-      "away_elo": 1709,
-      "status": "Scheduled",
-      "b2b_home": false,
-      "b2b_away": false,
-      "rest_home": 2,
-      "rest_away": 3,
-      "injuries": {
-        "home_out": [
-          {
-            "name": "Norchad Omier",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Nae'Qwan Tomlin",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "home_gtd": [],
-        "away_out": [
-          {
-            "name": "Dylan Harper",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "De'Aaron Fox",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Keldon Johnson",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Jayden Quaintance",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "away_gtd": []
-      },
-      "pred_spread": -3.7,
-      "spread_model_raw": -0.8,
-      "spread_bias_adj": 0.7,
-      "pred_total": 226.2,
-      "raw_total": 227.9,
-      "total_bias_adj": -1.8,
-      "away_expected": 116.9,
-      "home_expected": 109.0
-    },
-    {
-      "game_date": "20261216",
-      "home": "Portland Trail Blazers",
-      "away": "Denver Nuggets",
-      "home_record": "15-10",
-      "away_record": "13-10",
-      "home_prob": 78.7,
-      "away_prob": 21.3,
-      "model_margin": 8.6,
-      "home_elo": 1623,
-      "away_elo": 1598,
-      "status": "Scheduled",
-      "b2b_home": false,
-      "b2b_away": false,
-      "rest_home": 2,
       "rest_away": 2,
-      "injuries": {
-        "home_out": [
-          {
-            "name": "Damian Lillard",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Jrue Holiday",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Vit Krejci",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Shaedon Sharpe",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "home_gtd": [],
-        "away_out": [
-          {
-            "name": "Spencer Jones",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "away_gtd": []
-      },
-      "pred_spread": 7.8,
-      "spread_model_raw": 4.6,
-      "spread_bias_adj": 0.7,
-      "pred_total": 225.6,
-      "raw_total": 227.3,
-      "total_bias_adj": -1.8,
-      "away_expected": 112.2,
-      "home_expected": 113.2
-    },
-    {
-      "game_date": "20261217",
-      "home": "Boston Celtics",
-      "away": "Washington Wizards",
-      "home_record": "17-8",
-      "away_record": "9-16",
-      "home_prob": 91.9,
-      "away_prob": 8.1,
-      "model_margin": 15.1,
-      "home_elo": 1801,
-      "away_elo": 1399,
-      "status": "Scheduled",
-      "b2b_home": true,
-      "b2b_away": false,
-      "rest_home": 1,
-      "rest_away": 2,
-      "injuries": {
-        "home_out": [
-          {
-            "name": "Neemias Queta",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Paul George",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Payton Pritchard",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "home_gtd": [],
-        "away_out": [
-          {
-            "name": "Tristan Vukcevic",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Justin Champagnie",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Jamir Watkins",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "away_gtd": [
-          {
-            "name": "Kyshawn George",
-            "status": "Day-To-Day",
-            "detail": "day-to-day"
-          }
-        ]
-      },
-      "pred_spread": 13.7,
-      "spread_model_raw": 9.4,
-      "spread_bias_adj": 0.7,
-      "pred_total": 213.5,
-      "raw_total": 215.3,
-      "total_bias_adj": -1.8,
-      "away_expected": 103.5,
-      "home_expected": 111.7
-    },
-    {
-      "game_date": "20261217",
-      "home": "Charlotte Hornets",
-      "away": "LA Clippers",
-      "home_record": "6-17",
-      "away_record": "5-18",
-      "home_prob": 59.7,
-      "away_prob": 40.3,
-      "model_margin": 2.7,
-      "home_elo": 1220,
-      "away_elo": 1248,
-      "status": "Scheduled",
-      "b2b_home": false,
-      "b2b_away": false,
-      "rest_home": 2,
-      "rest_away": 4,
       "injuries": {
         "home_out": [
           {
@@ -340,52 +27,58 @@
         "home_gtd": [],
         "away_out": [
           {
-            "name": "Yanic Konan Niederhauser",
+            "name": "Collin Murray-Boyles",
             "status": "Out",
             "detail": "out"
           },
           {
-            "name": "Bradley Beal",
+            "name": "RJ Barrett",
             "status": "Out",
             "detail": "out"
           },
           {
-            "name": "Jordan Miller",
+            "name": "Trayce Jackson-Davis",
             "status": "Out",
             "detail": "out"
           }
         ],
-        "away_gtd": []
+        "away_gtd": [
+          {
+            "name": "Allen Graves",
+            "status": "Day-To-Day",
+            "detail": "day-to-day"
+          }
+        ]
       },
-      "pred_spread": 2.4,
-      "spread_model_raw": -3.2,
-      "spread_bias_adj": 0.7,
-      "pred_total": 214.7,
-      "raw_total": 216.4,
+      "pred_spread": -7.7,
+      "spread_model_raw": -9.9,
+      "spread_bias_adj": 0.6,
+      "pred_total": 217.4,
+      "raw_total": 219.2,
       "total_bias_adj": -1.8,
-      "away_expected": 108.3,
-      "home_expected": 107.8
+      "away_expected": 110.8,
+      "home_expected": 107.6
     },
     {
-      "game_date": "20261217",
+      "game_date": "20261215",
       "home": "Detroit Pistons",
-      "away": "Phoenix Suns",
+      "away": "Brooklyn Nets",
       "home_record": "15-9",
-      "away_record": "10-14",
-      "home_prob": 86.4,
-      "away_prob": 13.6,
-      "model_margin": 11.8,
-      "home_elo": 1688,
-      "away_elo": 1372,
-      "status": "Scheduled",
-      "b2b_home": true,
+      "away_record": "8-16",
+      "home_prob": 85.2,
+      "away_prob": 14.8,
+      "model_margin": 11.2,
+      "home_elo": 1683,
+      "away_elo": 1421,
+      "status": "Halftime",
+      "b2b_home": false,
       "b2b_away": false,
-      "rest_home": 1,
+      "rest_home": 2,
       "rest_away": 2,
       "injuries": {
         "home_out": [
           {
-            "name": "Paul Reed",
+            "name": "Jalen Duren",
             "status": "Out",
             "detail": "out"
           },
@@ -395,7 +88,7 @@
             "detail": "out"
           },
           {
-            "name": "Jalen Duren",
+            "name": "Paul Reed",
             "status": "Out",
             "detail": "out"
           },
@@ -413,128 +106,48 @@
         "home_gtd": [],
         "away_out": [
           {
-            "name": "Luke Kennard",
+            "name": "Trey Murphy III",
             "status": "Out",
             "detail": "out"
           },
           {
-            "name": "Mark Williams",
+            "name": "Moritz Wagner",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Nolan Traore",
             "status": "Out",
             "detail": "out"
           }
         ],
-        "away_gtd": [
-          {
-            "name": "Khaman Maluach",
-            "status": "Day-To-Day",
-            "detail": "day-to-day"
-          }
-        ]
+        "away_gtd": []
       },
-      "pred_spread": 9.2,
-      "spread_model_raw": 2.6,
-      "spread_bias_adj": 0.7,
-      "pred_total": 217.4,
-      "raw_total": 219.2,
+      "pred_spread": 11.4,
+      "spread_model_raw": 10.0,
+      "spread_bias_adj": 0.6,
+      "pred_total": 217.7,
+      "raw_total": 219.4,
       "total_bias_adj": -1.8,
-      "away_expected": 107.3,
-      "home_expected": 111.1
+      "away_expected": 107.9,
+      "home_expected": 110.7
     },
     {
-      "game_date": "20261217",
-      "home": "Indiana Pacers",
-      "away": "Golden State Warriors",
-      "home_record": "10-15",
-      "away_record": "14-10",
-      "home_prob": 22.7,
-      "away_prob": 77.3,
-      "model_margin": -8.1,
-      "home_elo": 1416,
-      "away_elo": 1622,
-      "status": "Scheduled",
-      "b2b_home": true,
-      "b2b_away": false,
-      "rest_home": 1,
-      "rest_away": 2,
-      "injuries": {
-        "home_out": [
-          {
-            "name": "Tyrese Haliburton",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Johnny Furphy",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Quenton Jackson",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Ben Sheppard",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "home_gtd": [],
-        "away_out": [
-          {
-            "name": "Moses Moody",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Jimmy Butler III",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Kristaps Porzingis",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "away_gtd": [
-          {
-            "name": "Gary Payton II",
-            "status": "Day-To-Day",
-            "detail": "day-to-day"
-          },
-          {
-            "name": "Draymond Green",
-            "status": "Day-To-Day",
-            "detail": "day-to-day"
-          }
-        ]
-      },
-      "pred_spread": -8.2,
-      "spread_model_raw": -10.2,
-      "spread_bias_adj": 0.7,
-      "pred_total": 225.4,
-      "raw_total": 227.2,
-      "total_bias_adj": -1.8,
-      "away_expected": 112.1,
-      "home_expected": 113.2
-    },
-    {
-      "game_date": "20261217",
+      "game_date": "20261215",
       "home": "Orlando Magic",
-      "away": "Cleveland Cavaliers",
+      "away": "Philadelphia 76ers",
       "home_record": "12-11",
-      "away_record": "10-15",
-      "home_prob": 70.6,
-      "away_prob": 29.4,
-      "model_margin": 5.8,
-      "home_elo": 1620,
-      "away_elo": 1374,
-      "status": "Scheduled",
+      "away_record": "18-8",
+      "home_prob": 46.1,
+      "away_prob": 53.9,
+      "model_margin": -1.1,
+      "home_elo": 1626,
+      "away_elo": 1636,
+      "status": "Halftime",
       "b2b_home": false,
       "b2b_away": false,
-      "rest_home": 2,
-      "rest_away": 2,
+      "rest_home": 3,
+      "rest_away": 3,
       "injuries": {
         "home_out": [
           {
@@ -566,63 +179,160 @@
         "home_gtd": [],
         "away_out": [
           {
-            "name": "Norchad Omier",
+            "name": "Jaylen Brown",
             "status": "Out",
             "detail": "out"
           },
           {
-            "name": "Nae'Qwan Tomlin",
+            "name": "Dean Wade",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Ariel Hukporti",
             "status": "Out",
             "detail": "out"
           }
         ],
         "away_gtd": []
       },
-      "pred_spread": 9.7,
-      "spread_model_raw": 15.0,
-      "spread_bias_adj": 0.7,
-      "pred_total": 220.8,
-      "raw_total": 222.5,
+      "pred_spread": -2.3,
+      "spread_model_raw": -6.5,
+      "spread_bias_adj": 0.6,
+      "pred_total": 213.9,
+      "raw_total": 215.6,
       "total_bias_adj": -1.8,
-      "away_expected": 108.1,
-      "home_expected": 113.2
+      "away_expected": 106.0,
+      "home_expected": 109.4
     },
     {
-      "game_date": "20261217",
-      "home": "Brooklyn Nets",
-      "away": "Dallas Mavericks",
-      "home_record": "8-16",
-      "away_record": "13-10",
-      "home_prob": 37.2,
-      "away_prob": 62.8,
-      "model_margin": -3.5,
-      "home_elo": 1423,
-      "away_elo": 1539,
-      "status": "Scheduled",
-      "b2b_home": true,
+      "game_date": "20261215",
+      "home": "Boston Celtics",
+      "away": "Washington Wizards",
+      "home_record": "17-8",
+      "away_record": "9-16",
+      "home_prob": 92.3,
+      "away_prob": 7.7,
+      "model_margin": 15.4,
+      "home_elo": 1807,
+      "away_elo": 1392,
+      "status": "In Progress",
+      "b2b_home": false,
       "b2b_away": false,
-      "rest_home": 1,
-      "rest_away": 4,
+      "rest_home": 2,
+      "rest_away": 3,
       "injuries": {
         "home_out": [
           {
-            "name": "Grant Nelson",
+            "name": "Mitchell Robinson",
             "status": "Out",
             "detail": "out"
           },
           {
-            "name": "Moritz Wagner",
+            "name": "Payton Pritchard",
             "status": "Out",
             "detail": "out"
           },
           {
-            "name": "Nolan Traore",
+            "name": "Jayson Tatum",
             "status": "Out",
             "detail": "out"
           }
         ],
         "home_gtd": [],
         "away_out": [
+          {
+            "name": "Tristan Vukcevic",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Justin Champagnie",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Jamir Watkins",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": 14.0,
+      "spread_model_raw": 9.6,
+      "spread_bias_adj": 0.6,
+      "pred_total": 213.5,
+      "raw_total": 215.3,
+      "total_bias_adj": -1.8,
+      "away_expected": 103.5,
+      "home_expected": 111.7
+    },
+    {
+      "game_date": "20261215",
+      "home": "Chicago Bulls",
+      "away": "Miami Heat",
+      "home_record": "10-14",
+      "away_record": "16-8",
+      "home_prob": 39.9,
+      "away_prob": 60.1,
+      "model_margin": -2.8,
+      "home_elo": 1416,
+      "away_elo": 1637,
+      "status": "In Progress",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 2,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Leonard Miller",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Caleb Wilson",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [],
+        "away_gtd": []
+      },
+      "pred_spread": -1.3,
+      "spread_model_raw": -0.6,
+      "spread_bias_adj": 0.6,
+      "pred_total": 229.8,
+      "raw_total": 231.6,
+      "total_bias_adj": -1.8,
+      "away_expected": 116.7,
+      "home_expected": 112.3
+    },
+    {
+      "game_date": "20261215",
+      "home": "Dallas Mavericks",
+      "away": "Milwaukee Bucks",
+      "home_record": "13-10",
+      "away_record": "5-21",
+      "home_prob": 92.7,
+      "away_prob": 7.3,
+      "model_margin": 15.6,
+      "home_elo": 1541,
+      "away_elo": 1234,
+      "status": "In Progress",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 5,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Kyrie Irving",
+            "status": "Out",
+            "detail": "out"
+          },
           {
             "name": "Sergio de Larrea",
             "status": "Out",
@@ -639,172 +349,64 @@
             "detail": "out"
           }
         ],
-        "away_gtd": [
-          {
-            "name": "Kyrie Irving",
-            "status": "Day-To-Day",
-            "detail": "day-to-day"
-          },
-          {
-            "name": "Moussa Cisse",
-            "status": "Day-To-Day",
-            "detail": "day-to-day"
-          },
+        "home_gtd": [
           {
             "name": "Jett Howard",
             "status": "Day-To-Day",
             "detail": "day-to-day"
           }
-        ]
+        ],
+        "away_out": [
+          {
+            "name": "Kyle Kuzma",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Jaime Jaquez Jr.",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Myles Turner",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
       },
-      "pred_spread": -1.9,
-      "spread_model_raw": -0.8,
-      "spread_bias_adj": 0.7,
-      "pred_total": 223.5,
-      "raw_total": 225.2,
+      "pred_spread": 13.6,
+      "spread_model_raw": 7.9,
+      "spread_bias_adj": 0.6,
+      "pred_total": 228.1,
+      "raw_total": 229.9,
       "total_bias_adj": -1.8,
-      "away_expected": 112.8,
-      "home_expected": 110.8
+      "away_expected": 111.3,
+      "home_expected": 116.2
     },
     {
-      "game_date": "20261217",
-      "home": "Toronto Raptors",
-      "away": "San Antonio Spurs",
-      "home_record": "10-14",
-      "away_record": "20-5",
-      "home_prob": 52.0,
-      "away_prob": 48.0,
-      "model_margin": 0.6,
-      "home_elo": 1389,
-      "away_elo": 1709,
-      "status": "Scheduled",
-      "b2b_home": true,
+      "game_date": "20261215",
+      "home": "Memphis Grizzlies",
+      "away": "Golden State Warriors",
+      "home_record": "17-9",
+      "away_record": "14-10",
+      "home_prob": 59.4,
+      "away_prob": 40.6,
+      "model_margin": 2.6,
+      "home_elo": 1672,
+      "away_elo": 1627,
+      "status": "In Progress",
+      "b2b_home": false,
       "b2b_away": false,
-      "rest_home": 1,
+      "rest_home": 3,
       "rest_away": 3,
       "injuries": {
         "home_out": [
           {
-            "name": "Collin Murray-Boyles",
+            "name": "Karim Lopez",
             "status": "Out",
             "detail": "out"
           },
-          {
-            "name": "Trayce Jackson-Davis",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "home_gtd": [],
-        "away_out": [
-          {
-            "name": "Dylan Harper",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "De'Aaron Fox",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Keldon Johnson",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Jayden Quaintance",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "away_gtd": []
-      },
-      "pred_spread": -1.2,
-      "spread_model_raw": -15.6,
-      "spread_bias_adj": 0.7,
-      "pred_total": 224.0,
-      "raw_total": 225.8,
-      "total_bias_adj": -1.8,
-      "away_expected": 114.0,
-      "home_expected": 110.0
-    },
-    {
-      "game_date": "20261217",
-      "home": "Chicago Bulls",
-      "away": "Utah Jazz",
-      "home_record": "10-14",
-      "away_record": "7-19",
-      "home_prob": 63.6,
-      "away_prob": 36.4,
-      "model_margin": 3.7,
-      "home_elo": 1400,
-      "away_elo": 1391,
-      "status": "Scheduled",
-      "b2b_home": true,
-      "b2b_away": false,
-      "rest_home": 1,
-      "rest_away": 2,
-      "injuries": {
-        "home_out": [
-          {
-            "name": "Leonard Miller",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Norman Powell",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Caleb Wilson",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "home_gtd": [],
-        "away_out": [
-          {
-            "name": "Jaren Jackson Jr.",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Josh Green",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "away_gtd": []
-      },
-      "pred_spread": 4.0,
-      "spread_model_raw": 2.7,
-      "spread_bias_adj": 0.7,
-      "pred_total": 227.8,
-      "raw_total": 229.5,
-      "total_bias_adj": -1.8,
-      "away_expected": 114.2,
-      "home_expected": 113.1
-    },
-    {
-      "game_date": "20261217",
-      "home": "Memphis Grizzlies",
-      "away": "Miami Heat",
-      "home_record": "17-9",
-      "away_record": "16-8",
-      "home_prob": 69.0,
-      "away_prob": 31.0,
-      "model_margin": 5.3,
-      "home_elo": 1674,
-      "away_elo": 1636,
-      "status": "Scheduled",
-      "b2b_home": false,
-      "b2b_away": false,
-      "rest_home": 2,
-      "rest_away": 2,
-      "injuries": {
-        "home_out": [
           {
             "name": "Ty Jerome",
             "status": "Out",
@@ -827,49 +429,59 @@
           }
         ],
         "home_gtd": [],
-        "away_out": [],
-        "away_gtd": [
+        "away_out": [
           {
-            "name": "Pelle Larsson",
-            "status": "Day-To-Day",
-            "detail": "day-to-day"
-          }
-        ]
-      },
-      "pred_spread": 5.2,
-      "spread_model_raw": 3.0,
-      "spread_bias_adj": 0.7,
-      "pred_total": 222.6,
-      "raw_total": 224.3,
-      "total_bias_adj": -1.8,
-      "away_expected": 111.1,
-      "home_expected": 111.7
-    },
-    {
-      "game_date": "20261217",
-      "home": "New Orleans Pelicans",
-      "away": "New York Knicks",
-      "home_record": "7-18",
-      "away_record": "13-12",
-      "home_prob": 47.3,
-      "away_prob": 52.7,
-      "model_margin": -0.7,
-      "home_elo": 1327,
-      "away_elo": 1439,
-      "status": "Scheduled",
-      "b2b_home": false,
-      "b2b_away": false,
-      "rest_home": 4,
-      "rest_away": 2,
-      "injuries": {
-        "home_out": [
-          {
-            "name": "Bennedict Mathurin",
+            "name": "Moses Moody",
             "status": "Out",
             "detail": "out"
           },
           {
-            "name": "Karlo Matkovic",
+            "name": "Jimmy Butler III",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Kristaps Porzingis",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": 9.0,
+      "spread_model_raw": 19.1,
+      "spread_bias_adj": 0.6,
+      "pred_total": 218.3,
+      "raw_total": 220.1,
+      "total_bias_adj": -1.8,
+      "away_expected": 108.6,
+      "home_expected": 110.6
+    },
+    {
+      "game_date": "20261215",
+      "home": "Houston Rockets",
+      "away": "New York Knicks",
+      "home_record": "19-6",
+      "away_record": "13-12",
+      "home_prob": 85.3,
+      "away_prob": 14.7,
+      "model_margin": 11.3,
+      "home_elo": 1746,
+      "away_elo": 1439,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 2,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Alperen Sengun",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Fred VanVleet",
             "status": "Out",
             "detail": "out"
           }
@@ -889,389 +501,51 @@
         ],
         "away_gtd": []
       },
-      "pred_spread": -2.1,
-      "spread_model_raw": -6.4,
-      "spread_bias_adj": 0.7,
-      "pred_total": 224.0,
-      "raw_total": 225.7,
+      "pred_spread": 10.1,
+      "spread_model_raw": 6.1,
+      "spread_bias_adj": 0.6,
+      "pred_total": 220.7,
+      "raw_total": 222.5,
       "total_bias_adj": -1.8,
-      "away_expected": 113.0,
-      "home_expected": 111.0
+      "away_expected": 108.2,
+      "home_expected": 113.1
     },
     {
-      "game_date": "20261217",
-      "home": "Oklahoma City Thunder",
-      "away": "Sacramento Kings",
-      "home_record": "13-12",
-      "away_record": "3-20",
-      "home_prob": 90.3,
-      "away_prob": 9.7,
-      "model_margin": 14.0,
-      "home_elo": 1429,
-      "away_elo": 1079,
-      "status": "Scheduled",
-      "b2b_home": true,
-      "b2b_away": false,
-      "rest_home": 1,
-      "rest_away": 4,
-      "injuries": {
-        "home_out": [
-          {
-            "name": "Isaiah Hartenstein",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Jalen Williams",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Thomas Sorber",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Cason Wallace",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Chet Holmgren",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "home_gtd": [],
-        "away_out": [
-          {
-            "name": "Keegan Murray",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Ben Simmons",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "away_gtd": []
-      },
-      "pred_spread": 14.8,
-      "spread_model_raw": 14.2,
-      "spread_bias_adj": 0.7,
-      "pred_total": 221.5,
-      "raw_total": 223.3,
-      "total_bias_adj": -1.8,
-      "away_expected": 107.4,
-      "home_expected": 114.6
-    },
-    {
-      "game_date": "20261217",
-      "home": "Houston Rockets",
-      "away": "Milwaukee Bucks",
-      "home_record": "19-6",
-      "away_record": "5-21",
-      "home_prob": 95.8,
-      "away_prob": 4.2,
-      "model_margin": 18.6,
-      "home_elo": 1759,
-      "away_elo": 1236,
-      "status": "Scheduled",
-      "b2b_home": true,
-      "b2b_away": false,
-      "rest_home": 1,
-      "rest_away": 2,
-      "injuries": {
-        "home_out": [],
-        "home_gtd": [],
-        "away_out": [
-          {
-            "name": "Myles Turner",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "away_gtd": [
-          {
-            "name": "Gary Trent Jr.",
-            "status": "Day-To-Day",
-            "detail": "day-to-day"
-          },
-          {
-            "name": "Kyle Kuzma",
-            "status": "Day-To-Day",
-            "detail": "day-to-day"
-          }
-        ]
-      },
-      "pred_spread": 13.8,
-      "spread_model_raw": 2.9,
-      "spread_bias_adj": 0.7,
-      "pred_total": 229.9,
-      "raw_total": 231.6,
-      "total_bias_adj": -1.8,
-      "away_expected": 109.8,
-      "home_expected": 119.2
-    },
-    {
-      "game_date": "20261217",
-      "home": "Minnesota Timberwolves",
-      "away": "Los Angeles Lakers",
-      "home_record": "19-7",
-      "away_record": "18-6",
-      "home_prob": 62.9,
-      "away_prob": 37.1,
-      "model_margin": 3.6,
-      "home_elo": 1664,
-      "away_elo": 1696,
-      "status": "Scheduled",
-      "b2b_home": false,
-      "b2b_away": false,
-      "rest_home": 2,
-      "rest_away": 4,
-      "injuries": {
-        "home_out": [
-          {
-            "name": "LaMelo Ball",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Jaylen Clark",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Donte DiVincenzo",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Anthony Edwards",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "home_gtd": [
-          {
-            "name": "Terrence Shannon Jr.",
-            "status": "Day-To-Day",
-            "detail": "day-to-day"
-          },
-          {
-            "name": "Joan Beringer",
-            "status": "Day-To-Day",
-            "detail": "day-to-day"
-          }
-        ],
-        "away_out": [
-          {
-            "name": "Luka Doncic",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "away_gtd": []
-      },
-      "pred_spread": 2.9,
-      "spread_model_raw": -5.5,
-      "spread_bias_adj": 0.7,
-      "pred_total": 223.2,
-      "raw_total": 224.9,
-      "total_bias_adj": -1.8,
-      "away_expected": 110.7,
-      "home_expected": 112.7
-    },
-    {
-      "game_date": "20261218",
-      "home": "Indiana Pacers",
-      "away": "Portland Trail Blazers",
-      "home_record": "10-15",
-      "away_record": "15-10",
-      "home_prob": 30.9,
-      "away_prob": 69.1,
-      "model_margin": -5.4,
-      "home_elo": 1416,
-      "away_elo": 1623,
-      "status": "Scheduled",
-      "b2b_home": true,
-      "b2b_away": false,
-      "rest_home": 1,
-      "rest_away": 2,
-      "injuries": {
-        "home_out": [
-          {
-            "name": "Tyrese Haliburton",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Johnny Furphy",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Quenton Jackson",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Ben Sheppard",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "home_gtd": [],
-        "away_out": [
-          {
-            "name": "Damian Lillard",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Jrue Holiday",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Vit Krejci",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Shaedon Sharpe",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "away_gtd": []
-      },
-      "pred_spread": -5.6,
-      "spread_model_raw": -8.0,
-      "spread_bias_adj": 0.7,
-      "pred_total": 223.7,
-      "raw_total": 225.4,
-      "total_bias_adj": -1.8,
-      "away_expected": 110.9,
-      "home_expected": 112.9
-    },
-    {
-      "game_date": "20261218",
-      "home": "Philadelphia 76ers",
-      "away": "Dallas Mavericks",
-      "home_record": "18-8",
-      "away_record": "13-10",
-      "home_prob": 61.8,
-      "away_prob": 38.2,
-      "model_margin": 3.2,
-      "home_elo": 1647,
-      "away_elo": 1539,
-      "status": "Scheduled",
-      "b2b_home": false,
-      "b2b_away": false,
-      "rest_home": 2,
-      "rest_away": 4,
-      "injuries": {
-        "home_out": [
-          {
-            "name": "Jaylen Brown",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Dean Wade",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Ariel Hukporti",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "home_gtd": [
-          {
-            "name": "Dominick Barlow",
-            "status": "Day-To-Day",
-            "detail": "day-to-day"
-          }
-        ],
-        "away_out": [
-          {
-            "name": "Sergio de Larrea",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Dereck Lively II",
-            "status": "Out",
-            "detail": "out"
-          },
-          {
-            "name": "Tarik Biberovic",
-            "status": "Out",
-            "detail": "out"
-          }
-        ],
-        "away_gtd": [
-          {
-            "name": "Kyrie Irving",
-            "status": "Day-To-Day",
-            "detail": "day-to-day"
-          },
-          {
-            "name": "Moussa Cisse",
-            "status": "Day-To-Day",
-            "detail": "day-to-day"
-          },
-          {
-            "name": "Jett Howard",
-            "status": "Day-To-Day",
-            "detail": "day-to-day"
-          }
-        ]
-      },
-      "pred_spread": 7.3,
-      "spread_model_raw": 12.9,
-      "spread_bias_adj": 0.7,
-      "pred_total": 219.4,
-      "raw_total": 221.1,
-      "total_bias_adj": -1.8,
-      "away_expected": 111.3,
-      "home_expected": 108.8
-    },
-    {
-      "game_date": "20261218",
-      "home": "Denver Nuggets",
+      "game_date": "20261215",
+      "home": "Phoenix Suns",
       "away": "Atlanta Hawks",
-      "home_record": "13-10",
+      "home_record": "10-14",
       "away_record": "15-9",
-      "home_prob": 40.7,
-      "away_prob": 59.3,
-      "model_margin": -2.5,
-      "home_elo": 1598,
-      "away_elo": 1678,
+      "home_prob": 34.0,
+      "away_prob": 66.0,
+      "model_margin": -4.5,
+      "home_elo": 1366,
+      "away_elo": 1685,
       "status": "Scheduled",
       "b2b_home": false,
       "b2b_away": false,
-      "rest_home": 2,
-      "rest_away": 2,
+      "rest_home": 3,
+      "rest_away": 3,
       "injuries": {
         "home_out": [
           {
-            "name": "Spencer Jones",
+            "name": "Luke Kennard",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Koa Peat",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Mark Williams",
             "status": "Out",
             "detail": "out"
           }
         ],
         "home_gtd": [],
         "away_out": [
-          {
-            "name": "Luguentz Dort",
-            "status": "Out",
-            "detail": "out"
-          },
           {
             "name": "Jalen Johnson",
             "status": "Out",
@@ -1300,83 +574,2062 @@
         ],
         "away_gtd": []
       },
-      "pred_spread": -3.6,
-      "spread_model_raw": -7.5,
-      "spread_bias_adj": 0.7,
+      "pred_spread": -6.2,
+      "spread_model_raw": -11.3,
+      "spread_bias_adj": 0.6,
+      "pred_total": 223.6,
+      "raw_total": 225.4,
+      "total_bias_adj": -1.8,
+      "away_expected": 113.6,
+      "home_expected": 110.1
+    },
+    {
+      "game_date": "20261215",
+      "home": "Utah Jazz",
+      "away": "Minnesota Timberwolves",
+      "home_record": "7-19",
+      "away_record": "19-7",
+      "home_prob": 31.3,
+      "away_prob": 68.7,
+      "model_margin": -5.2,
+      "home_elo": 1387,
+      "away_elo": 1664,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 3,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Josh Green",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Jaylen Clark",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Terrence Shannon Jr.",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Donte DiVincenzo",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Anthony Edwards",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": -4.9,
+      "spread_model_raw": -6.0,
+      "spread_bias_adj": 0.6,
+      "pred_total": 224.8,
+      "raw_total": 226.6,
+      "total_bias_adj": -1.8,
+      "away_expected": 115.0,
+      "home_expected": 109.7
+    },
+    {
+      "game_date": "20261215",
+      "home": "Los Angeles Lakers",
+      "away": "New Orleans Pelicans",
+      "home_record": "18-6",
+      "away_record": "8-18",
+      "home_prob": 89.3,
+      "away_prob": 10.7,
+      "model_margin": 13.4,
+      "home_elo": 1692,
+      "away_elo": 1335,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 5,
+      "rest_away": 2,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Bronny James",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Luka Doncic",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Bennedict Mathurin",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Karlo Matkovic",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": 12.9,
+      "spread_model_raw": 10.3,
+      "spread_bias_adj": 0.6,
+      "pred_total": 229.5,
+      "raw_total": 231.3,
+      "total_bias_adj": -1.8,
+      "away_expected": 112.5,
+      "home_expected": 116.2
+    }
+  ],
+  "next_games": [
+    {
+      "game_date": "20261217",
+      "home": "Boston Celtics",
+      "away": "Washington Wizards",
+      "home_record": "17-8",
+      "away_record": "9-16",
+      "home_prob": 92.3,
+      "away_prob": 7.7,
+      "model_margin": 15.4,
+      "home_elo": 1807,
+      "away_elo": 1392,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 2,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Mitchell Robinson",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Payton Pritchard",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Jayson Tatum",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Tristan Vukcevic",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Justin Champagnie",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Jamir Watkins",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": 14.0,
+      "spread_model_raw": 9.6,
+      "spread_bias_adj": 0.6,
+      "pred_total": 213.5,
+      "raw_total": 215.3,
+      "total_bias_adj": -1.8,
+      "away_expected": 103.5,
+      "home_expected": 111.7
+    },
+    {
+      "game_date": "20261217",
+      "home": "Charlotte Hornets",
+      "away": "LA Clippers",
+      "home_record": "6-17",
+      "away_record": "5-19",
+      "home_prob": 60.4,
+      "away_prob": 39.6,
+      "model_margin": 2.8,
+      "home_elo": 1228,
+      "away_elo": 1247,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 3,
+      "rest_away": 2,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Kon Knueppel",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Bradley Beal",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Jordan Miller",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": 4.8,
+      "spread_model_raw": 6.5,
+      "spread_bias_adj": 0.6,
+      "pred_total": 214.8,
+      "raw_total": 216.5,
+      "total_bias_adj": -1.8,
+      "away_expected": 108.2,
+      "home_expected": 107.9
+    },
+    {
+      "game_date": "20261217",
+      "home": "Detroit Pistons",
+      "away": "Phoenix Suns",
+      "home_record": "15-9",
+      "away_record": "10-14",
+      "home_prob": 86.4,
+      "away_prob": 13.6,
+      "model_margin": 11.9,
+      "home_elo": 1683,
+      "away_elo": 1366,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 2,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Jalen Duren",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Javonte Green",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Paul Reed",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Cade Cunningham",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Taurean Prince",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Luke Kennard",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Koa Peat",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Mark Williams",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": 9.6,
+      "spread_model_raw": 3.7,
+      "spread_bias_adj": 0.6,
+      "pred_total": 217.4,
+      "raw_total": 219.2,
+      "total_bias_adj": -1.8,
+      "away_expected": 107.3,
+      "home_expected": 111.1
+    },
+    {
+      "game_date": "20261217",
+      "home": "Indiana Pacers",
+      "away": "Golden State Warriors",
+      "home_record": "10-15",
+      "away_record": "14-10",
+      "home_prob": 22.7,
+      "away_prob": 77.3,
+      "model_margin": -8.1,
+      "home_elo": 1421,
+      "away_elo": 1627,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 2,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Quenton Jackson",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Ben Sheppard",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [
+          {
+            "name": "Tyrese Haliburton",
+            "status": "Day-To-Day",
+            "detail": "day-to-day"
+          }
+        ],
+        "away_out": [
+          {
+            "name": "Moses Moody",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Jimmy Butler III",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Kristaps Porzingis",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": -8.4,
+      "spread_model_raw": -11.0,
+      "spread_bias_adj": 0.6,
+      "pred_total": 225.4,
+      "raw_total": 227.2,
+      "total_bias_adj": -1.8,
+      "away_expected": 112.1,
+      "home_expected": 113.1
+    },
+    {
+      "game_date": "20261217",
+      "home": "Orlando Magic",
+      "away": "Cleveland Cavaliers",
+      "home_record": "12-11",
+      "away_record": "10-15",
+      "home_prob": 71.3,
+      "away_prob": 28.7,
+      "model_margin": 6.0,
+      "home_elo": 1626,
+      "away_elo": 1369,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 3,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Franz Wagner",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Izaiyah Nelson",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Noah Penda",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Jonathan Isaac",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Paolo Banchero",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Nae'Qwan Tomlin",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": 7.7,
+      "spread_model_raw": 8.9,
+      "spread_bias_adj": 0.6,
+      "pred_total": 220.8,
+      "raw_total": 222.5,
+      "total_bias_adj": -1.8,
+      "away_expected": 108.1,
+      "home_expected": 113.2
+    },
+    {
+      "game_date": "20261217",
+      "home": "Brooklyn Nets",
+      "away": "Dallas Mavericks",
+      "home_record": "8-16",
+      "away_record": "13-10",
+      "home_prob": 36.9,
+      "away_prob": 63.1,
+      "model_margin": -3.6,
+      "home_elo": 1421,
+      "away_elo": 1541,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 2,
+      "rest_away": 5,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Trey Murphy III",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Moritz Wagner",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Nolan Traore",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Kyrie Irving",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Sergio de Larrea",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Dereck Lively II",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Tarik Biberovic",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": [
+          {
+            "name": "Jett Howard",
+            "status": "Day-To-Day",
+            "detail": "day-to-day"
+          }
+        ]
+      },
+      "pred_spread": -3.9,
+      "spread_model_raw": -6.3,
+      "spread_bias_adj": 0.6,
+      "pred_total": 223.6,
+      "raw_total": 225.4,
+      "total_bias_adj": -1.8,
+      "away_expected": 112.5,
+      "home_expected": 111.2
+    },
+    {
+      "game_date": "20261217",
+      "home": "Toronto Raptors",
+      "away": "San Antonio Spurs",
+      "home_record": "10-14",
+      "away_record": "21-5",
+      "home_prob": 52.2,
+      "away_prob": 47.8,
+      "model_margin": 0.6,
+      "home_elo": 1389,
+      "away_elo": 1709,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 2,
+      "rest_away": 2,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Collin Murray-Boyles",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "RJ Barrett",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Trayce Jackson-Davis",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [
+          {
+            "name": "Allen Graves",
+            "status": "Day-To-Day",
+            "detail": "day-to-day"
+          }
+        ],
+        "away_out": [
+          {
+            "name": "Luke Kornet",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Jayden Quaintance",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "De'Aaron Fox",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Keldon Johnson",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": [
+          {
+            "name": "Dylan Harper",
+            "status": "Day-To-Day",
+            "detail": "day-to-day"
+          }
+        ]
+      },
+      "pred_spread": -1.3,
+      "spread_model_raw": -16.0,
+      "spread_bias_adj": 0.6,
+      "pred_total": 223.4,
+      "raw_total": 225.2,
+      "total_bias_adj": -1.8,
+      "away_expected": 113.5,
+      "home_expected": 110.0
+    },
+    {
+      "game_date": "20261217",
+      "home": "Chicago Bulls",
+      "away": "Utah Jazz",
+      "home_record": "10-14",
+      "away_record": "7-19",
+      "home_prob": 65.0,
+      "away_prob": 35.0,
+      "model_margin": 4.2,
+      "home_elo": 1416,
+      "away_elo": 1387,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 2,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Leonard Miller",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Caleb Wilson",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Josh Green",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": 3.9,
+      "spread_model_raw": -1.7,
+      "spread_bias_adj": 0.6,
+      "pred_total": 227.8,
+      "raw_total": 229.5,
+      "total_bias_adj": -1.8,
+      "away_expected": 114.2,
+      "home_expected": 113.1
+    },
+    {
+      "game_date": "20261217",
+      "home": "Memphis Grizzlies",
+      "away": "Miami Heat",
+      "home_record": "17-9",
+      "away_record": "16-8",
+      "home_prob": 68.8,
+      "away_prob": 31.2,
+      "model_margin": 5.3,
+      "home_elo": 1672,
+      "away_elo": 1637,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 3,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Karim Lopez",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Ty Jerome",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Cameron Boozer",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "GG Jackson",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Richie Saunders",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [],
+        "away_gtd": []
+      },
+      "pred_spread": 5.6,
+      "spread_model_raw": 4.4,
+      "spread_bias_adj": 0.6,
+      "pred_total": 222.6,
+      "raw_total": 224.3,
+      "total_bias_adj": -1.8,
+      "away_expected": 111.1,
+      "home_expected": 111.7
+    },
+    {
+      "game_date": "20261217",
+      "home": "New Orleans Pelicans",
+      "away": "New York Knicks",
+      "home_record": "8-18",
+      "away_record": "13-12",
+      "home_prob": 48.5,
+      "away_prob": 51.5,
+      "model_margin": -0.4,
+      "home_elo": 1335,
+      "away_elo": 1439,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 2,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Bennedict Mathurin",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Karlo Matkovic",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Miles McBride",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Jordan Clarkson",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": -1.1,
+      "spread_model_raw": -4.1,
+      "spread_bias_adj": 0.6,
+      "pred_total": 224.7,
+      "raw_total": 226.4,
+      "total_bias_adj": -1.8,
+      "away_expected": 113.0,
+      "home_expected": 111.5
+    },
+    {
+      "game_date": "20261217",
+      "home": "Oklahoma City Thunder",
+      "away": "Sacramento Kings",
+      "home_record": "13-12",
+      "away_record": "3-21",
+      "home_prob": 90.5,
+      "away_prob": 9.5,
+      "model_margin": 14.1,
+      "home_elo": 1433,
+      "away_elo": 1077,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 2,
+      "rest_away": 2,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Jalen Williams",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Thomas Sorber",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Cason Wallace",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Chet Holmgren",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [
+          {
+            "name": "Isaiah Hartenstein",
+            "status": "Day-To-Day",
+            "detail": "day-to-day"
+          }
+        ],
+        "away_out": [
+          {
+            "name": "Ben Simmons",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": [
+          {
+            "name": "Keegan Murray",
+            "status": "Day-To-Day",
+            "detail": "day-to-day"
+          }
+        ]
+      },
+      "pred_spread": 14.0,
+      "spread_model_raw": 11.8,
+      "spread_bias_adj": 0.6,
+      "pred_total": 221.4,
+      "raw_total": 223.2,
+      "total_bias_adj": -1.8,
+      "away_expected": 107.4,
+      "home_expected": 114.4
+    },
+    {
+      "game_date": "20261217",
+      "home": "Houston Rockets",
+      "away": "Milwaukee Bucks",
+      "home_record": "19-6",
+      "away_record": "5-21",
+      "home_prob": 95.6,
+      "away_prob": 4.4,
+      "model_margin": 18.4,
+      "home_elo": 1746,
+      "away_elo": 1234,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 2,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Alperen Sengun",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Fred VanVleet",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Kyle Kuzma",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Jaime Jaquez Jr.",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Myles Turner",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": 14.8,
+      "spread_model_raw": 6.4,
+      "spread_bias_adj": 0.6,
+      "pred_total": 229.9,
+      "raw_total": 231.6,
+      "total_bias_adj": -1.8,
+      "away_expected": 109.8,
+      "home_expected": 119.2
+    },
+    {
+      "game_date": "20261217",
+      "home": "Minnesota Timberwolves",
+      "away": "Los Angeles Lakers",
+      "home_record": "19-7",
+      "away_record": "18-6",
+      "home_prob": 63.3,
+      "away_prob": 36.7,
+      "model_margin": 3.7,
+      "home_elo": 1664,
+      "away_elo": 1692,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 3,
+      "rest_away": 5,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Jaylen Clark",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Terrence Shannon Jr.",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Donte DiVincenzo",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Anthony Edwards",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Bronny James",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Luka Doncic",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": 2.3,
+      "spread_model_raw": -9.3,
+      "spread_bias_adj": 0.6,
+      "pred_total": 223.2,
+      "raw_total": 224.9,
+      "total_bias_adj": -1.8,
+      "away_expected": 110.7,
+      "home_expected": 112.7
+    },
+    {
+      "game_date": "20261218",
+      "home": "Indiana Pacers",
+      "away": "Portland Trail Blazers",
+      "home_record": "10-15",
+      "away_record": "15-10",
+      "home_prob": 32.1,
+      "away_prob": 67.9,
+      "model_margin": -5.0,
+      "home_elo": 1421,
+      "away_elo": 1612,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 2,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Quenton Jackson",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Ben Sheppard",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [
+          {
+            "name": "Tyrese Haliburton",
+            "status": "Day-To-Day",
+            "detail": "day-to-day"
+          }
+        ],
+        "away_out": [
+          {
+            "name": "Jrue Holiday",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Damian Lillard",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Vit Krejci",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Shaedon Sharpe",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": [
+          {
+            "name": "Toumani Camara",
+            "status": "Day-To-Day",
+            "detail": "day-to-day"
+          }
+        ]
+      },
+      "pred_spread": -4.4,
+      "spread_model_raw": -4.9,
+      "spread_bias_adj": 0.6,
+      "pred_total": 223.7,
+      "raw_total": 225.4,
+      "total_bias_adj": -1.8,
+      "away_expected": 110.9,
+      "home_expected": 112.9
+    },
+    {
+      "game_date": "20261218",
+      "home": "Philadelphia 76ers",
+      "away": "Dallas Mavericks",
+      "home_record": "18-8",
+      "away_record": "13-10",
+      "home_prob": 60.8,
+      "away_prob": 39.2,
+      "model_margin": 3.0,
+      "home_elo": 1636,
+      "away_elo": 1541,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 3,
+      "rest_away": 5,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Jaylen Brown",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Dean Wade",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Ariel Hukporti",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Kyrie Irving",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Sergio de Larrea",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Dereck Lively II",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Tarik Biberovic",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": [
+          {
+            "name": "Jett Howard",
+            "status": "Day-To-Day",
+            "detail": "day-to-day"
+          }
+        ]
+      },
+      "pred_spread": 4.7,
+      "spread_model_raw": 6.0,
+      "spread_bias_adj": 0.6,
+      "pred_total": 219.5,
+      "raw_total": 221.3,
+      "total_bias_adj": -1.8,
+      "away_expected": 111.1,
+      "home_expected": 109.2
+    },
+    {
+      "game_date": "20261218",
+      "home": "Denver Nuggets",
+      "away": "Atlanta Hawks",
+      "home_record": "13-10",
+      "away_record": "15-9",
+      "home_prob": 40.5,
+      "away_prob": 59.5,
+      "model_margin": -2.6,
+      "home_elo": 1603,
+      "away_elo": 1685,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 3,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Spencer Jones",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Jalen Johnson",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Mouhamed Gueye",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Asa Newell",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "CJ McCollum",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Henri Veesaar",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": -3.4,
+      "spread_model_raw": -6.7,
+      "spread_bias_adj": 0.6,
       "pred_total": 227.0,
       "raw_total": 228.8,
       "total_bias_adj": -1.8,
       "away_expected": 114.7,
       "home_expected": 112.0
+    },
+    {
+      "game_date": "20261219",
+      "home": "Charlotte Hornets",
+      "away": "Oklahoma City Thunder",
+      "home_record": "6-17",
+      "away_record": "13-12",
+      "home_prob": 39.6,
+      "away_prob": 60.4,
+      "model_margin": -2.8,
+      "home_elo": 1228,
+      "away_elo": 1433,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 3,
+      "rest_away": 2,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Kon Knueppel",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Jalen Williams",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Thomas Sorber",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Cason Wallace",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Chet Holmgren",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": [
+          {
+            "name": "Isaiah Hartenstein",
+            "status": "Day-To-Day",
+            "detail": "day-to-day"
+          }
+        ]
+      },
+      "pred_spread": -3.9,
+      "spread_model_raw": -7.5,
+      "spread_bias_adj": 0.6,
+      "pred_total": 215.7,
+      "raw_total": 217.5,
+      "total_bias_adj": -1.8,
+      "away_expected": 110.4,
+      "home_expected": 106.6
+    },
+    {
+      "game_date": "20261219",
+      "home": "Washington Wizards",
+      "away": "New York Knicks",
+      "home_record": "9-16",
+      "away_record": "13-12",
+      "home_prob": 52.7,
+      "away_prob": 47.3,
+      "model_margin": 0.7,
+      "home_elo": 1392,
+      "away_elo": 1439,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 3,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Tristan Vukcevic",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Justin Champagnie",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Jamir Watkins",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Miles McBride",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Jordan Clarkson",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": 0.4,
+      "spread_model_raw": -5.9,
+      "spread_bias_adj": 0.6,
+      "pred_total": 217.0,
+      "raw_total": 218.7,
+      "total_bias_adj": -1.8,
+      "away_expected": 110.5,
+      "home_expected": 107.5
+    },
+    {
+      "game_date": "20261219",
+      "home": "Toronto Raptors",
+      "away": "Golden State Warriors",
+      "home_record": "10-14",
+      "away_record": "14-10",
+      "home_prob": 53.9,
+      "away_prob": 46.1,
+      "model_margin": 1.1,
+      "home_elo": 1389,
+      "away_elo": 1627,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 2,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Collin Murray-Boyles",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "RJ Barrett",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Trayce Jackson-Davis",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [
+          {
+            "name": "Allen Graves",
+            "status": "Day-To-Day",
+            "detail": "day-to-day"
+          }
+        ],
+        "away_out": [
+          {
+            "name": "Moses Moody",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Jimmy Butler III",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Kristaps Porzingis",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": 1.6,
+      "spread_model_raw": 0.9,
+      "spread_bias_adj": 0.6,
+      "pred_total": 224.8,
+      "raw_total": 226.6,
+      "total_bias_adj": -1.8,
+      "away_expected": 112.3,
+      "home_expected": 112.4
+    },
+    {
+      "game_date": "20261219",
+      "home": "Boston Celtics",
+      "away": "Utah Jazz",
+      "home_record": "17-8",
+      "away_record": "7-19",
+      "home_prob": 92.3,
+      "away_prob": 7.7,
+      "model_margin": 15.3,
+      "home_elo": 1807,
+      "away_elo": 1387,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 2,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Mitchell Robinson",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Payton Pritchard",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Jayson Tatum",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Josh Green",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": 12.8,
+      "spread_model_raw": 6.2,
+      "spread_bias_adj": 0.6,
+      "pred_total": 218.3,
+      "raw_total": 220.1,
+      "total_bias_adj": -1.8,
+      "away_expected": 106.4,
+      "home_expected": 112.7
+    },
+    {
+      "game_date": "20261219",
+      "home": "Brooklyn Nets",
+      "away": "Orlando Magic",
+      "home_record": "8-16",
+      "away_record": "12-11",
+      "home_prob": 55.9,
+      "away_prob": 44.1,
+      "model_margin": 1.6,
+      "home_elo": 1421,
+      "away_elo": 1626,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 2,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Trey Murphy III",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Moritz Wagner",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Nolan Traore",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Franz Wagner",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Izaiyah Nelson",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Noah Penda",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Jonathan Isaac",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Paolo Banchero",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": 1.4,
+      "spread_model_raw": -4.0,
+      "spread_bias_adj": 0.6,
+      "pred_total": 217.9,
+      "raw_total": 219.7,
+      "total_bias_adj": -1.8,
+      "away_expected": 110.9,
+      "home_expected": 108.0
+    },
+    {
+      "game_date": "20261219",
+      "home": "Detroit Pistons",
+      "away": "Cleveland Cavaliers",
+      "home_record": "15-9",
+      "away_record": "10-15",
+      "home_prob": 86.3,
+      "away_prob": 13.7,
+      "model_margin": 11.8,
+      "home_elo": 1683,
+      "away_elo": 1369,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 2,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Jalen Duren",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Javonte Green",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Paul Reed",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Cade Cunningham",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Taurean Prince",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Nae'Qwan Tomlin",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": 12.2,
+      "spread_model_raw": 11.2,
+      "spread_bias_adj": 0.6,
+      "pred_total": 220.5,
+      "raw_total": 222.3,
+      "total_bias_adj": -1.8,
+      "away_expected": 108.0,
+      "home_expected": 113.0
+    },
+    {
+      "game_date": "20261219",
+      "home": "Miami Heat",
+      "away": "LA Clippers",
+      "home_record": "16-8",
+      "away_record": "5-19",
+      "home_prob": 89.6,
+      "away_prob": 10.4,
+      "model_margin": 13.6,
+      "home_elo": 1637,
+      "away_elo": 1247,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 3,
+      "rest_away": 2,
+      "injuries": {
+        "home_out": [],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Bradley Beal",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Jordan Miller",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": 11.7,
+      "spread_model_raw": 6.3,
+      "spread_bias_adj": 0.6,
+      "pred_total": 226.4,
+      "raw_total": 228.1,
+      "total_bias_adj": -1.8,
+      "away_expected": 110.9,
+      "home_expected": 115.2
+    },
+    {
+      "game_date": "20261219",
+      "home": "Memphis Grizzlies",
+      "away": "Houston Rockets",
+      "home_record": "17-9",
+      "away_record": "19-6",
+      "home_prob": 56.1,
+      "away_prob": 43.9,
+      "model_margin": 1.6,
+      "home_elo": 1672,
+      "away_elo": 1746,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 3,
+      "rest_away": 2,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Karim Lopez",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Ty Jerome",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Cameron Boozer",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "GG Jackson",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Richie Saunders",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Alperen Sengun",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Fred VanVleet",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": 0.9,
+      "spread_model_raw": -7.5,
+      "spread_bias_adj": 0.6,
+      "pred_total": 219.5,
+      "raw_total": 221.3,
+      "total_bias_adj": -1.8,
+      "away_expected": 111.2,
+      "home_expected": 109.0
+    },
+    {
+      "game_date": "20261219",
+      "home": "Milwaukee Bucks",
+      "away": "Phoenix Suns",
+      "home_record": "5-21",
+      "away_record": "10-14",
+      "home_prob": 47.0,
+      "away_prob": 53.0,
+      "model_margin": -0.8,
+      "home_elo": 1234,
+      "away_elo": 1366,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 3,
+      "rest_away": 3,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Kyle Kuzma",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Jaime Jaquez Jr.",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Myles Turner",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Luke Kennard",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Koa Peat",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Mark Williams",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": -3.2,
+      "spread_model_raw": -9.5,
+      "spread_bias_adj": 0.6,
+      "pred_total": 228.8,
+      "raw_total": 230.6,
+      "total_bias_adj": -1.8,
+      "away_expected": 115.3,
+      "home_expected": 112.8
+    },
+    {
+      "game_date": "20261219",
+      "home": "Minnesota Timberwolves",
+      "away": "Los Angeles Lakers",
+      "home_record": "19-7",
+      "away_record": "18-6",
+      "home_prob": 63.3,
+      "away_prob": 36.7,
+      "model_margin": 3.7,
+      "home_elo": 1664,
+      "away_elo": 1692,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 3,
+      "rest_away": 5,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Jaylen Clark",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Terrence Shannon Jr.",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Donte DiVincenzo",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Anthony Edwards",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Bronny James",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Luka Doncic",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": 2.3,
+      "spread_model_raw": -9.3,
+      "spread_bias_adj": 0.6,
+      "pred_total": 223.2,
+      "raw_total": 224.9,
+      "total_bias_adj": -1.8,
+      "away_expected": 110.7,
+      "home_expected": 112.7
+    },
+    {
+      "game_date": "20261219",
+      "home": "New Orleans Pelicans",
+      "away": "Sacramento Kings",
+      "home_record": "8-18",
+      "away_record": "3-21",
+      "home_prob": 83.3,
+      "away_prob": 16.7,
+      "model_margin": 10.4,
+      "home_elo": 1335,
+      "away_elo": 1077,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 2,
+      "rest_away": 2,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Bennedict Mathurin",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Karlo Matkovic",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [],
+        "away_out": [
+          {
+            "name": "Ben Simmons",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": [
+          {
+            "name": "Keegan Murray",
+            "status": "Day-To-Day",
+            "detail": "day-to-day"
+          }
+        ]
+      },
+      "pred_spread": 9.6,
+      "spread_model_raw": 6.2,
+      "spread_bias_adj": 0.6,
+      "pred_total": 227.3,
+      "raw_total": 229.0,
+      "total_bias_adj": -1.8,
+      "away_expected": 111.3,
+      "home_expected": 115.5
+    },
+    {
+      "game_date": "20261219",
+      "home": "San Antonio Spurs",
+      "away": "Chicago Bulls",
+      "home_record": "21-5",
+      "away_record": "10-14",
+      "home_prob": 88.6,
+      "away_prob": 11.4,
+      "model_margin": 13.0,
+      "home_elo": 1709,
+      "away_elo": 1416,
+      "status": "Scheduled",
+      "b2b_home": false,
+      "b2b_away": false,
+      "rest_home": 2,
+      "rest_away": 2,
+      "injuries": {
+        "home_out": [
+          {
+            "name": "Luke Kornet",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Jayden Quaintance",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "De'Aaron Fox",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Keldon Johnson",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "home_gtd": [
+          {
+            "name": "Dylan Harper",
+            "status": "Day-To-Day",
+            "detail": "day-to-day"
+          }
+        ],
+        "away_out": [
+          {
+            "name": "Leonard Miller",
+            "status": "Out",
+            "detail": "out"
+          },
+          {
+            "name": "Caleb Wilson",
+            "status": "Out",
+            "detail": "out"
+          }
+        ],
+        "away_gtd": []
+      },
+      "pred_spread": 14.6,
+      "spread_model_raw": 15.8,
+      "spread_bias_adj": 0.6,
+      "pred_total": 224.2,
+      "raw_total": 225.9,
+      "total_bias_adj": -1.8,
+      "away_expected": 108.9,
+      "home_expected": 115.3
     }
   ],
-  "next_games_date": "2026-12-16",
-  "official_picks": [],
+  "next_games_date": "2026-12-17",
+  "official_picks": [
+    {
+      "pick_date": "20261215",
+      "game_date": "20261215",
+      "game_key": "New York Knicks @ Houston Rockets",
+      "away": "New York Knicks",
+      "home": "Houston Rockets",
+      "matchup": "NY @ HOU",
+      "confidence": 85.3,
+      "tier": "強推",
+      "stake_label": "標準注",
+      "score": 11.51,
+      "history": {
+        "bucket": "8+",
+        "wins": 21,
+        "total": 41,
+        "wr": 51.2
+      },
+      "tw_spread": -1.5,
+      "tw_ou": 214.5,
+      "model_spread": 10.1,
+      "model_total": 220.7,
+      "pick_type": "spread",
+      "pick_target": "home",
+      "pick_line": -1.5,
+      "pick_detail": "買 HOU -1.5",
+      "edge": 8.6,
+      "model_prob": 76.3,
+      "market_line": -1.5,
+      "model_line": 10.1
+    },
+    {
+      "pick_date": "20261215",
+      "game_date": "20261215",
+      "game_key": "New Orleans Pelicans @ Los Angeles Lakers",
+      "away": "New Orleans Pelicans",
+      "home": "Los Angeles Lakers",
+      "matchup": "NO @ LAL",
+      "confidence": 89.3,
+      "tier": "推薦",
+      "stake_label": "小到標準注",
+      "score": 9.25,
+      "history": {
+        "bucket": "5-8",
+        "wins": 30,
+        "total": 53,
+        "wr": 56.6
+      },
+      "tw_spread": -7.5,
+      "tw_ou": 225.5,
+      "model_spread": 12.9,
+      "model_total": 229.5,
+      "pick_type": "spread",
+      "pick_target": "home",
+      "pick_line": -7.5,
+      "pick_detail": "買 LAL -7.5",
+      "edge": 5.4,
+      "model_prob": 67.4,
+      "market_line": -7.5,
+      "model_line": 12.9
+    },
+    {
+      "pick_date": "20261215",
+      "game_date": "20261215",
+      "game_key": "Atlanta Hawks @ Phoenix Suns",
+      "away": "Atlanta Hawks",
+      "home": "Phoenix Suns",
+      "matchup": "ATL @ PHX",
+      "confidence": 66.0,
+      "tier": "推薦",
+      "stake_label": "小到標準注",
+      "score": 9.22,
+      "history": {
+        "bucket": "5-8",
+        "wins": 30,
+        "total": 53,
+        "wr": 56.6
+      },
+      "tw_spread": -1.5,
+      "tw_ou": 222.5,
+      "model_spread": -6.2,
+      "model_total": 223.6,
+      "pick_type": "spread",
+      "pick_target": "away",
+      "pick_line": -1.5,
+      "pick_detail": "買 ATL +1.5",
+      "edge": 7.7,
+      "model_prob": 73.9,
+      "market_line": -1.5,
+      "model_line": -6.2
+    },
+    {
+      "pick_date": "20261215",
+      "game_date": "20261215",
+      "game_key": "New York Knicks @ Houston Rockets",
+      "away": "New York Knicks",
+      "home": "Houston Rockets",
+      "matchup": "NY @ HOU",
+      "confidence": 85.3,
+      "tier": "推薦",
+      "stake_label": "小到標準注",
+      "score": 9.17,
+      "history": {
+        "bucket": "5-8",
+        "wins": 29,
+        "total": 56,
+        "wr": 51.8
+      },
+      "tw_spread": -1.5,
+      "tw_ou": 214.5,
+      "model_spread": 10.1,
+      "model_total": 220.7,
+      "pick_type": "ou",
+      "pick_target": "over",
+      "pick_line": 214.5,
+      "pick_detail": "看大 Over 214.5",
+      "edge": 6.2,
+      "model_prob": 67.3,
+      "market_line": 214.5,
+      "model_line": 220.7
+    }
+  ],
   "edges": [],
   "elo_teams": {
-    "Boston Celtics": 1801,
-    "Houston Rockets": 1759,
+    "Boston Celtics": 1807,
+    "Houston Rockets": 1746,
     "San Antonio Spurs": 1709,
-    "Los Angeles Lakers": 1696,
-    "Detroit Pistons": 1688,
-    "Atlanta Hawks": 1678,
-    "Memphis Grizzlies": 1674,
+    "Los Angeles Lakers": 1692,
+    "Atlanta Hawks": 1685,
+    "Detroit Pistons": 1683,
+    "Memphis Grizzlies": 1672,
     "Minnesota Timberwolves": 1664,
-    "Philadelphia 76ers": 1647,
-    "Miami Heat": 1636,
-    "Portland Trail Blazers": 1623,
-    "Golden State Warriors": 1622,
-    "Orlando Magic": 1620,
-    "Denver Nuggets": 1598,
-    "Dallas Mavericks": 1539
+    "Miami Heat": 1637,
+    "Philadelphia 76ers": 1636,
+    "Golden State Warriors": 1627,
+    "Orlando Magic": 1626,
+    "Portland Trail Blazers": 1612,
+    "Denver Nuggets": 1603,
+    "Dallas Mavericks": 1541
   },
   "calibration": {
     "lookback_days": 21,
     "games_considered": 20,
     "spread_samples": 20,
-    "spread_bias": 0.8,
-    "spread_mae": 14.12,
-    "spread_sign_accuracy": 0.5,
-    "moneyline_accuracy": 0.5,
+    "spread_bias": 0.76,
+    "spread_mae": 14.11,
+    "spread_sign_accuracy": 0.45,
+    "moneyline_accuracy": 0.45,
     "total_samples": 20,
-    "total_bias": -2.1,
-    "total_mae": 12.84
+    "total_bias": -2.11,
+    "total_mae": 12.78
   },
   "backtest": {
-    "games_tested": 254,
-    "all_wr": 65.7,
-    "strong_count": 138,
-    "strong_wr": 74.6,
+    "games_tested": 247,
+    "all_wr": 66.0,
+    "strong_count": 136,
+    "strong_wr": 73.5,
     "vstrong_count": 52,
     "vstrong_wr": 80.8,
     "star3_count": 0,
     "star3_wr": 0,
     "recent": [
       {
-        "date": "20261207",
-        "away": "Brooklyn Nets",
-        "home": "Chicago Bulls",
-        "conf": 63,
-        "pick": "Chicago Bulls",
-        "winner": "Brooklyn Nets",
-        "correct": false,
-        "score": "118-91"
-      },
-      {
-        "date": "20261207",
-        "away": "Golden State Warriors",
-        "home": "New Orleans Pelicans",
-        "conf": 75,
-        "pick": "Golden State Warriors",
-        "winner": "Golden State Warriors",
-        "correct": true,
-        "score": "120-119"
-      },
-      {
         "date": "20261208",
         "away": "Boston Celtics",
         "home": "Atlanta Hawks",
-        "conf": 51,
+        "conf": 52,
         "pick": "Atlanta Hawks",
         "winner": "Boston Celtics",
         "correct": false,
@@ -1436,7 +2689,7 @@
         "date": "20261210",
         "away": "New Orleans Pelicans",
         "home": "Brooklyn Nets",
-        "conf": 73,
+        "conf": 72,
         "pick": "Brooklyn Nets",
         "winner": "Brooklyn Nets",
         "correct": true,
@@ -1466,7 +2719,7 @@
         "date": "20261210",
         "away": "Portland Trail Blazers",
         "home": "Dallas Mavericks",
-        "conf": 67,
+        "conf": 69,
         "pick": "Dallas Mavericks",
         "winner": "Dallas Mavericks",
         "correct": true,
@@ -1546,7 +2799,7 @@
         "date": "20261212",
         "away": "Charlotte Hornets",
         "home": "Washington Wizards",
-        "conf": 78,
+        "conf": 77,
         "pick": "Washington Wizards",
         "winner": "Charlotte Hornets",
         "correct": false,
@@ -1556,7 +2809,7 @@
         "date": "20261212",
         "away": "Orlando Magic",
         "home": "Philadelphia 76ers",
-        "conf": 78,
+        "conf": 76,
         "pick": "Philadelphia 76ers",
         "winner": "Orlando Magic",
         "correct": false,
@@ -1606,7 +2859,7 @@
         "date": "20261212",
         "away": "Atlanta Hawks",
         "home": "Portland Trail Blazers",
-        "conf": 59,
+        "conf": 57,
         "pick": "Portland Trail Blazers",
         "winner": "Atlanta Hawks",
         "correct": false,
@@ -1646,16 +2899,36 @@
         "date": "20261213",
         "away": "Houston Rockets",
         "home": "Chicago Bulls",
-        "conf": 73,
+        "conf": 72,
         "pick": "Houston Rockets",
         "winner": "Chicago Bulls",
         "correct": false,
         "score": "107-115"
+      },
+      {
+        "date": "20261213",
+        "away": "LA Clippers",
+        "home": "San Antonio Spurs",
+        "conf": 95,
+        "pick": "San Antonio Spurs",
+        "winner": "San Antonio Spurs",
+        "correct": true,
+        "score": "106-111"
+      },
+      {
+        "date": "20261213",
+        "away": "New Orleans Pelicans",
+        "home": "Sacramento Kings",
+        "conf": 59,
+        "pick": "New Orleans Pelicans",
+        "winner": "New Orleans Pelicans",
+        "correct": true,
+        "score": "122-110"
       }
     ]
   },
   "playoff_bracket": {
-    "generated_at": "2026-12-14T09:21:36",
+    "generated_at": "2026-12-15T09:21:29",
     "n_sims": 10000,
     "west": {
       "seeds": [
@@ -1663,7 +2936,7 @@
           "seed": 1,
           "team": "San Antonio Spurs",
           "abbrev": "SA",
-          "record": "20-5",
+          "record": "21-5",
           "elo": 1709
         },
         {
@@ -1671,49 +2944,49 @@
           "team": "Houston Rockets",
           "abbrev": "HOU",
           "record": "19-6",
-          "elo": 1759
+          "elo": 1746
         },
         {
           "seed": 3,
           "team": "Los Angeles Lakers",
           "abbrev": "LAL",
           "record": "18-6",
-          "elo": 1696
+          "elo": 1691
         },
         {
           "seed": 4,
           "team": "Minnesota Timberwolves",
           "abbrev": "MIN",
           "record": "19-7",
-          "elo": 1663
+          "elo": 1664
         },
         {
           "seed": 5,
           "team": "Memphis Grizzlies",
           "abbrev": "MEM",
           "record": "17-9",
-          "elo": 1673
+          "elo": 1672
         },
         {
           "seed": 6,
           "team": "Portland Trail Blazers",
           "abbrev": "POR",
           "record": "15-10",
-          "elo": 1622
+          "elo": 1611
         },
         {
           "seed": 7,
           "team": "Golden State Warriors",
           "abbrev": "GS",
           "record": "14-10",
-          "elo": 1622
+          "elo": 1626
         },
         {
           "seed": 8,
           "team": "Denver Nuggets",
           "abbrev": "DEN",
           "record": "13-10",
-          "elo": 1597
+          "elo": 1602
         }
       ],
       "r1": [
@@ -1723,8 +2996,8 @@
             "team": "San Antonio Spurs",
             "abbrev": "SA",
             "elo": 1709,
-            "record": "20-5",
-            "advance_prob": 82.4,
+            "record": "21-5",
+            "advance_prob": 80.6,
             "star": {
               "name": "Victor Wembanyama",
               "status": "Healthy",
@@ -1735,9 +3008,9 @@
             "seed": 8,
             "team": "Denver Nuggets",
             "abbrev": "DEN",
-            "elo": 1597,
+            "elo": 1602,
             "record": "13-10",
-            "advance_prob": 17.6,
+            "advance_prob": 19.4,
             "star": {
               "name": "Nikola Jokic",
               "status": "Healthy",
@@ -1751,9 +3024,9 @@
             "seed": 4,
             "team": "Minnesota Timberwolves",
             "abbrev": "MIN",
-            "elo": 1663,
+            "elo": 1664,
             "record": "19-7",
-            "advance_prob": 49.1,
+            "advance_prob": 50.4,
             "star": {
               "name": "Anthony Edwards",
               "status": "Out",
@@ -1764,9 +3037,9 @@
             "seed": 5,
             "team": "Memphis Grizzlies",
             "abbrev": "MEM",
-            "elo": 1673,
+            "elo": 1672,
             "record": "17-9",
-            "advance_prob": 50.9,
+            "advance_prob": 49.6,
             "star": {
               "name": "Ja Morant",
               "status": "Healthy",
@@ -1780,9 +3053,9 @@
             "seed": 3,
             "team": "Los Angeles Lakers",
             "abbrev": "LAL",
-            "elo": 1696,
+            "elo": 1691,
             "record": "18-6",
-            "advance_prob": 73.1,
+            "advance_prob": 74.8,
             "star": {
               "name": "Luka Doncic",
               "status": "Out",
@@ -1793,9 +3066,9 @@
             "seed": 6,
             "team": "Portland Trail Blazers",
             "abbrev": "POR",
-            "elo": 1622,
+            "elo": 1611,
             "record": "15-10",
-            "advance_prob": 26.9,
+            "advance_prob": 25.2,
             "star": {
               "name": "Scoot Henderson",
               "status": "Healthy",
@@ -1809,29 +3082,29 @@
             "seed": 2,
             "team": "Houston Rockets",
             "abbrev": "HOU",
-            "elo": 1759,
+            "elo": 1746,
             "record": "19-6",
-            "advance_prob": 86.7,
+            "advance_prob": 83.2,
             "star": {
               "name": "Alperen Sengun",
-              "status": "Healthy",
-              "detail": ""
+              "status": "Out",
+              "detail": "out"
             }
           },
           "bot": {
             "seed": 7,
             "team": "Golden State Warriors",
             "abbrev": "GS",
-            "elo": 1622,
+            "elo": 1626,
             "record": "14-10",
-            "advance_prob": 13.3,
+            "advance_prob": 16.8,
             "star": {
               "name": "Stephen Curry",
               "status": "Healthy",
               "detail": ""
             }
           },
-          "expected_games": 5.2
+          "expected_games": 5.3
         }
       ],
       "r2": [
@@ -1841,8 +3114,8 @@
             "team": "San Antonio Spurs",
             "abbrev": "SA",
             "elo": 1709,
-            "record": "20-5",
-            "advance_prob": 53.0,
+            "record": "21-5",
+            "advance_prob": 52.4,
             "star": {
               "name": "Victor Wembanyama",
               "status": "Healthy",
@@ -1853,25 +3126,25 @@
             "seed": 5,
             "team": "Memphis Grizzlies",
             "abbrev": "MEM",
-            "elo": 1673,
+            "elo": 1672,
             "record": "17-9",
-            "advance_prob": 21.9,
+            "advance_prob": 21.1,
             "star": {
               "name": "Ja Morant",
               "status": "Healthy",
               "detail": ""
             }
           },
-          "expected_games": 5.7
+          "expected_games": 5.6
         },
         {
           "top": {
             "seed": 3,
             "team": "Los Angeles Lakers",
             "abbrev": "LAL",
-            "elo": 1696,
+            "elo": 1691,
             "record": "18-6",
-            "advance_prob": 27.9,
+            "advance_prob": 30.4,
             "star": {
               "name": "Luka Doncic",
               "status": "Out",
@@ -1882,13 +3155,13 @@
             "seed": 2,
             "team": "Houston Rockets",
             "abbrev": "HOU",
-            "elo": 1759,
+            "elo": 1746,
             "record": "19-6",
-            "advance_prob": 62.0,
+            "advance_prob": 58.5,
             "star": {
               "name": "Alperen Sengun",
-              "status": "Healthy",
-              "detail": ""
+              "status": "Out",
+              "detail": "out"
             }
           },
           "expected_games": 5.8
@@ -1901,8 +3174,8 @@
             "team": "San Antonio Spurs",
             "abbrev": "SA",
             "elo": 1709,
-            "record": "20-5",
-            "advance_prob": 24.9,
+            "record": "21-5",
+            "advance_prob": 26.0,
             "star": {
               "name": "Victor Wembanyama",
               "status": "Healthy",
@@ -1913,13 +3186,13 @@
             "seed": 2,
             "team": "Houston Rockets",
             "abbrev": "HOU",
-            "elo": 1759,
+            "elo": 1746,
             "record": "19-6",
-            "advance_prob": 42.9,
+            "advance_prob": 38.7,
             "star": {
               "name": "Alperen Sengun",
-              "status": "Healthy",
-              "detail": ""
+              "status": "Out",
+              "detail": "out"
             }
           },
           "expected_games": 5.8
@@ -1933,56 +3206,56 @@
           "team": "Philadelphia 76ers",
           "abbrev": "PHI",
           "record": "18-8",
-          "elo": 1646
+          "elo": 1635
         },
         {
           "seed": 2,
           "team": "Boston Celtics",
           "abbrev": "BOS",
           "record": "17-8",
-          "elo": 1800
+          "elo": 1806
         },
         {
           "seed": 3,
           "team": "Miami Heat",
           "abbrev": "MIA",
           "record": "16-8",
-          "elo": 1635
+          "elo": 1637
         },
         {
           "seed": 4,
-          "team": "Detroit Pistons",
-          "abbrev": "DET",
-          "record": "15-9",
-          "elo": 1687
-        },
-        {
-          "seed": 5,
           "team": "Atlanta Hawks",
           "abbrev": "ATL",
           "record": "15-9",
-          "elo": 1677
+          "elo": 1685
+        },
+        {
+          "seed": 5,
+          "team": "Detroit Pistons",
+          "abbrev": "DET",
+          "record": "15-9",
+          "elo": 1682
         },
         {
           "seed": 6,
           "team": "Orlando Magic",
           "abbrev": "ORL",
           "record": "12-11",
-          "elo": 1620
+          "elo": 1626
         },
         {
           "seed": 7,
           "team": "New York Knicks",
           "abbrev": "NY",
           "record": "13-12",
-          "elo": 1439
+          "elo": 1438
         },
         {
           "seed": 8,
           "team": "Chicago Bulls",
           "abbrev": "CHI",
           "record": "10-14",
-          "elo": 1400
+          "elo": 1416
         }
       ],
       "r1": [
@@ -1991,9 +3264,9 @@
             "seed": 1,
             "team": "Philadelphia 76ers",
             "abbrev": "PHI",
-            "elo": 1646,
+            "elo": 1635,
             "record": "18-8",
-            "advance_prob": 97.2,
+            "advance_prob": 95.6,
             "star": {
               "name": "Tyrese Maxey",
               "status": "Healthy",
@@ -2004,54 +3277,54 @@
             "seed": 8,
             "team": "Chicago Bulls",
             "abbrev": "CHI",
-            "elo": 1400,
+            "elo": 1416,
             "record": "10-14",
-            "advance_prob": 2.8,
+            "advance_prob": 4.4,
             "star": {
               "name": "Coby White",
               "status": "Healthy",
               "detail": ""
             }
           },
-          "expected_games": 4.7
+          "expected_games": 4.8
         },
         {
           "top": {
             "seed": 4,
-            "team": "Detroit Pistons",
-            "abbrev": "DET",
-            "elo": 1687,
-            "record": "15-9",
-            "advance_prob": 55.6,
-            "star": {
-              "name": "Cade Cunningham",
-              "status": "Out",
-              "detail": "out"
-            }
-          },
-          "bot": {
-            "seed": 5,
             "team": "Atlanta Hawks",
             "abbrev": "ATL",
-            "elo": 1677,
+            "elo": 1685,
             "record": "15-9",
-            "advance_prob": 44.4,
+            "advance_prob": 52.5,
             "star": {
               "name": "Trae Young",
               "status": "Healthy",
               "detail": ""
             }
           },
-          "expected_games": 5.7
+          "bot": {
+            "seed": 5,
+            "team": "Detroit Pistons",
+            "abbrev": "DET",
+            "elo": 1682,
+            "record": "15-9",
+            "advance_prob": 47.5,
+            "star": {
+              "name": "Cade Cunningham",
+              "status": "Out",
+              "detail": "out"
+            }
+          },
+          "expected_games": 5.8
         },
         {
           "top": {
             "seed": 3,
             "team": "Miami Heat",
             "abbrev": "MIA",
-            "elo": 1635,
+            "elo": 1637,
             "record": "16-8",
-            "advance_prob": 56.6,
+            "advance_prob": 55.5,
             "star": {
               "name": "Bam Adebayo",
               "status": "Healthy",
@@ -2062,9 +3335,9 @@
             "seed": 6,
             "team": "Orlando Magic",
             "abbrev": "ORL",
-            "elo": 1620,
+            "elo": 1626,
             "record": "12-11",
-            "advance_prob": 43.4,
+            "advance_prob": 44.5,
             "star": {
               "name": "Paolo Banchero",
               "status": "Out",
@@ -2078,20 +3351,20 @@
             "seed": 2,
             "team": "Boston Celtics",
             "abbrev": "BOS",
-            "elo": 1800,
+            "elo": 1806,
             "record": "17-8",
             "advance_prob": 99.6,
             "star": {
               "name": "Jayson Tatum",
-              "status": "Healthy",
-              "detail": ""
+              "status": "Out",
+              "detail": "out"
             }
           },
           "bot": {
             "seed": 7,
             "team": "New York Knicks",
             "abbrev": "NY",
-            "elo": 1439,
+            "elo": 1438,
             "record": "13-12",
             "advance_prob": 0.4,
             "star": {
@@ -2109,9 +3382,9 @@
             "seed": 1,
             "team": "Philadelphia 76ers",
             "abbrev": "PHI",
-            "elo": 1646,
+            "elo": 1635,
             "record": "18-8",
-            "advance_prob": 39.3,
+            "advance_prob": 36.0,
             "star": {
               "name": "Tyrese Maxey",
               "status": "Healthy",
@@ -2120,15 +3393,15 @@
           },
           "bot": {
             "seed": 4,
-            "team": "Detroit Pistons",
-            "abbrev": "DET",
-            "elo": 1687,
+            "team": "Atlanta Hawks",
+            "abbrev": "ATL",
+            "elo": 1685,
             "record": "15-9",
-            "advance_prob": 34.3,
+            "advance_prob": 33.9,
             "star": {
-              "name": "Cade Cunningham",
-              "status": "Out",
-              "detail": "out"
+              "name": "Trae Young",
+              "status": "Healthy",
+              "detail": ""
             }
           },
           "expected_games": 5.8
@@ -2138,9 +3411,9 @@
             "seed": 3,
             "team": "Miami Heat",
             "abbrev": "MIA",
-            "elo": 1635,
+            "elo": 1637,
             "record": "16-8",
-            "advance_prob": 6.5,
+            "advance_prob": 6.3,
             "star": {
               "name": "Bam Adebayo",
               "status": "Healthy",
@@ -2151,13 +3424,13 @@
             "seed": 2,
             "team": "Boston Celtics",
             "abbrev": "BOS",
-            "elo": 1800,
+            "elo": 1806,
             "record": "17-8",
-            "advance_prob": 89.5,
+            "advance_prob": 89.3,
             "star": {
               "name": "Jayson Tatum",
-              "status": "Healthy",
-              "detail": ""
+              "status": "Out",
+              "detail": "out"
             }
           },
           "expected_games": 5.5
@@ -2167,28 +3440,28 @@
         {
           "top": {
             "seed": 4,
-            "team": "Detroit Pistons",
-            "abbrev": "DET",
-            "elo": 1687,
+            "team": "Atlanta Hawks",
+            "abbrev": "ATL",
+            "elo": 1685,
             "record": "15-9",
-            "advance_prob": 8.8,
+            "advance_prob": 7.9,
             "star": {
-              "name": "Cade Cunningham",
-              "status": "Out",
-              "detail": "out"
+              "name": "Trae Young",
+              "status": "Healthy",
+              "detail": ""
             }
           },
           "bot": {
             "seed": 2,
             "team": "Boston Celtics",
             "abbrev": "BOS",
-            "elo": 1800,
+            "elo": 1806,
             "record": "17-8",
-            "advance_prob": 74.6,
+            "advance_prob": 75.1,
             "star": {
               "name": "Jayson Tatum",
-              "status": "Healthy",
-              "detail": ""
+              "status": "Out",
+              "detail": "out"
             }
           },
           "expected_games": 5.7
@@ -2200,30 +3473,30 @@
         "seed": 2,
         "team": "Houston Rockets",
         "abbrev": "HOU",
-        "elo": 1759,
+        "elo": 1746,
         "record": "19-6",
-        "advance_prob": 20.1,
+        "advance_prob": 16.5,
         "star": {
           "name": "Alperen Sengun",
-          "status": "Healthy",
-          "detail": ""
+          "status": "Out",
+          "detail": "out"
         }
       },
       "east": {
         "seed": 2,
         "team": "Boston Celtics",
         "abbrev": "BOS",
-        "elo": 1800,
+        "elo": 1806,
         "record": "17-8",
-        "advance_prob": 53.9,
+        "advance_prob": 57.4,
         "star": {
           "name": "Jayson Tatum",
-          "status": "Healthy",
-          "detail": ""
+          "status": "Out",
+          "detail": "out"
         }
       },
-      "expected_games": 5.8
+      "expected_games": 5.7
     }
   },
-  "official_picks_updated_at": "2026-12-14T09:22:01"
+  "official_picks_updated_at": "2026-12-15T09:21:53"
 }
