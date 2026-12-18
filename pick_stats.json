@@ -1,9 +1,9 @@
 {
   "pnl": {
-    "total_units": -47.97,
-    "roi_per_bet": -0.1583,
-    "settled": 312,
-    "with_odds": 303,
+    "total_units": -48.97,
+    "roi_per_bet": -0.1611,
+    "settled": 313,
+    "with_odds": 304,
     "odds_coverage": 97.1,
     "avg_odds": 1.711,
     "curve": [
@@ -492,25 +492,25 @@
         "pnl": -0.27,
         "cum_pnl": -47.97,
         "n": 2
+      },
+      {
+        "date": "20261217",
+        "pnl": -1.0,
+        "cum_pnl": -48.97,
+        "n": 1
       }
     ]
   },
-  "total": 312,
+  "total": 313,
   "wins": 158,
-  "wr": 50.6,
-  "spread_total": 172,
+  "wr": 50.5,
+  "spread_total": 173,
   "spread_wins": 91,
-  "spread_wr": 52.9,
+  "spread_wr": 52.6,
   "ou_total": 140,
   "ou_wins": 67,
   "ou_wr": 47.9,
   "daily": [
-    {
-      "date": "20261130",
-      "wins": 1,
-      "total": 3,
-      "wr": 33.3
-    },
     {
       "date": "20261201",
       "wins": 1,
@@ -576,6 +576,12 @@
       "wins": 1,
       "total": 2,
       "wr": 50.0
+    },
+    {
+      "date": "20261217",
+      "wins": 0,
+      "total": 1,
+      "wr": 0.0
     }
   ],
   "edge_buckets": [
@@ -588,8 +594,8 @@
     {
       "bucket": "3-5",
       "wins": 28,
-      "total": 49,
-      "wr": 57.1
+      "total": 50,
+      "wr": 56.0
     },
     {
       "bucket": "5-8",
@@ -614,8 +620,8 @@
     {
       "bucket": "60-70",
       "wins": 38,
-      "total": 78,
-      "wr": 48.7
+      "total": 79,
+      "wr": 48.1
     },
     {
       "bucket": "70-80",
@@ -641,8 +647,8 @@
       {
         "bucket": "3-5",
         "wins": 28,
-        "total": 49,
-        "wr": 57.1
+        "total": 50,
+        "wr": 56.0
       },
       {
         "bucket": "5-8",
@@ -685,6 +691,24 @@
     ]
   },
   "recent": [
+    {
+      "pick_date": "20261217",
+      "game_date": "20261217",
+      "away": "Los Angeles Lakers",
+      "home": "Minnesota Timberwolves",
+      "pick_type": "spread",
+      "pick_target": "home",
+      "pick_line": 1.5,
+      "pick_detail": "買 Timberwolves 受讓 +1.5",
+      "edge": 4.6,
+      "confidence": 64.3,
+      "result": "loss",
+      "correct": 0,
+      "tw_spread": 1.5,
+      "tw_ou": 223.5,
+      "model_spread": 3.1,
+      "model_total": 225.9
+    },
     {
       "pick_date": "20261216",
       "game_date": "20261216",
@@ -1026,44 +1050,44 @@
       "tw_ou": 207.5,
       "model_spread": -8.8,
       "model_total": 213.4
-    },
-    {
-      "pick_date": "20261210",
-      "game_date": "20261211",
-      "away": "Cleveland Cavaliers",
-      "home": "Miami Heat",
-      "pick_type": "ou",
-      "pick_target": "under",
-      "pick_line": 237.5,
-      "pick_detail": "看小 Under 237.5",
-      "edge": 6.599999999999994,
-      "confidence": 87.7,
-      "result": "win",
-      "correct": 1,
-      "tw_spread": -1.5,
-      "tw_ou": 237.5,
-      "model_spread": 8.5,
-      "model_total": 230.9
     }
   ],
   "current_picks": [
     {
-      "pick_date": "20261217",
-      "game_date": "20261217",
-      "away": "Los Angeles Lakers",
-      "home": "Minnesota Timberwolves",
+      "pick_date": "20261218",
+      "game_date": "20261218",
+      "away": "Atlanta Hawks",
+      "home": "Denver Nuggets",
       "pick_type": "spread",
-      "pick_target": "home",
-      "pick_line": 1.5,
-      "pick_detail": "買 Timberwolves 受讓 +1.5",
-      "edge": 4.6,
-      "confidence": 64.3,
+      "pick_target": "away",
+      "pick_line": -6.5,
+      "pick_detail": "買 Hawks 受讓 +6.5",
+      "edge": 12.3,
+      "confidence": 80.1,
       "result": "pending",
       "correct": null,
-      "tw_spread": 1.5,
-      "tw_ou": 223.5,
-      "model_spread": 3.1,
-      "model_total": 225.9
+      "tw_spread": -6.5,
+      "tw_ou": 234.5,
+      "model_spread": -5.8,
+      "model_total": 228.4
+    },
+    {
+      "pick_date": "20261218",
+      "game_date": "20261218",
+      "away": "Atlanta Hawks",
+      "home": "Denver Nuggets",
+      "pick_type": "ou",
+      "pick_target": "under",
+      "pick_line": 234.5,
+      "pick_detail": "看小 Under 234.5",
+      "edge": 6.099999999999994,
+      "confidence": 80.1,
+      "result": "pending",
+      "correct": null,
+      "tw_spread": -6.5,
+      "tw_ou": 234.5,
+      "model_spread": -5.8,
+      "model_total": 228.4
     },
     {
       "pick_date": "20261217",
@@ -1102,17 +1126,28 @@
       "model_total": null
     }
   ],
-  "pending": 3,
+  "pending": 4,
   "stale_pending": 0,
   "resolution_gaps": [
     {
-      "pick_date": "20261217",
-      "game_date": "20261217",
-      "away": "Los Angeles Lakers",
-      "home": "Minnesota Timberwolves",
+      "pick_date": "20261218",
+      "game_date": "20261218",
+      "away": "Atlanta Hawks",
+      "home": "Denver Nuggets",
       "pick_type": "spread",
-      "pick_detail": "買 Timberwolves 受讓 +1.5",
-      "edge": 4.6,
+      "pick_detail": "買 Hawks 受讓 +6.5",
+      "edge": 12.3,
+      "reason": "scheduled for future",
+      "status": "future_pending"
+    },
+    {
+      "pick_date": "20261218",
+      "game_date": "20261218",
+      "away": "Atlanta Hawks",
+      "home": "Denver Nuggets",
+      "pick_type": "ou",
+      "pick_detail": "看小 Under 234.5",
+      "edge": 6.099999999999994,
       "reason": "scheduled for future",
       "status": "future_pending"
     },
@@ -1141,58 +1176,103 @@
   ],
   "history_sync": {
     "imported_from_bets": {
-      "candidates": 144,
+      "candidates": 145,
       "imported": 0,
-      "skipped_existing": 144
+      "skipped_existing": 145
     },
     "manual_results": 0,
     "resolved": {
-      "candidates": 1,
+      "candidates": 2,
       "verified": 0,
       "wins": 0,
       "losses": 0,
       "pushes": 0,
-      "missing_results": 1,
+      "missing_results": 2,
       "ungraded": 0,
       "missing_details": [
         {
-          "pick_date": "20261217",
-          "game_date": "20261217",
-          "away": "Los Angeles Lakers",
-          "home": "Minnesota Timberwolves",
+          "pick_date": "20261218",
+          "game_date": "20261218",
+          "away": "Atlanta Hawks",
+          "home": "Denver Nuggets",
           "pick_type": "spread",
-          "pick_target": "home",
-          "pick_detail": "買 Timberwolves 受讓 +1.5",
+          "pick_target": "away",
+          "pick_detail": "買 Hawks 受讓 +6.5",
           "candidate_keys": [
             {
-              "game_date": "20261217",
-              "home": "minnesota timberwolves",
-              "away": "los angeles lakers"
-            },
-            {
-              "game_date": "20261216",
-              "home": "minnesota timberwolves",
-              "away": "los angeles lakers"
-            },
-            {
-              "game_date": "20261216",
-              "home": "los angeles lakers",
-              "away": "minnesota timberwolves"
-            },
-            {
               "game_date": "20261218",
-              "home": "minnesota timberwolves",
-              "away": "los angeles lakers"
-            },
-            {
-              "game_date": "20261218",
-              "home": "los angeles lakers",
-              "away": "minnesota timberwolves"
+              "home": "denver nuggets",
+              "away": "atlanta hawks"
             },
             {
               "game_date": "20261217",
-              "home": "los angeles lakers",
-              "away": "minnesota timberwolves"
+              "home": "denver nuggets",
+              "away": "atlanta hawks"
+            },
+            {
+              "game_date": "20261217",
+              "home": "atlanta hawks",
+              "away": "denver nuggets"
+            },
+            {
+              "game_date": "20261219",
+              "home": "denver nuggets",
+              "away": "atlanta hawks"
+            },
+            {
+              "game_date": "20261219",
+              "home": "atlanta hawks",
+              "away": "denver nuggets"
+            },
+            {
+              "game_date": "20261218",
+              "home": "atlanta hawks",
+              "away": "denver nuggets"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261218",
+          "game_date": "20261218",
+          "away": "Atlanta Hawks",
+          "home": "Denver Nuggets",
+          "pick_type": "ou",
+          "pick_target": "under",
+          "pick_detail": "看小 Under 234.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261218",
+              "home": "denver nuggets",
+              "away": "atlanta hawks"
+            },
+            {
+              "game_date": "20261217",
+              "home": "denver nuggets",
+              "away": "atlanta hawks"
+            },
+            {
+              "game_date": "20261217",
+              "home": "atlanta hawks",
+              "away": "denver nuggets"
+            },
+            {
+              "game_date": "20261219",
+              "home": "denver nuggets",
+              "away": "atlanta hawks"
+            },
+            {
+              "game_date": "20261219",
+              "home": "atlanta hawks",
+              "away": "denver nuggets"
+            },
+            {
+              "game_date": "20261218",
+              "home": "atlanta hawks",
+              "away": "denver nuggets"
             }
           ],
           "candidate_hits": [],
@@ -1203,6 +1283,6 @@
       ]
     }
   },
-  "generated_at": "2026-12-17T09:21:45",
-  "synced_at": "2026-12-17T09:21:45"
+  "generated_at": "2026-12-18T09:21:56",
+  "synced_at": "2026-12-18T09:21:56"
 }
