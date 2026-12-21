@@ -1,9 +1,9 @@
 {
   "pnl": {
-    "total_units": -50.31,
-    "roi_per_bet": -0.1639,
-    "settled": 316,
-    "with_odds": 307,
+    "total_units": -49.63,
+    "roi_per_bet": -0.1611,
+    "settled": 317,
+    "with_odds": 308,
     "odds_coverage": 97.2,
     "avg_odds": 1.71,
     "curve": [
@@ -504,25 +504,25 @@
         "pnl": -0.34,
         "cum_pnl": -50.31,
         "n": 2
+      },
+      {
+        "date": "20261220",
+        "pnl": 0.68,
+        "cum_pnl": -49.63,
+        "n": 1
       }
     ]
   },
-  "total": 316,
-  "wins": 159,
-  "wr": 50.3,
-  "spread_total": 175,
-  "spread_wins": 92,
-  "spread_wr": 52.6,
+  "total": 317,
+  "wins": 160,
+  "wr": 50.5,
+  "spread_total": 176,
+  "spread_wins": 93,
+  "spread_wr": 52.8,
   "ou_total": 141,
   "ou_wins": 67,
   "ou_wr": 47.5,
   "daily": [
-    {
-      "date": "20261202",
-      "wins": 2,
-      "total": 3,
-      "wr": 66.7
-    },
     {
       "date": "20261203",
       "wins": 0,
@@ -588,6 +588,12 @@
       "wins": 1,
       "total": 2,
       "wr": 50.0
+    },
+    {
+      "date": "20261220",
+      "wins": 1,
+      "total": 1,
+      "wr": 100.0
     }
   ],
   "edge_buckets": [
@@ -599,9 +605,9 @@
     },
     {
       "bucket": "3-5",
-      "wins": 28,
-      "total": 51,
-      "wr": 54.9
+      "wins": 29,
+      "total": 52,
+      "wr": 55.8
     },
     {
       "bucket": "5-8",
@@ -625,9 +631,9 @@
     },
     {
       "bucket": "60-70",
-      "wins": 38,
-      "total": 80,
-      "wr": 47.5
+      "wins": 39,
+      "total": 81,
+      "wr": 48.1
     },
     {
       "bucket": "70-80",
@@ -652,9 +658,9 @@
       },
       {
         "bucket": "3-5",
-        "wins": 28,
-        "total": 51,
-        "wr": 54.9
+        "wins": 29,
+        "total": 52,
+        "wr": 55.8
       },
       {
         "bucket": "5-8",
@@ -697,6 +703,24 @@
     ]
   },
   "recent": [
+    {
+      "pick_date": "20261220",
+      "game_date": "20261220",
+      "away": "Los Angeles Lakers",
+      "home": "Denver Nuggets",
+      "pick_type": "spread",
+      "pick_target": "away",
+      "pick_line": -5.5,
+      "pick_detail": "買 Lakers 受讓 +5.5",
+      "edge": 4.3,
+      "confidence": 62.5,
+      "result": "win",
+      "correct": 1,
+      "tw_spread": -5.5,
+      "tw_ou": 231.5,
+      "model_spread": 1.2,
+      "model_total": 234.5
+    },
     {
       "pick_date": "20261217",
       "game_date": "20261219",
@@ -1038,44 +1062,26 @@
       "tw_ou": 233.5,
       "model_spread": -1.5,
       "model_total": 219.7
-    },
-    {
-      "pick_date": "20261210",
-      "game_date": "20261211",
-      "away": "Toronto Raptors",
-      "home": "Milwaukee Bucks",
-      "pick_type": "spread",
-      "pick_target": "away",
-      "pick_line": 6.5,
-      "pick_detail": "買 Raptors 讓分 -6.5",
-      "edge": 3.9000000000000004,
-      "confidence": 70.1,
-      "result": "win",
-      "correct": 1,
-      "tw_spread": 6.5,
-      "tw_ou": 225.5,
-      "model_spread": -10.4,
-      "model_total": 224.2
     }
   ],
   "current_picks": [
     {
-      "pick_date": "20261220",
-      "game_date": "20261220",
-      "away": "Los Angeles Lakers",
-      "home": "Denver Nuggets",
+      "pick_date": "20261221",
+      "game_date": "20261221",
+      "away": "Indiana Pacers",
+      "home": "LA Clippers",
       "pick_type": "spread",
-      "pick_target": "away",
-      "pick_line": -5.5,
-      "pick_detail": "買 Lakers 受讓 +5.5",
+      "pick_target": "home",
+      "pick_line": 5.5,
+      "pick_detail": "買 Clippers 受讓 +5.5",
       "edge": 4.3,
-      "confidence": 62.5,
+      "confidence": 54.1,
       "result": "pending",
       "correct": null,
-      "tw_spread": -5.5,
-      "tw_ou": 231.5,
-      "model_spread": 1.2,
-      "model_total": 234.5
+      "tw_spread": 5.5,
+      "tw_ou": 225.5,
+      "model_spread": -1.2,
+      "model_total": 226.5
     },
     {
       "pick_date": "20991231",
@@ -1100,12 +1106,12 @@
   "stale_pending": 0,
   "resolution_gaps": [
     {
-      "pick_date": "20261220",
-      "game_date": "20261220",
-      "away": "Los Angeles Lakers",
-      "home": "Denver Nuggets",
+      "pick_date": "20261221",
+      "game_date": "20261221",
+      "away": "Indiana Pacers",
+      "home": "LA Clippers",
       "pick_type": "spread",
-      "pick_detail": "買 Lakers 受讓 +5.5",
+      "pick_detail": "買 Clippers 受讓 +5.5",
       "edge": 4.3,
       "reason": "scheduled for future",
       "status": "future_pending"
@@ -1124,9 +1130,9 @@
   ],
   "history_sync": {
     "imported_from_bets": {
-      "candidates": 145,
+      "candidates": 146,
       "imported": 0,
-      "skipped_existing": 145
+      "skipped_existing": 146
     },
     "manual_results": 0,
     "resolved": {
@@ -1139,53 +1145,69 @@
       "ungraded": 0,
       "missing_details": [
         {
-          "pick_date": "20261220",
-          "game_date": "20261220",
-          "away": "Los Angeles Lakers",
-          "home": "Denver Nuggets",
+          "pick_date": "20261221",
+          "game_date": "20261221",
+          "away": "Indiana Pacers",
+          "home": "LA Clippers",
           "pick_type": "spread",
-          "pick_target": "away",
-          "pick_detail": "買 Lakers 受讓 +5.5",
+          "pick_target": "home",
+          "pick_detail": "買 Clippers 受讓 +5.5",
           "candidate_keys": [
             {
-              "game_date": "20261220",
-              "home": "denver nuggets",
-              "away": "los angeles lakers"
-            },
-            {
-              "game_date": "20261219",
-              "home": "denver nuggets",
-              "away": "los angeles lakers"
-            },
-            {
-              "game_date": "20261219",
-              "home": "los angeles lakers",
-              "away": "denver nuggets"
-            },
-            {
               "game_date": "20261221",
-              "home": "denver nuggets",
-              "away": "los angeles lakers"
-            },
-            {
-              "game_date": "20261221",
-              "home": "los angeles lakers",
-              "away": "denver nuggets"
+              "home": "la clippers",
+              "away": "indiana pacers"
             },
             {
               "game_date": "20261220",
-              "home": "los angeles lakers",
-              "away": "denver nuggets"
+              "home": "la clippers",
+              "away": "indiana pacers"
+            },
+            {
+              "game_date": "20261220",
+              "home": "indiana pacers",
+              "away": "la clippers"
+            },
+            {
+              "game_date": "20261222",
+              "home": "la clippers",
+              "away": "indiana pacers"
+            },
+            {
+              "game_date": "20261222",
+              "home": "indiana pacers",
+              "away": "la clippers"
+            },
+            {
+              "game_date": "20261221",
+              "home": "indiana pacers",
+              "away": "la clippers"
             }
           ],
           "candidate_hits": [],
-          "nearby_espn_games": [],
-          "reason": "ESPN result not found",
+          "nearby_espn_games": [
+            {
+              "game_date": "20261220",
+              "home": "brooklyn nets",
+              "away": "washington wizards"
+            },
+            {
+              "game_date": "20261220",
+              "home": "memphis grizzlies",
+              "away": "phoenix suns"
+            },
+            {
+              "game_date": "20261220",
+              "home": "toronto raptors",
+              "away": "houston rockets"
+            }
+          ],
+          "reason": "ESPN has games on nearby dates, but team/date key mismatched",
           "status": "missing_result"
         }
       ]
     }
   },
-  "generated_at": "2026-12-20T09:22:13",
-  "synced_at": "2026-12-20T09:22:13"
+  "generated_at": "2026-12-21T09:21:54",
+  "synced_at": "2026-12-21T09:21:54"
 }
