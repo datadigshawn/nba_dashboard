@@ -1,77 +1,77 @@
 {
-  "synced_at": "2026-12-21T09:21:53",
+  "synced_at": "2026-12-22T09:21:59",
   "source": {
-    "sportweb_fetched_at": "2026-12-21T09:21:53",
+    "sportweb_fetched_at": "2026-12-22T09:21:56",
     "source_url": "https://blob3rd.sportslottery.com.tw/apidata/Pre/34765.1-Games.en.json",
     "game_count": 2
   },
   "entries": [
     {
-      "game": "Indiana Pacers @ LA Clippers",
-      "away": "Indiana Pacers",
+      "game": "Denver Nuggets @ LA Clippers",
+      "away": "Denver Nuggets",
       "home": "LA Clippers",
-      "spread": 5.5,
-      "ou": 225.5,
+      "spread": 11.5,
+      "ou": 230.5,
+      "spread_odds": {
+        "away": 1.73,
+        "home": 1.7
+      },
+      "ou_odds": {
+        "over": 1.73,
+        "under": 1.7
+      },
+      "updated_at": "2026-12-22T09:21:56",
+      "source": "sportWeb",
+      "sportweb_game_id": "3515973.1",
+      "start_time": "2026-12-22T11:30:00+08:00"
+    },
+    {
+      "game": "Indiana Pacers @ Los Angeles Lakers",
+      "away": "Indiana Pacers",
+      "home": "Los Angeles Lakers",
+      "spread": -10.5,
+      "ou": 231.5,
       "spread_odds": {
         "away": 1.66,
         "home": 1.76
       },
       "ou_odds": {
-        "over": 1.75,
-        "under": 1.68
+        "over": 1.7,
+        "under": 1.73
       },
-      "updated_at": "2026-12-21T09:21:53",
+      "updated_at": "2026-12-22T09:21:56",
       "source": "sportWeb",
-      "sportweb_game_id": "3515858.1",
-      "start_time": "2026-12-21T11:00:00+08:00"
-    },
-    {
-      "game": "Philadelphia 76ers @ Charlotte Hornets",
-      "away": "Philadelphia 76ers",
-      "home": "Charlotte Hornets",
-      "spread": -1.5,
-      "ou": 210.5,
-      "spread_odds": {
-        "away": 1.63,
-        "home": 1.8
-      },
-      "ou_odds": {
-        "over": 1.72,
-        "under": 1.72
-      },
-      "updated_at": "2026-12-21T09:21:53",
-      "source": "sportWeb",
-      "sportweb_game_id": "3515950.1",
-      "start_time": "2026-12-22T08:00:00+08:00"
+      "sportweb_game_id": "3515965.1",
+      "start_time": "2026-12-22T11:00:00+08:00"
     }
   ],
   "odds": {
-    "Indiana Pacers @ LA Clippers": {
-      "spread": 5.5,
-      "ou": 225.5,
+    "Indiana Pacers @ Los Angeles Lakers": {
+      "spread": -10.5,
+      "ou": 231.5,
       "spread_odds": {
         "away": 1.66,
         "home": 1.76
       },
       "ou_odds": {
-        "over": 1.75,
-        "under": 1.68
+        "over": 1.7,
+        "under": 1.73
       },
-      "updated_at": "2026-12-21T09:21:53",
+      "updated_at": "2026-12-22T09:21:56",
       "source": "sportWeb"
     },
-    "Philadelphia 76ers @ Charlotte Hornets": {
-      "spread": -1.5,
-      "ou": 210.5,
+    "Denver Nuggets @ LA Clippers": {
+      "spread": 11.5,
+      "ou": 230.5,
       "spread_odds": {
-        "away": 1.63,
-        "home": 1.8
+        "away": 1.73,
+        "home": 1.7
       },
       "ou_odds": {
-        "over": 1.72,
-        "under": 1.72
+        "over": 1.73,
+        "under": 1.7
       },
-      "updated_at": "2026-12-21T09:21:53",
+      "updated_at": "2026-12-22T09:21:56",
       "source": "sportWeb"
     }
   },
