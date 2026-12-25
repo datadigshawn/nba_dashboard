@@ -1,9 +1,9 @@
 {
   "pnl": {
-    "total_units": -51.91,
-    "roi_per_bet": -0.1664,
-    "settled": 321,
-    "with_odds": 312,
+    "total_units": -51.19,
+    "roi_per_bet": -0.1635,
+    "settled": 322,
+    "with_odds": 313,
     "odds_coverage": 97.2,
     "avg_odds": 1.71,
     "curve": [
@@ -528,25 +528,25 @@
         "pnl": -0.28,
         "cum_pnl": -51.91,
         "n": 2
+      },
+      {
+        "date": "20261224",
+        "pnl": 0.72,
+        "cum_pnl": -51.19,
+        "n": 1
       }
     ]
   },
-  "total": 321,
-  "wins": 161,
-  "wr": 50.2,
-  "spread_total": 179,
-  "spread_wins": 93,
-  "spread_wr": 52.0,
+  "total": 322,
+  "wins": 162,
+  "wr": 50.3,
+  "spread_total": 180,
+  "spread_wins": 94,
+  "spread_wr": 52.2,
   "ou_total": 142,
   "ou_wins": 68,
   "ou_wr": 47.9,
   "daily": [
-    {
-      "date": "20261209",
-      "wins": 0,
-      "total": 1,
-      "wr": 0.0
-    },
     {
       "date": "20261210",
       "wins": 8,
@@ -612,6 +612,12 @@
       "wins": 1,
       "total": 2,
       "wr": 50.0
+    },
+    {
+      "date": "20261224",
+      "wins": 1,
+      "total": 1,
+      "wr": 100.0
     }
   ],
   "edge_buckets": [
@@ -623,9 +629,9 @@
     },
     {
       "bucket": "3-5",
-      "wins": 29,
-      "total": 53,
-      "wr": 54.7
+      "wins": 30,
+      "total": 54,
+      "wr": 55.6
     },
     {
       "bucket": "5-8",
@@ -649,9 +655,9 @@
     },
     {
       "bucket": "60-70",
-      "wins": 40,
-      "total": 83,
-      "wr": 48.2
+      "wins": 41,
+      "total": 84,
+      "wr": 48.8
     },
     {
       "bucket": "70-80",
@@ -676,9 +682,9 @@
       },
       {
         "bucket": "3-5",
-        "wins": 29,
-        "total": 53,
-        "wr": 54.7
+        "wins": 30,
+        "total": 54,
+        "wr": 55.6
       },
       {
         "bucket": "5-8",
@@ -721,6 +727,24 @@
     ]
   },
   "recent": [
+    {
+      "pick_date": "20261224",
+      "game_date": "20261224",
+      "away": "Golden State Warriors",
+      "home": "LA Clippers",
+      "pick_type": "spread",
+      "pick_target": "home",
+      "pick_line": 5.5,
+      "pick_detail": "買 Clippers 受讓 +5.5",
+      "edge": 3.6,
+      "confidence": 64.6,
+      "result": "win",
+      "correct": 1,
+      "tw_spread": 5.5,
+      "tw_ou": 229.5,
+      "model_spread": -1.9,
+      "model_total": 228.6
+    },
     {
       "pick_date": "20261223",
       "game_date": "20261223",
@@ -1062,44 +1086,80 @@
       "tw_ou": 236.5,
       "model_spread": 1.1,
       "model_total": 224.3
-    },
-    {
-      "pick_date": "20261211",
-      "game_date": "20261211",
-      "away": "Utah Jazz",
-      "home": "Los Angeles Lakers",
-      "pick_type": "spread",
-      "pick_target": "home",
-      "pick_line": -6.5,
-      "pick_detail": "買 Lakers 讓分 -6.5",
-      "edge": 3.0999999999999996,
-      "confidence": 89.7,
-      "result": "loss",
-      "correct": 0,
-      "tw_spread": -6.5,
-      "tw_ou": 223.5,
-      "model_spread": 9.6,
-      "model_total": 220.8
     }
   ],
   "current_picks": [
     {
-      "pick_date": "20261224",
-      "game_date": "20261224",
-      "away": "Golden State Warriors",
-      "home": "LA Clippers",
+      "pick_date": "20261225",
+      "game_date": "20261225",
+      "away": "Philadelphia 76ers",
+      "home": "Los Angeles Lakers",
       "pick_type": "spread",
       "pick_target": "home",
-      "pick_line": 5.5,
-      "pick_detail": "買 Clippers 受讓 +5.5",
-      "edge": 3.6,
-      "confidence": 64.6,
+      "pick_line": -1.5,
+      "pick_detail": "買 Lakers 讓分 -1.5",
+      "edge": 9.4,
+      "confidence": 78.5,
       "result": "pending",
       "correct": null,
-      "tw_spread": 5.5,
-      "tw_ou": 229.5,
-      "model_spread": -1.9,
-      "model_total": 228.6
+      "tw_spread": -1.5,
+      "tw_ou": 221.5,
+      "model_spread": 10.9,
+      "model_total": 226.2
+    },
+    {
+      "pick_date": "20261225",
+      "game_date": "20261225",
+      "away": "Miami Heat",
+      "home": "Boston Celtics",
+      "pick_type": "spread",
+      "pick_target": "home",
+      "pick_line": -6.5,
+      "pick_detail": "買 Celtics 讓分 -6.5",
+      "edge": 5.4,
+      "confidence": 79.6,
+      "result": "pending",
+      "correct": null,
+      "tw_spread": -6.5,
+      "tw_ou": 226.5,
+      "model_spread": 11.9,
+      "model_total": 231.7
+    },
+    {
+      "pick_date": "20261225",
+      "game_date": "20261225",
+      "away": "Miami Heat",
+      "home": "Boston Celtics",
+      "pick_type": "ou",
+      "pick_target": "over",
+      "pick_line": 226.5,
+      "pick_detail": "看大 Over 226.5",
+      "edge": 5.199999999999989,
+      "confidence": 79.6,
+      "result": "pending",
+      "correct": null,
+      "tw_spread": -6.5,
+      "tw_ou": 226.5,
+      "model_spread": 11.9,
+      "model_total": 231.7
+    },
+    {
+      "pick_date": "20261225",
+      "game_date": "20261226",
+      "away": "Oklahoma City Thunder",
+      "home": "Minnesota Timberwolves",
+      "pick_type": "spread",
+      "pick_target": "home",
+      "pick_line": -5.5,
+      "pick_detail": "買 Timberwolves 讓分 -5.5",
+      "edge": 2.3,
+      "confidence": 75.8,
+      "result": "pending",
+      "correct": null,
+      "tw_spread": -5.5,
+      "tw_ou": 224.5,
+      "model_spread": 7.8,
+      "model_total": 227.2
     },
     {
       "pick_date": "20991231",
@@ -1120,17 +1180,50 @@
       "model_total": null
     }
   ],
-  "pending": 2,
+  "pending": 5,
   "stale_pending": 0,
   "resolution_gaps": [
     {
-      "pick_date": "20261224",
-      "game_date": "20261224",
-      "away": "Golden State Warriors",
-      "home": "LA Clippers",
+      "pick_date": "20261225",
+      "game_date": "20261225",
+      "away": "Miami Heat",
+      "home": "Boston Celtics",
       "pick_type": "spread",
-      "pick_detail": "買 Clippers 受讓 +5.5",
-      "edge": 3.6,
+      "pick_detail": "買 Celtics 讓分 -6.5",
+      "edge": 5.4,
+      "reason": "scheduled for future",
+      "status": "future_pending"
+    },
+    {
+      "pick_date": "20261225",
+      "game_date": "20261225",
+      "away": "Miami Heat",
+      "home": "Boston Celtics",
+      "pick_type": "ou",
+      "pick_detail": "看大 Over 226.5",
+      "edge": 5.199999999999989,
+      "reason": "scheduled for future",
+      "status": "future_pending"
+    },
+    {
+      "pick_date": "20261225",
+      "game_date": "20261225",
+      "away": "Philadelphia 76ers",
+      "home": "Los Angeles Lakers",
+      "pick_type": "spread",
+      "pick_detail": "買 Lakers 讓分 -1.5",
+      "edge": 9.4,
+      "reason": "scheduled for future",
+      "status": "future_pending"
+    },
+    {
+      "pick_date": "20261225",
+      "game_date": "20261226",
+      "away": "Oklahoma City Thunder",
+      "home": "Minnesota Timberwolves",
+      "pick_type": "spread",
+      "pick_detail": "買 Timberwolves 讓分 -5.5",
+      "edge": 2.3,
       "reason": "scheduled for future",
       "status": "future_pending"
     },
@@ -1148,58 +1241,148 @@
   ],
   "history_sync": {
     "imported_from_bets": {
-      "candidates": 150,
+      "candidates": 153,
       "imported": 0,
-      "skipped_existing": 150
+      "skipped_existing": 153
     },
     "manual_results": 0,
     "resolved": {
-      "candidates": 1,
+      "candidates": 3,
       "verified": 0,
       "wins": 0,
       "losses": 0,
       "pushes": 0,
-      "missing_results": 1,
+      "missing_results": 3,
       "ungraded": 0,
       "missing_details": [
         {
-          "pick_date": "20261224",
-          "game_date": "20261224",
-          "away": "Golden State Warriors",
-          "home": "LA Clippers",
+          "pick_date": "20261225",
+          "game_date": "20261225",
+          "away": "Miami Heat",
+          "home": "Boston Celtics",
           "pick_type": "spread",
           "pick_target": "home",
-          "pick_detail": "買 Clippers 受讓 +5.5",
+          "pick_detail": "買 Celtics 讓分 -6.5",
           "candidate_keys": [
             {
-              "game_date": "20261224",
-              "home": "la clippers",
-              "away": "golden state warriors"
-            },
-            {
-              "game_date": "20261223",
-              "home": "la clippers",
-              "away": "golden state warriors"
-            },
-            {
-              "game_date": "20261223",
-              "home": "golden state warriors",
-              "away": "la clippers"
-            },
-            {
               "game_date": "20261225",
-              "home": "la clippers",
-              "away": "golden state warriors"
-            },
-            {
-              "game_date": "20261225",
-              "home": "golden state warriors",
-              "away": "la clippers"
+              "home": "boston celtics",
+              "away": "miami heat"
             },
             {
               "game_date": "20261224",
-              "home": "golden state warriors",
-              "away": "la clippers"
+              "home": "boston celtics",
+              "away": "miami heat"
+            },
+            {
+              "game_date": "20261224",
+              "home": "miami heat",
+              "away": "boston celtics"
+            },
+            {
+              "game_date": "20261226",
+              "home": "boston celtics",
+              "away": "miami heat"
+            },
+            {
+              "game_date": "20261226",
+              "home": "miami heat",
+              "away": "boston celtics"
+            },
+            {
+              "game_date": "20261225",
+              "home": "miami heat",
+              "away": "boston celtics"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261225",
+          "game_date": "20261225",
+          "away": "Miami Heat",
+          "home": "Boston Celtics",
+          "pick_type": "ou",
+          "pick_target": "over",
+          "pick_detail": "看大 Over 226.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261225",
+              "home": "boston celtics",
+              "away": "miami heat"
+            },
+            {
+              "game_date": "20261224",
+              "home": "boston celtics",
+              "away": "miami heat"
+            },
+            {
+              "game_date": "20261224",
+              "home": "miami heat",
+              "away": "boston celtics"
+            },
+            {
+              "game_date": "20261226",
+              "home": "boston celtics",
+              "away": "miami heat"
+            },
+            {
+              "game_date": "20261226",
+              "home": "miami heat",
+              "away": "boston celtics"
+            },
+            {
+              "game_date": "20261225",
+              "home": "miami heat",
+              "away": "boston celtics"
+            }
+          ],
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261225",
+          "game_date": "20261225",
+          "away": "Philadelphia 76ers",
+          "home": "Los Angeles Lakers",
+          "pick_type": "spread",
+          "pick_target": "home",
+          "pick_detail": "買 Lakers 讓分 -1.5",
+          "candidate_keys": [
+            {
+              "game_date": "20261225",
+              "home": "los angeles lakers",
+              "away": "philadelphia 76ers"
+            },
+            {
+              "game_date": "20261224",
+              "home": "los angeles lakers",
+              "away": "philadelphia 76ers"
+            },
+            {
+              "game_date": "20261224",
+              "home": "philadelphia 76ers",
+              "away": "los angeles lakers"
+            },
+            {
+              "game_date": "20261226",
+              "home": "los angeles lakers",
+              "away": "philadelphia 76ers"
+            },
+            {
+              "game_date": "20261226",
+              "home": "philadelphia 76ers",
+              "away": "los angeles lakers"
+            },
+            {
+              "game_date": "20261225",
+              "home": "philadelphia 76ers",
+              "away": "los angeles lakers"
             }
           ],
           "candidate_hits": [],
@@ -1210,6 +1393,6 @@
       ]
     }
   },
-  "generated_at": "2026-12-24T09:21:56",
-  "synced_at": "2026-12-24T09:21:56"
+  "generated_at": "2026-12-25T09:21:56",
+  "synced_at": "2026-12-25T09:21:56"
 }
