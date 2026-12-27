@@ -1,44 +1,176 @@
 {
-  "synced_at": "2026-12-26T09:21:58",
+  "synced_at": "2026-12-27T09:22:00",
   "source": {
-    "sportweb_fetched_at": "2026-12-26T09:21:55",
+    "sportweb_fetched_at": "2026-12-27T09:21:59",
     "source_url": "https://blob3rd.sportslottery.com.tw/apidata/Pre/34765.1-Games.en.json",
-    "game_count": 1
+    "game_count": 5
   },
   "entries": [
     {
-      "game": "Denver Nuggets @ Golden State Warriors",
-      "away": "Denver Nuggets",
-      "home": "Golden State Warriors",
-      "spread": 5.5,
-      "ou": 235.5,
+      "game": "Brooklyn Nets @ New York Knicks",
+      "away": "Brooklyn Nets",
+      "home": "New York Knicks",
+      "spread": -10.5,
+      "ou": 214.5,
+      "spread_odds": {
+        "away": 1.66,
+        "home": 1.76
+      },
+      "ou_odds": {
+        "over": 1.72,
+        "under": 1.72
+      },
+      "updated_at": "2026-12-27T09:21:59",
+      "source": "sportWeb",
+      "sportweb_game_id": "3516809.1",
+      "start_time": "2026-12-28T07:00:00+08:00"
+    },
+    {
+      "game": "Charlotte Hornets @ Miami Heat",
+      "away": "Charlotte Hornets",
+      "home": "Miami Heat",
+      "spread": -9.5,
+      "ou": 219.5,
       "spread_odds": {
         "away": 1.75,
         "home": 1.68
       },
       "ou_odds": {
-        "over": 1.68,
-        "under": 1.75
+        "over": 1.7,
+        "under": 1.73
       },
-      "updated_at": "2026-12-26T09:21:55",
+      "updated_at": "2026-12-27T09:21:59",
       "source": "sportWeb",
-      "sportweb_game_id": "3516427.1",
-      "start_time": "2026-12-26T11:30:00+08:00"
+      "sportweb_game_id": "3516808.1",
+      "start_time": "2026-12-28T07:00:00+08:00"
+    },
+    {
+      "game": "Memphis Grizzlies @ LA Clippers",
+      "away": "Memphis Grizzlies",
+      "home": "LA Clippers",
+      "spread": 8.5,
+      "ou": 222.5,
+      "spread_odds": {
+        "away": 1.66,
+        "home": 1.76
+      },
+      "ou_odds": {
+        "over": 1.75,
+        "under": 1.68
+      },
+      "updated_at": "2026-12-27T09:21:59",
+      "source": "sportWeb",
+      "sportweb_game_id": "3516637.1",
+      "start_time": "2026-12-27T11:30:00+08:00"
+    },
+    {
+      "game": "Oklahoma City Thunder @ Houston Rockets",
+      "away": "Oklahoma City Thunder",
+      "home": "Houston Rockets",
+      "spread": -7.5,
+      "ou": 222.5,
+      "spread_odds": {
+        "away": 1.72,
+        "home": 1.72
+      },
+      "ou_odds": {
+        "over": 1.72,
+        "under": 1.72
+      },
+      "updated_at": "2026-12-27T09:21:59",
+      "source": "sportWeb",
+      "sportweb_game_id": "3516770.1",
+      "start_time": "2026-12-28T04:30:00+08:00"
+    },
+    {
+      "game": "Washington Wizards @ Cleveland Cavaliers",
+      "away": "Washington Wizards",
+      "home": "Cleveland Cavaliers",
+      "spread": -11.5,
+      "ou": 227.5,
+      "spread_odds": {
+        "away": 1.72,
+        "home": 1.72
+      },
+      "ou_odds": {
+        "over": 1.7,
+        "under": 1.73
+      },
+      "updated_at": "2026-12-27T09:21:59",
+      "source": "sportWeb",
+      "sportweb_game_id": "3516806.1",
+      "start_time": "2026-12-28T07:00:00+08:00"
     }
   ],
   "odds": {
-    "Denver Nuggets @ Golden State Warriors": {
-      "spread": 5.5,
-      "ou": 235.5,
+    "Memphis Grizzlies @ LA Clippers": {
+      "spread": 8.5,
+      "ou": 222.5,
+      "spread_odds": {
+        "away": 1.66,
+        "home": 1.76
+      },
+      "ou_odds": {
+        "over": 1.75,
+        "under": 1.68
+      },
+      "updated_at": "2026-12-27T09:21:59",
+      "source": "sportWeb"
+    },
+    "Oklahoma City Thunder @ Houston Rockets": {
+      "spread": -7.5,
+      "ou": 222.5,
+      "spread_odds": {
+        "away": 1.72,
+        "home": 1.72
+      },
+      "ou_odds": {
+        "over": 1.72,
+        "under": 1.72
+      },
+      "updated_at": "2026-12-27T09:21:59",
+      "source": "sportWeb"
+    },
+    "Washington Wizards @ Cleveland Cavaliers": {
+      "spread": -11.5,
+      "ou": 227.5,
+      "spread_odds": {
+        "away": 1.72,
+        "home": 1.72
+      },
+      "ou_odds": {
+        "over": 1.7,
+        "under": 1.73
+      },
+      "updated_at": "2026-12-27T09:21:59",
+      "source": "sportWeb"
+    },
+    "Charlotte Hornets @ Miami Heat": {
+      "spread": -9.5,
+      "ou": 219.5,
       "spread_odds": {
         "away": 1.75,
         "home": 1.68
       },
       "ou_odds": {
-        "over": 1.68,
-        "under": 1.75
+        "over": 1.7,
+        "under": 1.73
       },
-      "updated_at": "2026-12-26T09:21:55",
+      "updated_at": "2026-12-27T09:21:59",
+      "source": "sportWeb"
+    },
+    "Brooklyn Nets @ New York Knicks": {
+      "spread": -10.5,
+      "ou": 214.5,
+      "spread_odds": {
+        "away": 1.66,
+        "home": 1.76
+      },
+      "ou_odds": {
+        "over": 1.72,
+        "under": 1.72
+      },
+      "updated_at": "2026-12-27T09:21:59",
       "source": "sportWeb"
     }
   },
