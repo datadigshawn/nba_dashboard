@@ -1,11 +1,11 @@
 {
   "pnl": {
-    "total_units": -55.47,
-    "roi_per_bet": -0.1739,
-    "settled": 328,
-    "with_odds": 319,
+    "total_units": -53.38,
+    "roi_per_bet": -0.1658,
+    "settled": 331,
+    "with_odds": 322,
     "odds_coverage": 97.3,
-    "avg_odds": 1.711,
+    "avg_odds": 1.71,
     "curve": [
       {
         "date": "20260425",
@@ -552,25 +552,25 @@
         "pnl": -1.0,
         "cum_pnl": -55.47,
         "n": 1
+      },
+      {
+        "date": "20261228",
+        "pnl": 2.09,
+        "cum_pnl": -53.38,
+        "n": 3
       }
     ]
   },
-  "total": 328,
-  "wins": 163,
-  "wr": 49.7,
-  "spread_total": 185,
-  "spread_wins": 95,
-  "spread_wr": 51.4,
+  "total": 331,
+  "wins": 166,
+  "wr": 50.2,
+  "spread_total": 188,
+  "spread_wins": 98,
+  "spread_wr": 52.1,
   "ou_total": 143,
   "ou_wins": 68,
   "ou_wr": 47.6,
   "daily": [
-    {
-      "date": "20261215",
-      "wins": 2,
-      "total": 4,
-      "wr": 50.0
-    },
     {
       "date": "20261216",
       "wins": 1,
@@ -636,20 +636,26 @@
       "wins": 0,
       "total": 1,
       "wr": 0.0
+    },
+    {
+      "date": "20261228",
+      "wins": 3,
+      "total": 3,
+      "wr": 100.0
     }
   ],
   "edge_buckets": [
     {
       "bucket": "0-3",
-      "wins": 11,
-      "total": 28,
-      "wr": 39.3
+      "wins": 12,
+      "total": 29,
+      "wr": 41.4
     },
     {
       "bucket": "3-5",
-      "wins": 30,
-      "total": 54,
-      "wr": 55.6
+      "wins": 31,
+      "total": 55,
+      "wr": 56.4
     },
     {
       "bucket": "5-8",
@@ -659,23 +665,23 @@
     },
     {
       "bucket": "8+",
-      "wins": 60,
-      "total": 131,
-      "wr": 45.8
+      "wins": 61,
+      "total": 132,
+      "wr": 46.2
     }
   ],
   "confidence_buckets": [
     {
       "bucket": "<60",
-      "wins": 39,
-      "total": 81,
-      "wr": 48.1
+      "wins": 40,
+      "total": 82,
+      "wr": 48.8
     },
     {
       "bucket": "60-70",
-      "wins": 41,
-      "total": 84,
-      "wr": 48.8
+      "wins": 43,
+      "total": 86,
+      "wr": 50.0
     },
     {
       "bucket": "70-80",
@@ -694,15 +700,15 @@
     "spread": [
       {
         "bucket": "0-3",
-        "wins": 11,
-        "total": 28,
-        "wr": 39.3
+        "wins": 12,
+        "total": 29,
+        "wr": 41.4
       },
       {
         "bucket": "3-5",
-        "wins": 30,
-        "total": 54,
-        "wr": 55.6
+        "wins": 31,
+        "total": 55,
+        "wr": 56.4
       },
       {
         "bucket": "5-8",
@@ -712,9 +718,9 @@
       },
       {
         "bucket": "8+",
-        "wins": 22,
-        "total": 47,
-        "wr": 46.8
+        "wins": 23,
+        "total": 48,
+        "wr": 47.9
       }
     ],
     "ou": [
@@ -745,6 +751,60 @@
     ]
   },
   "recent": [
+    {
+      "pick_date": "20261228",
+      "game_date": "20261228",
+      "away": "Memphis Grizzlies",
+      "home": "Los Angeles Lakers",
+      "pick_type": "spread",
+      "pick_target": "home",
+      "pick_line": -1.5,
+      "pick_detail": "買 Lakers 讓分 -1.5",
+      "edge": 2.1,
+      "confidence": 66.0,
+      "result": "win",
+      "correct": 1,
+      "tw_spread": -1.5,
+      "tw_ou": 222.5,
+      "model_spread": 3.6,
+      "model_total": 224.7
+    },
+    {
+      "pick_date": "20261228",
+      "game_date": "20261228",
+      "away": "Minnesota Timberwolves",
+      "home": "Golden State Warriors",
+      "pick_type": "spread",
+      "pick_target": "away",
+      "pick_line": -1.5,
+      "pick_detail": "買 Timberwolves 受讓 +1.5",
+      "edge": 3.6,
+      "confidence": 63.2,
+      "result": "win",
+      "correct": 1,
+      "tw_spread": -1.5,
+      "tw_ou": 229.5,
+      "model_spread": -2.1,
+      "model_total": 224.9
+    },
+    {
+      "pick_date": "20261228",
+      "game_date": "20261228",
+      "away": "Philadelphia 76ers",
+      "home": "LA Clippers",
+      "pick_type": "spread",
+      "pick_target": "home",
+      "pick_line": 10.5,
+      "pick_detail": "買 Clippers 受讓 +10.5",
+      "edge": 13.5,
+      "confidence": 56.7,
+      "result": "win",
+      "correct": 1,
+      "tw_spread": 10.5,
+      "tw_ou": 219.5,
+      "model_spread": 3.0,
+      "model_total": 220.4
+    },
     {
       "pick_date": "20261227",
       "game_date": "20261227",
@@ -1050,117 +1110,9 @@
       "tw_ou": 234.5,
       "model_spread": 10.8,
       "model_total": 225.6
-    },
-    {
-      "pick_date": "20261216",
-      "game_date": "20261216",
-      "away": "Denver Nuggets",
-      "home": "Portland Trail Blazers",
-      "pick_type": "spread",
-      "pick_target": "home",
-      "pick_line": 2.5,
-      "pick_detail": "買 Blazers 受讓 +2.5",
-      "edge": 13.3,
-      "confidence": 77.1,
-      "result": "loss",
-      "correct": 0,
-      "tw_spread": 2.5,
-      "tw_ou": 234.5,
-      "model_spread": 10.8,
-      "model_total": 225.6
-    },
-    {
-      "pick_date": "20261215",
-      "game_date": "20261215",
-      "away": "New Orleans Pelicans",
-      "home": "Los Angeles Lakers",
-      "pick_type": "spread",
-      "pick_target": "home",
-      "pick_line": -7.5,
-      "pick_detail": "買 Lakers 讓分 -7.5",
-      "edge": 5.4,
-      "confidence": 89.3,
-      "result": "win",
-      "correct": 1,
-      "tw_spread": -7.5,
-      "tw_ou": 225.5,
-      "model_spread": 12.9,
-      "model_total": 229.5
-    },
-    {
-      "pick_date": "20261215",
-      "game_date": "20261215",
-      "away": "Atlanta Hawks",
-      "home": "Phoenix Suns",
-      "pick_type": "spread",
-      "pick_target": "away",
-      "pick_line": -1.5,
-      "pick_detail": "買 Hawks 受讓 +1.5",
-      "edge": 7.7,
-      "confidence": 66.0,
-      "result": "loss",
-      "correct": 0,
-      "tw_spread": -1.5,
-      "tw_ou": 222.5,
-      "model_spread": -6.2,
-      "model_total": 223.6
     }
   ],
   "current_picks": [
-    {
-      "pick_date": "20261228",
-      "game_date": "20261228",
-      "away": "Philadelphia 76ers",
-      "home": "LA Clippers",
-      "pick_type": "spread",
-      "pick_target": "home",
-      "pick_line": 10.5,
-      "pick_detail": "買 Clippers 受讓 +10.5",
-      "edge": 13.5,
-      "confidence": 56.7,
-      "result": "pending",
-      "correct": null,
-      "tw_spread": 10.5,
-      "tw_ou": 219.5,
-      "model_spread": 3.0,
-      "model_total": 220.4
-    },
-    {
-      "pick_date": "20261228",
-      "game_date": "20261228",
-      "away": "Minnesota Timberwolves",
-      "home": "Golden State Warriors",
-      "pick_type": "spread",
-      "pick_target": "away",
-      "pick_line": -1.5,
-      "pick_detail": "買 Timberwolves 受讓 +1.5",
-      "edge": 3.6,
-      "confidence": 63.2,
-      "result": "pending",
-      "correct": null,
-      "tw_spread": -1.5,
-      "tw_ou": 229.5,
-      "model_spread": -2.1,
-      "model_total": 224.9
-    },
-    {
-      "pick_date": "20261228",
-      "game_date": "20261228",
-      "away": "Memphis Grizzlies",
-      "home": "Los Angeles Lakers",
-      "pick_type": "spread",
-      "pick_target": "home",
-      "pick_line": -1.5,
-      "pick_detail": "買 Lakers 讓分 -1.5",
-      "edge": 2.1,
-      "confidence": 66.0,
-      "result": "pending",
-      "correct": null,
-      "tw_spread": -1.5,
-      "tw_ou": 222.5,
-      "model_spread": 3.6,
-      "model_total": 224.7
-    },
     {
       "pick_date": "20261227",
       "game_date": "20261229",
@@ -1196,6 +1148,24 @@
       "tw_ou": 219.5,
       "model_spread": 1.2,
       "model_total": 225.4
+    },
+    {
+      "pick_date": "20261229",
+      "game_date": "20261229",
+      "away": "Minnesota Timberwolves",
+      "home": "Denver Nuggets",
+      "pick_type": "spread",
+      "pick_target": "away",
+      "pick_line": -6.5,
+      "pick_detail": "買 Timberwolves 受讓 +6.5",
+      "edge": 2.9,
+      "confidence": 66.6,
+      "result": "pending",
+      "correct": null,
+      "tw_spread": -6.5,
+      "tw_ou": 229.5,
+      "model_spread": 3.6,
+      "model_total": 225.7
     },
     {
       "pick_date": "20261227",
@@ -1234,42 +1204,9 @@
       "model_total": null
     }
   ],
-  "pending": 7,
+  "pending": 5,
   "stale_pending": 0,
   "resolution_gaps": [
-    {
-      "pick_date": "20261228",
-      "game_date": "20261228",
-      "away": "Philadelphia 76ers",
-      "home": "LA Clippers",
-      "pick_type": "spread",
-      "pick_detail": "買 Clippers 受讓 +10.5",
-      "edge": 13.5,
-      "reason": "scheduled for future",
-      "status": "future_pending"
-    },
-    {
-      "pick_date": "20261228",
-      "game_date": "20261228",
-      "away": "Minnesota Timberwolves",
-      "home": "Golden State Warriors",
-      "pick_type": "spread",
-      "pick_detail": "買 Timberwolves 受讓 +1.5",
-      "edge": 3.6,
-      "reason": "scheduled for future",
-      "status": "future_pending"
-    },
-    {
-      "pick_date": "20261228",
-      "game_date": "20261228",
-      "away": "Memphis Grizzlies",
-      "home": "Los Angeles Lakers",
-      "pick_type": "spread",
-      "pick_detail": "買 Lakers 讓分 -1.5",
-      "edge": 2.1,
-      "reason": "scheduled for future",
-      "status": "future_pending"
-    },
     {
       "pick_date": "20261227",
       "game_date": "20261229",
@@ -1289,6 +1226,17 @@
       "pick_type": "ou",
       "pick_detail": "看大 Over 219.5",
       "edge": 5.900000000000006,
+      "reason": "scheduled for future",
+      "status": "future_pending"
+    },
+    {
+      "pick_date": "20261229",
+      "game_date": "20261229",
+      "away": "Minnesota Timberwolves",
+      "home": "Denver Nuggets",
+      "pick_type": "spread",
+      "pick_detail": "買 Timberwolves 受讓 +6.5",
+      "edge": 2.9,
       "reason": "scheduled for future",
       "status": "future_pending"
     },
@@ -1332,161 +1280,143 @@
       "ungraded": 0,
       "missing_details": [
         {
-          "pick_date": "20261228",
-          "game_date": "20261228",
-          "away": "Philadelphia 76ers",
-          "home": "LA Clippers",
-          "pick_type": "spread",
-          "pick_target": "home",
-          "pick_detail": "買 Clippers 受讓 +10.5",
-          "candidate_keys": [
-            {
-              "game_date": "20261228",
-              "home": "la clippers",
-              "away": "philadelphia 76ers"
-            },
-            {
-              "game_date": "20261227",
-              "home": "la clippers",
-              "away": "philadelphia 76ers"
-            },
-            {
-              "game_date": "20261227",
-              "home": "philadelphia 76ers",
-              "away": "la clippers"
-            },
-            {
-              "game_date": "20261229",
-              "home": "la clippers",
-              "away": "philadelphia 76ers"
-            },
-            {
-              "game_date": "20261229",
-              "home": "philadelphia 76ers",
-              "away": "la clippers"
-            },
-            {
-              "game_date": "20261228",
-              "home": "philadelphia 76ers",
-              "away": "la clippers"
-            }
-          ],
-          "candidate_hits": [],
-          "nearby_espn_games": [
-            {
-              "game_date": "20261227",
-              "home": "houston rockets",
-              "away": "oklahoma city thunder"
-            }
-          ],
-          "reason": "ESPN has games on nearby dates, but team/date key mismatched",
-          "status": "missing_result"
-        },
-        {
-          "pick_date": "20261228",
-          "game_date": "20261228",
-          "away": "Minnesota Timberwolves",
-          "home": "Golden State Warriors",
+          "pick_date": "20261227",
+          "game_date": "20261229",
+          "away": "Golden State Warriors",
+          "home": "Phoenix Suns",
           "pick_type": "spread",
           "pick_target": "away",
-          "pick_detail": "買 Timberwolves 受讓 +1.5",
+          "pick_detail": "買 Warriors 受讓 +10.5",
           "candidate_keys": [
             {
-              "game_date": "20261228",
-              "home": "golden state warriors",
-              "away": "minnesota timberwolves"
-            },
-            {
-              "game_date": "20261227",
-              "home": "golden state warriors",
-              "away": "minnesota timberwolves"
-            },
-            {
-              "game_date": "20261227",
-              "home": "minnesota timberwolves",
-              "away": "golden state warriors"
-            },
-            {
               "game_date": "20261229",
-              "home": "golden state warriors",
-              "away": "minnesota timberwolves"
-            },
-            {
-              "game_date": "20261229",
-              "home": "minnesota timberwolves",
+              "home": "phoenix suns",
               "away": "golden state warriors"
             },
             {
               "game_date": "20261228",
-              "home": "minnesota timberwolves",
+              "home": "phoenix suns",
               "away": "golden state warriors"
+            },
+            {
+              "game_date": "20261228",
+              "home": "golden state warriors",
+              "away": "phoenix suns"
+            },
+            {
+              "game_date": "20261230",
+              "home": "phoenix suns",
+              "away": "golden state warriors"
+            },
+            {
+              "game_date": "20261230",
+              "home": "golden state warriors",
+              "away": "phoenix suns"
+            },
+            {
+              "game_date": "20261229",
+              "home": "golden state warriors",
+              "away": "phoenix suns"
             }
           ],
           "candidate_hits": [],
-          "nearby_espn_games": [
-            {
-              "game_date": "20261227",
-              "home": "houston rockets",
-              "away": "oklahoma city thunder"
-            }
-          ],
-          "reason": "ESPN has games on nearby dates, but team/date key mismatched",
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
           "status": "missing_result"
         },
         {
-          "pick_date": "20261228",
-          "game_date": "20261228",
-          "away": "Memphis Grizzlies",
-          "home": "Los Angeles Lakers",
-          "pick_type": "spread",
-          "pick_target": "home",
-          "pick_detail": "買 Lakers 讓分 -1.5",
+          "pick_date": "20261227",
+          "game_date": "20261229",
+          "away": "Golden State Warriors",
+          "home": "Phoenix Suns",
+          "pick_type": "ou",
+          "pick_target": "over",
+          "pick_detail": "看大 Over 219.5",
           "candidate_keys": [
             {
-              "game_date": "20261228",
-              "home": "los angeles lakers",
-              "away": "memphis grizzlies"
-            },
-            {
-              "game_date": "20261227",
-              "home": "los angeles lakers",
-              "away": "memphis grizzlies"
-            },
-            {
-              "game_date": "20261227",
-              "home": "memphis grizzlies",
-              "away": "los angeles lakers"
-            },
-            {
               "game_date": "20261229",
-              "home": "los angeles lakers",
-              "away": "memphis grizzlies"
-            },
-            {
-              "game_date": "20261229",
-              "home": "memphis grizzlies",
-              "away": "los angeles lakers"
+              "home": "phoenix suns",
+              "away": "golden state warriors"
             },
             {
               "game_date": "20261228",
-              "home": "memphis grizzlies",
-              "away": "los angeles lakers"
+              "home": "phoenix suns",
+              "away": "golden state warriors"
+            },
+            {
+              "game_date": "20261228",
+              "home": "golden state warriors",
+              "away": "phoenix suns"
+            },
+            {
+              "game_date": "20261230",
+              "home": "phoenix suns",
+              "away": "golden state warriors"
+            },
+            {
+              "game_date": "20261230",
+              "home": "golden state warriors",
+              "away": "phoenix suns"
+            },
+            {
+              "game_date": "20261229",
+              "home": "golden state warriors",
+              "away": "phoenix suns"
             }
           ],
           "candidate_hits": [],
-          "nearby_espn_games": [
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
+          "status": "missing_result"
+        },
+        {
+          "pick_date": "20261229",
+          "game_date": "20261229",
+          "away": "Minnesota Timberwolves",
+          "home": "Denver Nuggets",
+          "pick_type": "spread",
+          "pick_target": "away",
+          "pick_detail": "買 Timberwolves 受讓 +6.5",
+          "candidate_keys": [
             {
-              "game_date": "20261227",
-              "home": "houston rockets",
-              "away": "oklahoma city thunder"
+              "game_date": "20261229",
+              "home": "denver nuggets",
+              "away": "minnesota timberwolves"
+            },
+            {
+              "game_date": "20261228",
+              "home": "denver nuggets",
+              "away": "minnesota timberwolves"
+            },
+            {
+              "game_date": "20261228",
+              "home": "minnesota timberwolves",
+              "away": "denver nuggets"
+            },
+            {
+              "game_date": "20261230",
+              "home": "denver nuggets",
+              "away": "minnesota timberwolves"
+            },
+            {
+              "game_date": "20261230",
+              "home": "minnesota timberwolves",
+              "away": "denver nuggets"
+            },
+            {
+              "game_date": "20261229",
+              "home": "minnesota timberwolves",
+              "away": "denver nuggets"
             }
           ],
-          "reason": "ESPN has games on nearby dates, but team/date key mismatched",
+          "candidate_hits": [],
+          "nearby_espn_games": [],
+          "reason": "ESPN result not found",
           "status": "missing_result"
         }
       ]
     }
   },
-  "generated_at": "2026-12-28T09:21:57",
-  "synced_at": "2026-12-28T09:21:57"
+  "generated_at": "2026-12-29T09:22:00",
+  "synced_at": "2026-12-29T09:22:00"
 }
