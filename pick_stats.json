@@ -1,9 +1,9 @@
 {
   "pnl": {
-    "total_units": -57.23,
-    "roi_per_bet": -0.1729,
-    "settled": 341,
-    "with_odds": 331,
+    "total_units": -57.53,
+    "roi_per_bet": -0.1728,
+    "settled": 343,
+    "with_odds": 333,
     "odds_coverage": 97.1,
     "avg_odds": 1.711,
     "curve": [
@@ -576,25 +576,25 @@
         "pnl": -1.28,
         "cum_pnl": -57.23,
         "n": 3
+      },
+      {
+        "date": "20270101",
+        "pnl": -0.3,
+        "cum_pnl": -57.53,
+        "n": 2
       }
     ]
   },
-  "total": 341,
-  "wins": 170,
+  "total": 343,
+  "wins": 171,
   "wr": 49.9,
-  "spread_total": 195,
+  "spread_total": 196,
   "spread_wins": 102,
-  "spread_wr": 52.3,
-  "ou_total": 146,
-  "ou_wins": 68,
-  "ou_wr": 46.6,
+  "spread_wr": 52.0,
+  "ou_total": 147,
+  "ou_wins": 69,
+  "ou_wr": 46.9,
   "daily": [
-    {
-      "date": "20261220",
-      "wins": 1,
-      "total": 1,
-      "wr": 100.0
-    },
     {
       "date": "20261221",
       "wins": 0,
@@ -660,6 +660,12 @@
       "wins": 1,
       "total": 3,
       "wr": 33.3
+    },
+    {
+      "date": "20270101",
+      "wins": 1,
+      "total": 2,
+      "wr": 50.0
     }
   ],
   "edge_buckets": [
@@ -677,8 +683,8 @@
     },
     {
       "bucket": "5-8",
-      "wins": 63,
-      "total": 120,
+      "wins": 64,
+      "total": 122,
       "wr": 52.5
     },
     {
@@ -697,8 +703,8 @@
     },
     {
       "bucket": "60-70",
-      "wins": 45,
-      "total": 88,
+      "wins": 46,
+      "total": 90,
       "wr": 51.1
     },
     {
@@ -731,8 +737,8 @@
       {
         "bucket": "5-8",
         "wins": 33,
-        "total": 58,
-        "wr": 56.9
+        "total": 59,
+        "wr": 55.9
       },
       {
         "bucket": "8+",
@@ -756,9 +762,9 @@
       },
       {
         "bucket": "5-8",
-        "wins": 30,
-        "total": 62,
-        "wr": 48.4
+        "wins": 31,
+        "total": 63,
+        "wr": 49.2
       },
       {
         "bucket": "8+",
@@ -769,6 +775,42 @@
     ]
   },
   "recent": [
+    {
+      "pick_date": "20270101",
+      "game_date": "20270101",
+      "away": "New York Knicks",
+      "home": "Phoenix Suns",
+      "pick_type": "ou",
+      "pick_target": "over",
+      "pick_line": 213.5,
+      "pick_detail": "看大 Over 213.5",
+      "edge": 6.900000000000006,
+      "confidence": 68.2,
+      "result": "win",
+      "correct": 1,
+      "tw_spread": 1.5,
+      "tw_ou": 213.5,
+      "model_spread": -6.6,
+      "model_total": 220.4
+    },
+    {
+      "pick_date": "20270101",
+      "game_date": "20270101",
+      "away": "New York Knicks",
+      "home": "Phoenix Suns",
+      "pick_type": "spread",
+      "pick_target": "away",
+      "pick_line": 1.5,
+      "pick_detail": "買 Knicks 讓分 -1.5",
+      "edge": 5.1,
+      "confidence": 68.2,
+      "result": "loss",
+      "correct": 0,
+      "tw_spread": 1.5,
+      "tw_ou": 213.5,
+      "model_spread": -6.6,
+      "model_total": 220.4
+    },
     {
       "pick_date": "20261231",
       "game_date": "20261231",
@@ -1092,81 +1134,9 @@
       "tw_ou": 226.5,
       "model_spread": 11.9,
       "model_total": 231.7
-    },
-    {
-      "pick_date": "20261225",
-      "game_date": "20261225",
-      "away": "Miami Heat",
-      "home": "Boston Celtics",
-      "pick_type": "spread",
-      "pick_target": "home",
-      "pick_line": -6.5,
-      "pick_detail": "買 Celtics 讓分 -6.5",
-      "edge": 5.4,
-      "confidence": 79.6,
-      "result": "win",
-      "correct": 1,
-      "tw_spread": -6.5,
-      "tw_ou": 226.5,
-      "model_spread": 11.9,
-      "model_total": 231.7
-    },
-    {
-      "pick_date": "20261224",
-      "game_date": "20261224",
-      "away": "Golden State Warriors",
-      "home": "LA Clippers",
-      "pick_type": "spread",
-      "pick_target": "home",
-      "pick_line": 5.5,
-      "pick_detail": "買 Clippers 受讓 +5.5",
-      "edge": 3.6,
-      "confidence": 64.6,
-      "result": "win",
-      "correct": 1,
-      "tw_spread": 5.5,
-      "tw_ou": 229.5,
-      "model_spread": -1.9,
-      "model_total": 228.6
     }
   ],
   "current_picks": [
-    {
-      "pick_date": "20270101",
-      "game_date": "20270101",
-      "away": "New York Knicks",
-      "home": "Phoenix Suns",
-      "pick_type": "ou",
-      "pick_target": "over",
-      "pick_line": 213.5,
-      "pick_detail": "看大 Over 213.5",
-      "edge": 6.900000000000006,
-      "confidence": 68.2,
-      "result": "pending",
-      "correct": null,
-      "tw_spread": 1.5,
-      "tw_ou": 213.5,
-      "model_spread": -6.6,
-      "model_total": 220.4
-    },
-    {
-      "pick_date": "20270101",
-      "game_date": "20270101",
-      "away": "New York Knicks",
-      "home": "Phoenix Suns",
-      "pick_type": "spread",
-      "pick_target": "away",
-      "pick_line": 1.5,
-      "pick_detail": "買 Knicks 讓分 -1.5",
-      "edge": 5.1,
-      "confidence": 68.2,
-      "result": "pending",
-      "correct": null,
-      "tw_spread": 1.5,
-      "tw_ou": 213.5,
-      "model_spread": -6.6,
-      "model_total": 220.4
-    },
     {
       "pick_date": "20991231",
       "game_date": "20991231",
@@ -1186,31 +1156,9 @@
       "model_total": null
     }
   ],
-  "pending": 3,
+  "pending": 1,
   "stale_pending": 0,
   "resolution_gaps": [
-    {
-      "pick_date": "20270101",
-      "game_date": "20270101",
-      "away": "New York Knicks",
-      "home": "Phoenix Suns",
-      "pick_type": "spread",
-      "pick_detail": "買 Knicks 讓分 -1.5",
-      "edge": 5.1,
-      "reason": "scheduled for future",
-      "status": "future_pending"
-    },
-    {
-      "pick_date": "20270101",
-      "game_date": "20270101",
-      "away": "New York Knicks",
-      "home": "Phoenix Suns",
-      "pick_type": "ou",
-      "pick_detail": "看大 Over 213.5",
-      "edge": 6.900000000000006,
-      "reason": "scheduled for future",
-      "status": "future_pending"
-    },
     {
       "pick_date": "20991231",
       "game_date": "20991231",
@@ -1231,159 +1179,16 @@
     },
     "manual_results": 0,
     "resolved": {
-      "candidates": 2,
+      "candidates": 0,
       "verified": 0,
       "wins": 0,
       "losses": 0,
       "pushes": 0,
-      "missing_results": 2,
+      "missing_results": 0,
       "ungraded": 0,
-      "missing_details": [
-        {
-          "pick_date": "20270101",
-          "game_date": "20270101",
-          "away": "New York Knicks",
-          "home": "Phoenix Suns",
-          "pick_type": "spread",
-          "pick_target": "away",
-          "pick_detail": "買 Knicks 讓分 -1.5",
-          "candidate_keys": [
-            {
-              "game_date": "20270101",
-              "home": "phoenix suns",
-              "away": "new york knicks"
-            },
-            {
-              "game_date": "20261231",
-              "home": "phoenix suns",
-              "away": "new york knicks"
-            },
-            {
-              "game_date": "20261231",
-              "home": "new york knicks",
-              "away": "phoenix suns"
-            },
-            {
-              "game_date": "20270102",
-              "home": "phoenix suns",
-              "away": "new york knicks"
-            },
-            {
-              "game_date": "20270102",
-              "home": "new york knicks",
-              "away": "phoenix suns"
-            },
-            {
-              "game_date": "20270101",
-              "home": "new york knicks",
-              "away": "phoenix suns"
-            }
-          ],
-          "candidate_hits": [],
-          "nearby_espn_games": [
-            {
-              "game_date": "20261231",
-              "home": "atlanta hawks",
-              "away": "milwaukee bucks"
-            },
-            {
-              "game_date": "20261231",
-              "home": "charlotte hornets",
-              "away": "san antonio spurs"
-            },
-            {
-              "game_date": "20261231",
-              "home": "cleveland cavaliers",
-              "away": "la clippers"
-            },
-            {
-              "game_date": "20261231",
-              "home": "indiana pacers",
-              "away": "orlando magic"
-            },
-            {
-              "game_date": "20261231",
-              "home": "minnesota timberwolves",
-              "away": "denver nuggets"
-            }
-          ],
-          "reason": "ESPN has games on nearby dates, but team/date key mismatched",
-          "status": "missing_result"
-        },
-        {
-          "pick_date": "20270101",
-          "game_date": "20270101",
-          "away": "New York Knicks",
-          "home": "Phoenix Suns",
-          "pick_type": "ou",
-          "pick_target": "over",
-          "pick_detail": "看大 Over 213.5",
-          "candidate_keys": [
-            {
-              "game_date": "20270101",
-              "home": "phoenix suns",
-              "away": "new york knicks"
-            },
-            {
-              "game_date": "20261231",
-              "home": "phoenix suns",
-              "away": "new york knicks"
-            },
-            {
-              "game_date": "20261231",
-              "home": "new york knicks",
-              "away": "phoenix suns"
-            },
-            {
-              "game_date": "20270102",
-              "home": "phoenix suns",
-              "away": "new york knicks"
-            },
-            {
-              "game_date": "20270102",
-              "home": "new york knicks",
-              "away": "phoenix suns"
-            },
-            {
-              "game_date": "20270101",
-              "home": "new york knicks",
-              "away": "phoenix suns"
-            }
-          ],
-          "candidate_hits": [],
-          "nearby_espn_games": [
-            {
-              "game_date": "20261231",
-              "home": "atlanta hawks",
-              "away": "milwaukee bucks"
-            },
-            {
-              "game_date": "20261231",
-              "home": "charlotte hornets",
-              "away": "san antonio spurs"
-            },
-            {
-              "game_date": "20261231",
-              "home": "cleveland cavaliers",
-              "away": "la clippers"
-            },
-            {
-              "game_date": "20261231",
-              "home": "indiana pacers",
-              "away": "orlando magic"
-            },
-            {
-              "game_date": "20261231",
-              "home": "minnesota timberwolves",
-              "away": "denver nuggets"
-            }
-          ],
-          "reason": "ESPN has games on nearby dates, but team/date key mismatched",
-          "status": "missing_result"
-        }
-      ]
+      "missing_details": []
     }
   },
-  "generated_at": "2027-01-01T09:21:55",
-  "synced_at": "2027-01-01T09:21:55"
+  "generated_at": "2027-01-02T09:21:28",
+  "synced_at": "2027-01-02T09:21:28"
 }
